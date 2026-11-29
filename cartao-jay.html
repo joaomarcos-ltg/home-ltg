@@ -7,63 +7,79 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <style>
-    body { background-color: #09090b; color: #f4f4f5; font-family: 'Inter', system-ui, sans-serif; }
+    body {
+      background-color: #050a18;
+      background-image:
+        radial-gradient(circle at 15% 15%, rgba(249, 115, 22, 0.14), transparent 40%),
+        radial-gradient(circle at 85% 85%, rgba(30, 58, 138, 0.35), transparent 45%),
+        linear-gradient(rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 28px 28px, 28px 28px;
+      color: #f1f5f9;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
   </style>
 </head>
-<body class="min-h-screen bg-zinc-950 text-zinc-100 flex flex-col items-center justify-between py-6 px-4">
+<body class="min-h-screen flex flex-col items-center justify-between py-6 px-4">
 
   <div class="w-full max-w-md flex items-center justify-between mb-4">
-    <a href="modelos-cartoes.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 text-xs text-zinc-300 font-semibold transition">
-      <i class="fa-solid fa-arrow-left text-sky-400"></i> Voltar aos Modelos
+    <a href="modelos-cartoes.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700/80 text-xs text-slate-300 font-semibold transition">
+      <i class="fa-solid fa-arrow-left text-orange-400"></i> Voltar aos Modelos
     </a>
-    <span class="px-2.5 py-1 rounded-full bg-sky-500/10 border border-sky-500/30 text-sky-300 text-[11px] font-bold uppercase">Demo Real LTG</span>
+    <span class="px-2.5 py-1 rounded-full bg-orange-500/15 border border-orange-500/40 text-orange-300 text-[11px] font-bold uppercase tracking-wider">
+      Tech Edition &bull; LTG
+    </span>
   </div>
 
-  <main class="w-full max-w-md rounded-3xl bg-zinc-900/90 border border-sky-500/30 p-6 sm:p-8 shadow-2xl text-center">
-    <div class="w-24 h-24 rounded-full overflow-hidden mx-auto mb-4 shadow-lg border-2 border-sky-400 bg-zinc-950">
+  <main class="w-full max-w-md rounded-3xl bg-slate-900/85 backdrop-blur-md border border-slate-700/80 shadow-[0_0_40px_rgba(249,115,22,0.12)] p-6 sm:p-8 text-center relative overflow-hidden">
+    <!-- Barra superior futurística laranja + azul marinho -->
+    <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-900 via-orange-500 to-slate-400"></div>
+
+    <div class="w-24 h-24 rounded-full overflow-hidden mx-auto mb-4 shadow-[0_0_20px_rgba(249,115,22,0.35)] border-2 border-orange-500 bg-slate-950">
       <img src="img/nfc/jay.jpg" alt="Jay Munhoz" class="w-full h-full object-cover object-top" />
     </div>
-    <span class="inline-block px-3 py-0.5 rounded-full bg-sky-500/15 text-sky-300 text-[11px] font-bold uppercase tracking-wider mb-2">
+
+    <span class="inline-block px-3 py-0.5 rounded-full bg-blue-950 border border-orange-500/40 text-orange-400 text-[11px] font-bold uppercase tracking-widest mb-2">
       American English &amp; Tech
     </span>
     <h1 class="text-2xl font-extrabold text-white tracking-tight">Jay Munhoz</h1>
-    <p class="text-xs sm:text-sm text-zinc-400 mt-1 mb-6">
+    <p class="text-xs sm:text-sm text-slate-300 mt-1 mb-6">
       English Teacher &bull; Senior Bilingual IT Support Analyst
     </p>
 
     <div class="space-y-3 text-left">
-      <a href="https://wa.me/5514947120838?text=Hello%20Jay!%20Vi%20seu%20cart%C3%A3o%20digital%20e%20gostaria%20de%20agendar%20uma%20aula%20experimental." target="_blank" class="flex items-center justify-between w-full px-4 py-3.5 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-bold text-sm transition shadow-md">
+      <a href="https://wa.me/5514947120838?text=Hello%20Jay!%20Vi%20seu%20cart%C3%A3o%20digital%20e%20gostaria%20de%20agendar%20uma%20aula%20experimental." target="_blank" class="flex items-center justify-between w-full px-4 py-3.5 rounded-2xl bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-400 hover:to-amber-400 text-slate-950 font-extrabold text-sm transition shadow-[0_4px_20px_rgba(249,115,22,0.35)]">
         <span class="flex items-center gap-3"><i class="fa-brands fa-whatsapp text-lg"></i> Agendar Aula Experimental</span>
         <i class="fa-solid fa-chevron-right text-xs"></i>
       </a>
 
-      <button onclick="baixarVCardJay()" class="flex items-center justify-between w-full px-4 py-3.5 rounded-2xl bg-sky-500 hover:bg-sky-400 text-zinc-950 font-bold text-sm transition">
-        <span class="flex items-center gap-3"><i class="fa-solid fa-address-book text-base"></i> Salvar na Agenda do Celular</span>
-        <i class="fa-solid fa-download text-xs"></i>
+      <button onclick="baixarVCardJay()" class="flex items-center justify-between w-full px-4 py-3.5 rounded-2xl bg-blue-950/90 hover:bg-blue-900 border border-blue-700/70 text-slate-100 font-bold text-sm transition">
+        <span class="flex items-center gap-3"><i class="fa-solid fa-address-book text-orange-400 text-base"></i> Salvar na Agenda do Celular</span>
+        <i class="fa-solid fa-download text-xs text-slate-400"></i>
       </button>
 
-      <a href="https://sites.legiaotecnica.com.br/modelos/jay-munhoz-ingles.html" target="_blank" class="flex items-center justify-between w-full px-4 py-3.5 rounded-2xl bg-zinc-950 hover:bg-zinc-800 border border-zinc-800 text-zinc-100 font-semibold text-sm transition">
-        <span class="flex items-center gap-3"><i class="fa-solid fa-globe text-sky-400"></i> Acessar Site &amp; Trilhas de Estudo</span>
-        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-zinc-500"></i>
+      <a href="https://sites.legiaotecnica.com.br/modelos/jay-munhoz-ingles.html" target="_blank" class="flex items-center justify-between w-full px-4 py-3.5 rounded-2xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 text-slate-100 font-semibold text-sm transition">
+        <span class="flex items-center gap-3"><i class="fa-solid fa-globe text-orange-400"></i> Acessar Site &amp; Trilhas de Estudo</span>
+        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400"></i>
       </a>
 
-      <a href="https://wa.me/5514947120838?text=Hello%20Jay!%20Gostaria%20de%20informações%20sobre%20English%20for%20IT%20e%20Entrevistas." target="_blank" class="flex items-center justify-between w-full px-4 py-3.5 rounded-2xl bg-zinc-950 hover:bg-zinc-800 border border-zinc-800 text-zinc-100 font-semibold text-sm transition">
-        <span class="flex items-center gap-3"><i class="fa-solid fa-laptop-code text-amber-400"></i> English for IT &amp; Business</span>
-        <i class="fa-solid fa-chevron-right text-xs text-zinc-500"></i>
+      <a href="https://wa.me/5514947120838?text=Hello%20Jay!%20Gostaria%20de%20informações%20sobre%20English%20for%20IT%20e%20Entrevistas." target="_blank" class="flex items-center justify-between w-full px-4 py-3.5 rounded-2xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 text-slate-100 font-semibold text-sm transition">
+        <span class="flex items-center gap-3"><i class="fa-solid fa-laptop-code text-slate-300"></i> English for IT &amp; Business</span>
+        <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
       </a>
     </div>
 
-    <div class="mt-6 pt-6 border-t border-zinc-800/80 flex flex-col items-center">
-      <div class="bg-white p-2.5 rounded-2xl mb-2">
+    <div class="mt-6 pt-6 border-t border-slate-800 flex flex-col items-center">
+      <div class="bg-white p-2.5 rounded-2xl mb-2 ring-2 ring-orange-500/60">
         <img src="https://api.qrserver.com/v1/create-qr-code/?size=130x130&data=https://www.legiaotecnica.com.br/cartao-jay.html" alt="QR Code Jay Munhoz" class="w-28 h-28" />
       </div>
-      <p class="text-[11px] text-zinc-400 uppercase tracking-wider font-semibold">Aponte a câmera para compartilhar</p>
-      <p class="text-xs text-zinc-500 mt-1">(14) 94712-0838 &bull; Aulas 100% Online</p>
+      <p class="text-[11px] text-slate-300 uppercase tracking-wider font-semibold">Aponte a câmera para compartilhar</p>
+      <p class="text-xs text-slate-400 mt-1">(14) 94712-0838 &bull; Aulas 100% Online</p>
     </div>
   </main>
 
-  <footer class="mt-6 text-center text-[11px] text-zinc-500">
-    Cartão Digital Interativo por <a href="index.html" class="text-amber-400 hover:underline font-semibold">Legião Técnica Group</a>
+  <footer class="mt-6 text-center text-[11px] text-slate-400">
+    Cartão Digital Interativo por <a href="index.html" class="text-orange-400 hover:underline font-semibold">Legião Técnica Group</a>
   </footer>
 
   <script>
