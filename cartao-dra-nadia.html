@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dra. Nádia Garcia Echeto Silva | Cartão Digital Odontológico</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <style>
+    body { background-color: #09090b; color: #f4f4f5; font-family: 'Inter', system-ui, sans-serif; }
+  </style>
+</head>
+<body class="min-h-screen bg-zinc-950 text-zinc-100 flex flex-col items-center justify-between py-6 px-4">
+
+  <div class="w-full max-w-md flex items-center justify-between mb-4">
+    <a href="modelos-cartoes.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 text-xs text-zinc-300 font-semibold transition">
+      <i class="fa-solid fa-arrow-left text-cyan-400"></i> Voltar aos Modelos
+    </a>
+    <span class="px-2.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 text-[11px] font-bold uppercase">Demo Real LTG</span>
+  </div>
+
+  <main class="w-full max-w-md rounded-3xl bg-zinc-900/90 border border-cyan-500/30 p-6 sm:p-8 shadow-2xl text-center">
+    <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-cyan-500 to-teal-700 flex items-center justify-center mx-auto mb-4 text-white text-3xl shadow-lg border border-cyan-300/30">
+      <i class="fa-solid fa-tooth"></i>
+    </div>
+    <span class="inline-block px-3 py-0.5 rounded-full bg-cyan-500/15 text-cyan-300 text-[11px] font-bold uppercase tracking-wider mb-2">
+      Cirurgiã-Dentista &bull; CRO-SP 125.474
+    </span>
+    <h1 class="text-xl sm:text-2xl font-extrabold text-white tracking-tight">Dra. Nádia Garcia Echeto Silva</h1>
+    <p class="text-xs sm:text-sm text-zinc-400 mt-1 mb-6">
+      Odontologia Humanizada &amp; Atendimento Zero Papel &bull; Guaiçara - SP
+    </p>
+
+    <div class="space-y-3 text-left">
+      <a href="https://wa.me/5514996481365?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20a%20Dra.%20N%C3%A1dia." target="_blank" class="flex items-center justify-between w-full px-4 py-3.5 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-bold text-sm transition shadow-md">
+        <span class="flex items-center gap-3"><i class="fa-brands fa-whatsapp text-lg"></i> Agendar Consulta no WhatsApp</span>
+        <i class="fa-solid fa-chevron-right text-xs"></i>
+      </a>
+
+      <button onclick="baixarVCardNadia()" class="flex items-center justify-between w-full px-4 py-3.5 rounded-2xl bg-cyan-500 hover:bg-cyan-400 text-zinc-950 font-bold text-sm transition">
+        <span class="flex items-center gap-3"><i class="fa-solid fa-address-book text-base"></i> Salvar Contato do Consultório</span>
+        <i class="fa-solid fa-download text-xs"></i>
+      </button>
+
+      <a href="https://odonto.legiaotecnica.com.br/" target="_blank" class="flex items-center justify-between w-full px-4 py-3.5 rounded-2xl bg-zinc-950 hover:bg-zinc-800 border border-zinc-800 text-zinc-100 font-semibold text-sm transition">
+        <span class="flex items-center gap-3"><i class="fa-solid fa-calendar-check text-cyan-400"></i> Portal OdontoLTG &amp; Agenda Digital</span>
+        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-zinc-500"></i>
+      </a>
+
+      <a href="https://www.google.com/maps/search/?api=1&query=Guai%C3%A7ara+SP" target="_blank" class="flex items-center justify-between w-full px-4 py-3.5 rounded-2xl bg-zinc-950 hover:bg-zinc-800 border border-zinc-800 text-zinc-100 font-semibold text-sm transition">
+        <span class="flex items-center gap-3"><i class="fa-solid fa-location-dot text-rose-400"></i> Como Chegar (Guaiçara - SP)</span>
+        <i class="fa-solid fa-chevron-right text-xs text-zinc-500"></i>
+      </a>
+    </div>
+
+    <div class="mt-6 pt-6 border-t border-zinc-800/80 flex flex-col items-center">
+      <div class="bg-white p-2.5 rounded-2xl mb-2">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=130x130&data=https://www.legiaotecnica.com.br/cartao-dra-nadia.html" alt="QR Code Dra Nádia" class="w-28 h-28" />
+      </div>
+      <p class="text-[11px] text-zinc-400 uppercase tracking-wider font-semibold">Aponte a câmera para compartilhar</p>
+      <p class="text-xs text-zinc-500 mt-1">CRO-SP 125.474 &bull; Guaiçara - SP</p>
+    </div>
+  </main>
+
+  <footer class="mt-6 text-center text-[11px] text-zinc-500">
+    Cartão Digital Interativo por <a href="index.html" class="text-amber-400 hover:underline font-semibold">Legião Técnica Group</a>
+  </footer>
+
+  <script>
+    function baixarVCardNadia() {
+      const vcard = [
+        "BEGIN:VCARD",
+        "VERSION:3.0",
+        "N:Silva;Nadia Garcia Echeto;;Dra.;",
+        "FN:Dra. Nadia Garcia Echeto Silva - Dentista",
+        "ORG:Consultorio Odontologico Dra. Nadia Echeto",
+        "TITLE:Cirurgia-Dentista CRO-SP 125.474",
+        "ADR;TYPE=WORK:;;Guaicara;SP;;Brasil",
+        "URL:https://odonto.legiaotecnica.com.br/",
+        "END:VCARD"
+      ].join("\n");
+      const blob = new Blob([vcard], { type: "text/vcard" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "Dra-Nadia-Odonto.vcf";
+      a.click();
+    }
+  </script>
+</body>
+</html>
