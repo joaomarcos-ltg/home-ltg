@@ -1,0 +1,20 @@
+{
+  "name": "Legião Técnica Group",
+  "short_name": "LTG",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "icons": [
+    {
+      "src": "/img/nfc/ltg-logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/img/nfc/ltg-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
