@@ -159,7 +159,10 @@
       <a href="portfolio.html" class="flex items-center gap-2.5 py-1 px-3 text-xs sm:text-sm rounded-lg hover:bg-blue-950/80 transition"><i class="fa-solid fa-briefcase text-amber-400 w-4"></i> Portfólio &amp; Cases</a>
       <a href="https://apps.legiaotecnica.com.br" class="flex items-center gap-2.5 py-1 px-3 text-xs sm:text-sm rounded-lg hover:bg-blue-950/80 transition"><i class="fa-solid fa-shapes text-gold-400 w-4"></i> Central de Mini Apps</a>
       <a href="https://mapa.legiaotecnica.com.br" class="flex items-center gap-2.5 py-1 px-3 text-xs sm:text-sm rounded-lg hover:bg-blue-950/80 transition"><i class="fa-solid fa-sitemap text-gold-400 w-4"></i> Mapa do Site</a>
-    </div>
+      <button type="button" onclick="abrirSuporteRemoto()" class="px-3 py-2 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/40 text-xs font-bold text-cyan-300 transition inline-flex items-center gap-1.5 cursor-pointer whitespace-nowrap" title="Atendimento Remoto sem instalar programas">
+  <i class="fa-solid fa-headset text-cyan-400"></i> <span class="hidden md:inline">Suporte Remoto</span>
+</button>
+      </div>
   </header>
 
   <!-- HERO SECTION COM PARALLAX -->
@@ -620,5 +623,92 @@
       });
     }
   </script>
+
+  <!-- MODAL SUPORTE REMOTO LTG (SEM ANYDESK / TEAMVIEWER) -->
+  <div id="modal-suporte-remoto" class="hidden fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-[#0B1D3A] border border-cyan-500/40 rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl relative space-y-6 my-auto">
+      <div class="flex items-start justify-between gap-4 border-b border-blue-800/60 pb-4">
+        <div class="flex items-center gap-3">
+          <div class="w-11 h-11 rounded-2xl bg-cyan-500/15 border border-cyan-500/40 text-cyan-400 flex items-center justify-center text-xl shrink-0">
+            <i class="fa-solid fa-desktop"></i>
+          </div>
+          <div>
+            <span class="text-[10px] font-mono uppercase tracking-widest text-cyan-400 block">Atendimento Técnico Online</span>
+            <h2 class="text-xl font-extrabold text-white">Central de Acesso Remoto LTG</h2>
+          </div>
+        </div>
+        <button type="button" onclick="fecharSuporteRemoto()" aria-label="Fechar" class="w-9 h-9 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-400 hover:text-white flex items-center justify-center cursor-pointer">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+        Para agilizar suporte técnico, configuração de sistemas ou <strong class="text-white">otimização e aceleração de desempenho</strong> do seu computador sem precisar instalar programas pesados de terceiros, escolha uma das ferramentas oficiais abaixo:
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <!-- Opção 1: Google Chrome Remote Desktop -->
+        <div class="bg-slate-950/80 border border-blue-800/60 rounded-2xl p-5 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 text-[10px] font-bold uppercase">Recomendado • Multiplataforma</span>
+              <i class="fa-brands fa-chrome text-lg text-amber-400"></i>
+            </div>
+            <h3 class="text-base font-extrabold text-white">1. Acesso Remoto Google</h3>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
+              Funciona direto pelo navegador Chrome/Edge em qualquer Windows, Mac ou Linux. Clique abaixo, toque em <strong>Gerar Código</strong> e envie os 12 dígitos no WhatsApp.
+            </p>
+          </div>
+          <a href="https://remotedesktop.google.com/support" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-xs text-center transition flex items-center justify-center gap-2">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Gerar Código no Google
+          </a>
+        </div>
+
+        <!-- Opção 2: Assistência Rápida Windows -->
+        <div class="bg-slate-950/80 border border-blue-800/60 rounded-2xl p-5 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-cyan-500/15 text-cyan-300 text-[10px] font-bold uppercase">Nativo Windows 10 / 11</span>
+              <i class="fa-brands fa-windows text-lg text-cyan-400"></i>
+            </div>
+            <h3 class="text-base font-extrabold text-white">2. Assistência Rápida Microsoft</h3>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
+              Já vem instalado de fábrica no Windows (zero download). Aperte juntas as 3 teclas no teclado:
+            </p>
+            <div class="mt-2 py-2 px-3 rounded-xl bg-slate-900 border border-slate-700 text-center font-mono text-xs font-extrabold text-cyan-300 tracking-wide">
+              Ctrl + ⊞ Win + Q
+            </div>
+          </div>
+          <a href="ms-quick-assist:" class="w-full py-2.5 px-4 rounded-xl bg-cyan-600/25 hover:bg-cyan-600/40 border border-cyan-500/40 text-cyan-200 font-bold text-xs text-center transition flex items-center justify-center gap-2">
+            <i class="fa-solid fa-bolt"></i> Abrir Assistência Rápida
+          </a>
+        </div>
+      </div>
+
+      <!-- Passo Final: Enviar código no WhatsApp -->
+      <div class="bg-emerald-950/40 border border-emerald-500/30 rounded-2xl p-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <div class="text-xs text-slate-300">
+          <strong class="text-emerald-300 block">Já gerou o código de acesso na sua tela?</strong>
+          Envie agora para nossa bancada iniciar o atendimento remoto seguro (sessão única).
+        </div>
+        <a href="https://api.whatsapp.com/send?phone=5514996481365&text=Ol%C3%A1%20Legi%C3%A3o%20T%C3%A9cnica!%20J%C3%A1%20abri%20o%20suporte%20remoto%20e%20meu%20c%C3%B3digo%20de%20acesso%20%C3%A9%3A%20" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs transition inline-flex items-center gap-2 shrink-0 whitespace-nowrap">
+          <i class="fa-brands fa-whatsapp text-sm"></i> Enviar Código no WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function abrirSuporteRemoto() {
+      document.getElementById("modal-suporte-remoto").classList.remove("hidden");
+    }
+    function fecharSuporteRemoto() {
+      document.getElementById("modal-suporte-remoto").classList.add("hidden");
+    }
+    document.getElementById("modal-suporte-remoto")?.addEventListener("click", function(e) {
+      if (e.target === this) fecharSuporteRemoto();
+    });
+  </script>
+
 </body>
 </html>
