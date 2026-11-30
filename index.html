@@ -625,7 +625,7 @@
     }
   </script>
 
-  <!-- MODAL SUPORTE REMOTO LTG (DIDÁTICO POR SISTEMA OPERACIONAL) -->
+  <!-- MODAL SUPORTE REMOTO LTG (ANYDESK + ASSISTÊNCIA RÁPIDA WINDOWS) -->
   <div id="modal-suporte-remoto" class="hidden fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
     <div class="bg-[#0B1D3A] border border-cyan-500/40 rounded-3xl max-w-3xl w-full p-6 sm:p-8 shadow-2xl relative space-y-6 my-auto">
       
@@ -636,7 +636,7 @@
             <i class="fa-solid fa-desktop"></i>
           </div>
           <div>
-            <span class="text-[10px] font-mono uppercase tracking-widest text-cyan-400 block">Passo a Passo • Atendimento Online</span>
+            <span class="text-[10px] font-mono uppercase tracking-widest text-cyan-400 block">Atendimento Online Rápido</span>
             <h2 class="text-xl font-extrabold text-white">Central de Acesso Remoto LTG</h2>
           </div>
         </div>
@@ -646,70 +646,69 @@
       </div>
 
       <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-        Escolha abaixo qual é o sistema do computador que precisa de atendimento e siga os passos numerados. Você tem controle total e pode encerrar a conexão a qualquer instante.
+        Escolha uma das opções abaixo para iniciar o suporte técnico à distância. O acesso é criptografado, autorizado por você na tela e encerrado assim que finalizarmos o serviço.
       </p>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
         
-        <!-- OPÇÃO A: WINDOWS 10 / 11 (SEM INSTALAR NADA) -->
+        <!-- OPÇÃO 1: ANYDESK (UNIVERSAL - SEM INSTALAÇÃO) -->
+        <div class="bg-slate-950/85 border border-rose-500/40 rounded-2xl p-5 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-0.5 rounded-full bg-rose-500/15 text-rose-300 text-[10px] font-bold uppercase">Recomendado • Todos os Sistemas</span>
+              <i class="fa-solid fa-laptop-medical text-xl text-rose-400"></i>
+            </div>
+            <h3 class="text-base font-extrabold text-white">1. Acesso via AnyDesk (Rápido)</h3>
+            
+            <ol class="text-xs text-slate-300 space-y-2 list-decimal list-inside leading-relaxed">
+              <li>Clique no botão vermelho abaixo para baixar o programa leve (não precisa instalar).</li>
+              <li>Abra o arquivo baixado (<strong>AnyDesk</strong>).</li>
+              <li>Copie o número de <strong>9 ou 10 dígitos</strong> que aparece em <em>"Este trabalho"</em> e nos envie no WhatsApp.</li>
+              <li>Clique em <strong>Aceitar</strong> quando solicitarmos a conexão.</li>
+            </ol>
+          </div>
+
+          <a href="https://anydesk.com/pt/downloads" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-extrabold text-xs text-center transition flex items-center justify-center gap-2">
+            <i class="fa-solid fa-download"></i> Baixar AnyDesk Oficial
+          </a>
+        </div>
+
+        <!-- OPÇÃO 2: ASSISTÊNCIA RÁPIDA WINDOWS 10 / 11 -->
         <div class="bg-slate-950/85 border border-cyan-500/40 rounded-2xl p-5 flex flex-col justify-between space-y-4">
           <div class="space-y-3">
             <div class="flex items-center justify-between">
-              <span class="px-2.5 py-0.5 rounded-full bg-cyan-500/15 text-cyan-300 text-[10px] font-bold uppercase">Mais Rápido • Zero Download</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-cyan-500/15 text-cyan-300 text-[10px] font-bold uppercase">Windows 10/11 • Zero Download</span>
               <i class="fa-brands fa-windows text-xl text-cyan-400"></i>
             </div>
-            <h3 class="text-base font-extrabold text-white">Se o seu PC for Windows 10 ou 11</h3>
+            <h3 class="text-base font-extrabold text-white">2. Assistência Rápida Windows</h3>
             
             <ol class="text-xs text-slate-300 space-y-2.5 list-decimal list-inside leading-relaxed">
               <li>
-                No seu teclado, aperte juntas as 3 teclas:
+                No teclado do Windows, aperte juntas as 3 teclas:
                 <div class="mt-1 py-1.5 px-3 rounded-xl bg-slate-900 border border-slate-700 text-center font-mono text-xs font-extrabold text-cyan-300">
                   Ctrl + ⊞ Win + Q
                 </div>
               </li>
-              <li>Abrirá a janela oficial <strong>Assistência Rápida</strong> da Microsoft (ou clique no botão azul abaixo).</li>
-              <li>Peça ao técnico LTG o <strong>código de 6 dígitos</strong>, digite na caixa e clique em <strong>Enviar</strong>.</li>
-              <li>Marque a caixinha de permissão e clique em <strong>Permitir</strong> para iniciar.</li>
+              <li>Peça ao técnico LTG o <strong>código de 6 dígitos</strong>, digite na janela que abrir e clique em <strong>Enviar</strong>.</li>
+              <li>Marque a caixa de autorização e clique em <strong>Permitir</strong>.</li>
             </ol>
           </div>
 
           <a href="ms-quick-assist:" class="w-full py-2.5 px-4 rounded-xl bg-cyan-600/25 hover:bg-cyan-600/40 border border-cyan-500/40 text-cyan-200 font-bold text-xs text-center transition flex items-center justify-center gap-2">
-            <i class="fa-solid fa-bolt"></i> Abrir Assistência Rápida Windows
-          </a>
-        </div>
-
-        <!-- OPÇÃO B: LINUX, MAC OU NAVEGADOR GOOGLE CHROME -->
-        <div class="bg-slate-950/85 border border-amber-500/40 rounded-2xl p-5 flex flex-col justify-between space-y-4">
-          <div class="space-y-3">
-            <div class="flex items-center justify-between">
-              <span class="px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300 text-[10px] font-bold uppercase">Linux • Mac • Chrome</span>
-              <i class="fa-brands fa-chrome text-xl text-amber-400"></i>
-            </div>
-            <h3 class="text-base font-extrabold text-white">Se for Linux, Mac ou via Chrome</h3>
-            
-            <ol class="text-xs text-slate-300 space-y-2 list-decimal list-inside leading-relaxed">
-              <li>Clique no botão amarelo abaixo para abrir a página oficial do Google.</li>
-              <li>Se aparecer um aviso flutuante <em>"Instalar app"</em>, clique em <strong>Não</strong> (ou no <strong>X</strong>).</li>
-              <li>No quadro <strong>Compartilhar esta tela</strong>, clique no ícone azul de <strong>Download</strong> para adicionar a extensão <em>Chrome Remote Desktop</em> no navegador e instalar o conector (apenas no 1º uso).</li>
-              <li>Volte à página, clique no botão azul <strong>Gerar código</strong> e envie os <strong>12 dígitos</strong> pelo WhatsApp abaixo.</li>
-            </ol>
-          </div>
-
-          <a href="https://remotedesktop.google.com/support" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-xs text-center transition flex items-center justify-center gap-2">
-            <i class="fa-solid fa-arrow-up-right-from-square"></i> Abrir Suporte Remoto Google
+            <i class="fa-solid fa-bolt"></i> Abrir Assistência Rápida
           </a>
         </div>
 
       </div>
 
-      <!-- Rodapé do Modal: Botão Direto para Enviar Código no WhatsApp -->
+      <!-- Rodapé do Modal: Botão Direto para WhatsApp -->
       <div class="bg-emerald-950/40 border border-emerald-500/30 rounded-2xl p-4 flex flex-col sm:flex-row items-center justify-between gap-3">
         <div class="text-xs text-slate-300">
-          <strong class="text-emerald-300 block">Gerou os 12 dígitos no Google (ou precisa dos 6 dígitos do Windows)?</strong>
-          Clique ao lado para falar direto com a bancada LTG no WhatsApp.
+          <strong class="text-emerald-300 block">Pronto para conectar?</strong>
+          Envie o código do AnyDesk (ou peça os 6 dígitos do Windows) no WhatsApp da bancada LTG.
         </div>
-        <a href="https://api.whatsapp.com/send?phone=5514996481365&text=Ol%C3%A1%20Legi%C3%A3o%20T%C3%A9cnica!%20Estou%20na%20tela%20de%20suporte%20remoto.%20Meu%20sistema%20%C3%A9%20(Windows%20/%20Linux)%20e%20meu%20c%C3%B3digo%20de%2012%20d%C3%ADgitos%20%C3%A9%3A%20" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs transition inline-flex items-center gap-2 shrink-0 whitespace-nowrap">
-          <i class="fa-brands fa-whatsapp text-sm"></i> Enviar no WhatsApp LTG
+        <a href="https://api.whatsapp.com/send?phone=5514996481365&text=Ol%C3%A1%20Legi%C3%A3o%20T%C3%A9cnica!%20Estou%20pronto%20para%20o%20suporte%20remoto.%20Meu%20c%C3%B3digo%20de%20acesso%20%C3%A9%3A%20" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs transition inline-flex items-center gap-2 shrink-0 whitespace-nowrap">
+          <i class="fa-brands fa-whatsapp text-sm"></i> Enviar Código no WhatsApp
         </a>
       </div>
     </div>
