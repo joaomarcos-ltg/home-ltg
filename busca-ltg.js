@@ -40,3 +40,21 @@ document.addEventListener("DOMContentLoaded", () => {
     box.innerHTML = achados.length ? achados.map(i => `<a href="${i.url}" class="flex items-center justify-between gap-3 p-3.5 hover:bg-slate-800/90 border-b border-slate-800 last:border-0 transition"><div><span class="text-[10px] font-bold uppercase text-cyan-400 block">${i.cat}</span><strong class="text-xs sm:text-sm text-white">${i.titulo}</strong></div><span class="text-xs font-extrabold text-emerald-400 shrink-0">${i.preco} →</span></a>`).join("") : `<div class="p-4 text-xs text-slate-400">Nenhum item encontrado para "<strong class="text-white">${input.value}</strong>". <a href="https://api.whatsapp.com/send?phone=5514996481365" target="_blank" class="text-emerald-400 underline ml-1">Consultar no WhatsApp</a></div>`;
   });
 });
+INDICE_LTG.push({ titulo: "Cursos EAD Profissionalizantes (82 Cursos em 18 Categorias)", cat: "Educação • Certificado Nacional", preco: "A partir de R$ 49", url: BASE_LTG + "cursos.html", tags: "curso ead certificado excel word autocad photoshop admin contabilidade rh farmacia vendas" });
+document.addEventListener("DOMContentLoaded", () => {
+  const ft = document.querySelector("footer");
+  if (ft && !document.getElementById("selo-mp-ltg")) {
+    const bar = document.createElement("div");
+    bar.id = "selo-mp-ltg";
+    bar.className = "max-w-6xl mx-auto px-4 pb-6 pt-2 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-blue-900/40 text-xs text-slate-400";
+    bar.innerHTML = '<div class="flex flex-wrap items-center gap-2"><span class="px-2.5 py-1 rounded-lg bg-sky-500/15 border border-sky-500/30 text-sky-300 font-bold"><i class="fa-solid fa-handshake-simple mr-1"></i>Pagamentos via Mercado Pago</span><span>Pix • Boleto Bancário • Cartão em até 12x</span></div><div class="flex items-center gap-3 text-base"><span class="text-xs text-slate-400">Siga a LTG:</span><a href="https://instagram.com" target="_blank" aria-label="Instagram" class="hover:text-pink-400"><i class="fa-brands fa-instagram"></i></a><a href="https://facebook.com" target="_blank" aria-label="Facebook" class="hover:text-blue-400"><i class="fa-brands fa-facebook"></i></a><a href="https://youtube.com" target="_blank" aria-label="YouTube" class="hover:text-rose-500"><i class="fa-brands fa-youtube"></i></a><a href="https://api.whatsapp.com/send?phone=5514996481365" target="_blank" aria-label="WhatsApp" class="hover:text-emerald-400"><i class="fa-brands fa-whatsapp"></i></a></div>';
+    ft.prepend(bar);
+  }
+  if (!localStorage.getItem("ltg_cookies_ok")) {
+    const ck = document.createElement("div");
+    ck.className = "fixed bottom-4 left-4 right-4 md:left-auto md:right-6 md:max-w-md z-50 bg-[#0B1D3A]/95 backdrop-blur border border-cyan-500/40 rounded-2xl p-4 shadow-2xl flex items-center justify-between gap-3 text-xs text-slate-200";
+    ck.innerHTML = '<span>Nosso site utiliza cookies para entregar uma melhor experiência durante a navegação.</span><button id="btn-ck-ltg" class="px-3.5 py-2 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-extrabold shrink-0 cursor-pointer">Prosseguir</button>';
+    document.body.appendChild(ck);
+    document.getElementById("btn-ck-ltg").onclick = () => { localStorage.setItem("ltg_cookies_ok", "1"); ck.remove(); };
+  }
+});
