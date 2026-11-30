@@ -58,3 +58,11 @@ document.addEventListener("DOMContentLoaded", () => {
     document.getElementById("btn-ck-ltg").onclick = () => { localStorage.setItem("ltg_cookies_ok", "1"); ck.remove(); };
   }
 });
+document.addEventListener("DOMContentLoaded", () => {
+  if (document.getElementById("nav-topo-base-ltg")) return;
+  const nav = document.createElement("div");
+  nav.id = "nav-topo-base-ltg";
+  nav.className = "fixed bottom-5 left-4 z-40 flex flex-col gap-2";
+  nav.innerHTML = '<button onclick="window.scrollTo({top:0,behavior:\'smooth\'})" title="Ir para o topo" class="w-10 h-10 rounded-full bg-[#0B1D3A]/90 hover:bg-cyan-500 text-cyan-400 hover:text-slate-950 border border-cyan-500/40 shadow-lg flex items-center justify-center transition cursor-pointer"><i class="fa-solid fa-arrow-up text-xs"></i></button><button onclick="window.scrollTo({top:document.body.scrollHeight,behavior:\'smooth\'})" title="Ir para o final" class="w-10 h-10 rounded-full bg-[#0B1D3A]/90 hover:bg-amber-400 text-amber-400 hover:text-slate-950 border border-amber-500/40 shadow-lg flex items-center justify-center transition cursor-pointer"><i class="fa-solid fa-arrow-down text-xs"></i></button>';
+  document.body.appendChild(nav);
+});
