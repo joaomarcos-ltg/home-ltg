@@ -1,7 +1,7 @@
 const BASE_LTG = "https://legiaotecnica.com.br/";
 const INDICE_LTG = [
   { titulo: "Implantação & Configuração de PABX VoIP", cat: "Empresas • Remoto & Presencial", preco: "A partir de R$ 199", url: BASE_LTG + "servicos.html", tags: "pabx voip asterisk issabel freepbx ramal ip ura tronco sip telefonia central telefonica" },
-  { titulo: "Suporte Remoto Express (Windows & Linux)", cat: "Remoto • Brasil Todo", preco: "A partir de R$ 49", url: BASE_LTG + "servicos.html", tags: "suporte remoto anydesk lentidao virus impressora windows linux erro" },
+  { titulo: "Suporte Remoto Express (Windows & Linux)", cat: "Remoto • Brasil Todo", preco: "A partir de R$ 29,90", url: BASE_LTG + "servicos.html", tags: "suporte remoto anydesk lentidao virus impressora windows linux erro" },
   { titulo: "Restauração de Notebooks & PCs Antigos com Linux", cat: "Presencial • Raio 50 km", preco: "A partir de R$ 79", url: BASE_LTG + "servicos.html", tags: "notebook antigo lento restauracao linux mint zorin ubuntu computador travando" },
   { titulo: "Formatação Limpa, Backup & Otimização", cat: "Presencial • Raio 50 km", preco: "A partir de R$ 89", url: BASE_LTG + "servicos.html", tags: "formatacao backup windows 10 11 linux drivers otimizacao" },
   { titulo: "Limpeza Interna, Pasta Térmica & Upgrade SSD", cat: "Presencial • Raio 50 km", preco: "A partir de R$ 69", url: BASE_LTG + "servicos.html", tags: "limpeza interna pasta termica cooler aquecendo ssd memoria ram upgrade hardware" },
@@ -40,7 +40,7 @@ document.addEventListener("DOMContentLoaded", () => {
     box.innerHTML = achados.length ? achados.map(i => `<a href="${i.url}" class="flex items-center justify-between gap-3 p-3.5 hover:bg-slate-800/90 border-b border-slate-800 last:border-0 transition"><div><span class="text-[10px] font-bold uppercase text-cyan-400 block">${i.cat}</span><strong class="text-xs sm:text-sm text-white">${i.titulo}</strong></div><span class="text-xs font-extrabold text-emerald-400 shrink-0">${i.preco} →</span></a>`).join("") : `<div class="p-4 text-xs text-slate-400">Nenhum item encontrado para "<strong class="text-white">${input.value}</strong>". <a href="https://api.whatsapp.com/send?phone=5514996481365" target="_blank" class="text-emerald-400 underline ml-1">Consultar no WhatsApp</a></div>`;
   });
 });
-INDICE_LTG.push({ titulo: "Cursos EAD Profissionalizantes (82 Cursos em 18 Categorias)", cat: "Educação • Certificado Nacional", preco: "A partir de R$ 49", url: BASE_LTG + "cursos.html", tags: "curso ead certificado excel word autocad photoshop admin contabilidade rh farmacia vendas" });
+INDICE_LTG.push({ titulo: "Cursos EAD Profissionalizantes (82 Cursos em 18 Categorias)", cat: "Educação • Certificado Nacional", preco: "A partir de R$ 29,90", url: BASE_LTG + "cursos.html", tags: "curso ead certificado excel word autocad photoshop admin contabilidade rh farmacia vendas" });
 document.addEventListener("DOMContentLoaded", () => {
   const ft = document.querySelector("footer");
   if (ft && !document.getElementById("selo-mp-ltg")) {
