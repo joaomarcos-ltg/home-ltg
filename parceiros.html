@@ -88,7 +88,7 @@
     <div class="rounded-3xl bg-gradient-to-r from-[#0B1D3A] via-blue-950 to-[#0B1D3A] border border-blue-800/60 p-6 sm:p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-xl">
       <div>
         <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-mono uppercase mb-3">
-          <i class="fa-solid fa-circle-check"></i> Tabela Vigente • Criação de Sites
+          <i class="fa-solid fa-circle-check"></i> Tabela Vigente • Sites &amp; Cartões Digitais
         </span>
         <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Tabela Comercial &amp; Comissões (20%)</h1>
         <p class="text-sm text-slate-300 mt-2 max-w-2xl">
@@ -128,7 +128,7 @@
     <div class="bg-[#0B1D3A]/70 border border-blue-800/50 rounded-3xl overflow-hidden shadow-2xl">
       <div class="p-6 border-b border-blue-800/50 flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
-          <h2 class="text-lg font-extrabold text-white">Pacotes de Desenvolvimento Web</h2>
+          <h2 class="text-lg font-extrabold text-white">Soluções Web &amp; Cartões Inteligentes</h2>
           <p class="text-xs text-slate-400">Simule um desconto ao cliente para visualizar o valor final e sua comissão de 20%</p>
         </div>
 
@@ -252,6 +252,53 @@
               </td>
             </tr>
 
+
+            <tr class="hover:bg-blue-950/40 transition border-t-2 border-blue-800/60" data-preco="99" data-nome="Cartão Digital Interativo (QR Code)">
+              <td class="py-4 px-5">
+                <span class="font-bold text-white block">5. Cartão Digital Interativo</span>
+                <span class="text-xs text-slate-400">Link personalizado + QR Code (Sem chip)</span>
+              </td>
+              <td class="py-4 px-5 text-xs text-slate-300">
+                Botões diretos para WhatsApp, PIX, localização, redes sociais e salvar contato na agenda.
+                <a href="https://www.e4card.com.br/site/?cartao=legiao-tecnica-group" target="_blank" class="mt-1.5 inline-flex items-center gap-1 text-[11px] font-semibold text-amber-400 hover:text-amber-300 underline underline-offset-2">
+                  <i class="fa-solid fa-eye"></i> Ver exemplo (Cartão Digital)
+                </a>
+              </td>
+              <td class="py-4 px-5 text-slate-400 whitespace-nowrap">R$ 99,00</td>
+              <td class="py-4 px-5 text-amber-300 font-semibold whitespace-nowrap col-desconto">- R$ 0,00</td>
+              <td class="py-4 px-5 font-extrabold text-white whitespace-nowrap col-final">R$ 99,00</td>
+              <td class="py-4 px-5 font-extrabold text-emerald-400 whitespace-nowrap col-comissao">R$ 19,80</td>
+              <td class="py-4 px-5 text-right whitespace-nowrap">
+                <button type="button" onclick="indicarPacote(this)" class="px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs transition inline-flex items-center gap-1 cursor-pointer">
+                  <i class="fa-brands fa-whatsapp"></i> Indicar
+                </button>
+              </td>
+            </tr>
+
+            <tr class="hover:bg-blue-950/40 transition" data-preco="189" data-nome="Cartão Físico Inteligente NFC">
+              <td class="py-4 px-5">
+                <div class="flex items-center gap-2 flex-wrap">
+                  <span class="font-bold text-white">6. Cartão Físico Chip NFC</span>
+                  <span class="px-2 py-0.5 rounded bg-cyan-500/20 text-cyan-300 text-[10px] font-bold uppercase">Aproximação</span>
+                </div>
+                <span class="text-xs text-slate-400">Cartão físico gravado + Perfil Digital</span>
+              </td>
+              <td class="py-4 px-5 text-xs text-slate-300">
+                Cartão físico personalizado com tecnologia por aproximação (NFC) + QR Code + perfil online vitalício.
+                <a href="https://airgo.bio/legiaotecnica" target="_blank" class="mt-1.5 inline-flex items-center gap-1 text-[11px] font-semibold text-amber-400 hover:text-amber-300 underline underline-offset-2">
+                  <i class="fa-solid fa-eye"></i> Ver exemplo (Cartão NFC)
+                </a>
+              </td>
+              <td class="py-4 px-5 text-slate-400 whitespace-nowrap">R$ 189,00</td>
+              <td class="py-4 px-5 text-amber-300 font-semibold whitespace-nowrap col-desconto">- R$ 0,00</td>
+              <td class="py-4 px-5 font-extrabold text-white whitespace-nowrap col-final">R$ 189,00</td>
+              <td class="py-4 px-5 font-extrabold text-emerald-400 whitespace-nowrap col-comissao">R$ 37,80</td>
+              <td class="py-4 px-5 text-right whitespace-nowrap">
+                <button type="button" onclick="indicarPacote(this)" class="px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs transition inline-flex items-center gap-1 cursor-pointer">
+                  <i class="fa-brands fa-whatsapp"></i> Indicar
+                </button>
+              </td>
+            </tr>
           </tbody>
         </table>
       </div>
@@ -272,22 +319,30 @@
         </div>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
         <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-4">
-          <label class="text-xs font-bold text-white block">Landing Pages (<span id="lbl-com-390">R$ 78</span>/un)</label>
+          <label class="text-xs font-bold text-white block">Landing Pages (<span id="lbl-com-390">R$ 78,00</span>/un)</label>
           <input type="number" min="0" max="50" value="0" data-preco="390" id="sim-390" class="sim-input mt-2 w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white font-bold text-sm" />
         </div>
         <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-4">
-          <label class="text-xs font-bold text-white block">Sites Express (<span id="lbl-com-590">R$ 118</span>/un)</label>
+          <label class="text-xs font-bold text-white block">Sites Express (<span id="lbl-com-590">R$ 118,00</span>/un)</label>
           <input type="number" min="0" max="50" value="3" data-preco="590" id="sim-590" class="sim-input mt-2 w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white font-bold text-sm" />
         </div>
         <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-4">
-          <label class="text-xs font-bold text-white block">Sites Profissionais (<span id="lbl-com-890">R$ 178</span>/un)</label>
+          <label class="text-xs font-bold text-white block">Sites Profissionais (<span id="lbl-com-890">R$ 178,00</span>/un)</label>
           <input type="number" min="0" max="50" value="0" data-preco="890" id="sim-890" class="sim-input mt-2 w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white font-bold text-sm" />
         </div>
         <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-4">
-          <label class="text-xs font-bold text-white block">Site + Simulador (<span id="lbl-com-1290">R$ 258</span>/un)</label>
+          <label class="text-xs font-bold text-white block">Site + Simulador (<span id="lbl-com-1290">R$ 258,00</span>/un)</label>
           <input type="number" min="0" max="50" value="0" data-preco="1290" id="sim-1290" class="sim-input mt-2 w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white font-bold text-sm" />
+        </div>
+        <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-4">
+          <label class="text-xs font-bold text-white block">Cartão Digital QR (<span id="lbl-com-99">R$ 19,80</span>/un)</label>
+          <input type="number" min="0" max="100" value="2" data-preco="99" id="sim-99" class="sim-input mt-2 w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white font-bold text-sm" />
+        </div>
+        <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-4">
+          <label class="text-xs font-bold text-white block">Cartão Físico NFC (<span id="lbl-com-189">R$ 37,80</span>/un)</label>
+          <input type="number" min="0" max="100" value="2" data-preco="189" id="sim-189" class="sim-input mt-2 w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white font-bold text-sm" />
         </div>
       </div>
     </div>
