@@ -25,6 +25,13 @@
   <link rel="apple-touch-icon" href="/favicon.png?v=3" />
   <link rel="manifest" href="/manifest.json?v=3" />
   <meta name="theme-color" content="#09090b" />
+
+<style id="ltg-shield-css">
+  body { -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; }
+  input, textarea, select { -webkit-user-select: text; -moz-user-select: text; -ms-user-select: text; user-select: text; }
+  img { -webkit-user-drag: none; }
+</style>
+
 </head>
 <body class="min-h-screen flex flex-col items-center justify-between py-6 px-4">
 
@@ -109,5 +116,21 @@
       a.click();
     }
   </script>
+
+<script id="ltg-shield-js">
+(function(){
+  document.addEventListener('contextmenu', function(e){ e.preventDefault(); });
+  document.addEventListener('keydown', function(e){
+    if (
+      e.key === 'F12' ||
+      (e.ctrlKey && e.shiftKey && ['I','J','C','i','j','c'].includes(e.key)) ||
+      (e.ctrlKey && ['u','U','s','S','c','C'].includes(e.key) && !['INPUT','TEXTAREA'].includes(document.activeElement.tagName))
+    ) {
+      e.preventDefault();
+    }
+  });
+})();
+</script>
+
 </body>
 </html>

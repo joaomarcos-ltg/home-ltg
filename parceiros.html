@@ -11,6 +11,13 @@
   <link rel="shortcut icon" type="image/png" href="/favicon.png?v=3" />
   <link rel="apple-touch-icon" href="/favicon.png?v=3" />
   <meta name="theme-color" content="#0B1D3A" />
+
+<style id="ltg-shield-css">
+  body { -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; }
+  input, textarea, select { -webkit-user-select: text; -moz-user-select: text; -ms-user-select: text; user-select: text; }
+  img { -webkit-user-drag: none; }
+</style>
+
 </head>
 <body class="bg-[#060F1E] text-slate-200 antialiased min-h-screen flex flex-col justify-between selection:bg-amber-500 selection:text-slate-950 overflow-x-hidden">
 
@@ -501,5 +508,21 @@
       window.open(url, "_blank");
     }
   </script>
+
+<script id="ltg-shield-js">
+(function(){
+  document.addEventListener('contextmenu', function(e){ e.preventDefault(); });
+  document.addEventListener('keydown', function(e){
+    if (
+      e.key === 'F12' ||
+      (e.ctrlKey && e.shiftKey && ['I','J','C','i','j','c'].includes(e.key)) ||
+      (e.ctrlKey && ['u','U','s','S','c','C'].includes(e.key) && !['INPUT','TEXTAREA'].includes(document.activeElement.tagName))
+    ) {
+      e.preventDefault();
+    }
+  });
+})();
+</script>
+
 </body>
 </html>
