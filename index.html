@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth" class="overflow-x-hidden">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Legião Técnica Group | Sites Sob Medida, Google Meu Negócio, Cartões NFC & Cibersegurança</title>
+  <meta name="description" content="Especialistas em Presença e Proteção Digital: Criação de Sites Sob Medida, Google Meu Negócio (GMN), Cartões de Visitas com Chip NFC, Cibersegurança e Mini Aplicativos. Base em Guaiçara - SP e atendimento Brasil." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            obsidian: '#06070a',
+            surface: '#0e1117',
+            card: '#141821',
+            gold: {
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .hero-parallax {
+      background-image: 
+        linear-gradient(to bottom, rgba(6, 7, 10, 0.84) 0%, rgba(6, 7, 10, 0.94) 100%),
+        linear-gradient(to right, rgba(245, 158, 11, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(245, 158, 11, 0.05) 1px, transparent 1px),
+        url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1920&q=85');
+      background-size: cover, 48px 48px, 48px 48px, cover;
+      background-position: center;
+      background-attachment: fixed, scroll, scroll, fixed;
+    }
+    .mid-parallax {
+      background-image: 
+        linear-gradient(rgba(6, 7, 10, 0.82), rgba(6, 7, 10, 0.92)),
+        url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1920&q=85');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+    @media (max-width: 768px) {
+      .hero-parallax, .mid-parallax {
+        background-attachment: scroll;
+      }
+    }
+    .glow-amber {
+      box-shadow: 0 0 60px -15px rgba(245, 158, 11, 0.22);
+    }
+    .gradient-gold {
+      background: linear-gradient(135deg, #fde68a 0%, #f59e0b 55%, #d97706 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+  <script defer src="/_vercel/insights/script.js"></script>
+
+  <link rel="icon" type="image/png" href="/favicon.png?v=3" />
+  <link rel="shortcut icon" type="image/png" href="/favicon.png?v=3" />
+  <link rel="apple-touch-icon" href="/favicon.png?v=3" />
+  <link rel="manifest" href="/manifest.json?v=3" />
+  <meta name="theme-color" content="#09090b" />
+
+<style id="ltg-shield-css">
+  body { -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; }
+  input, textarea, select { -webkit-user-select: text; -moz-user-select: text; -ms-user-select: text; user-select: text; }
+  img { -webkit-user-drag: none; }
+</style>
+
+
+<style id="ltg-i18n-style">
+  .goog-te-banner-frame.skiptranslate, .goog-te-gadget-icon, #goog-gt-tt, .goog-te-balloon-frame { display: none !important; }
+  body { top: 0px !important; }
+  .skiptranslate { display: none !important; }
+  font { background-color: transparent !important; box-shadow: none !important; }
+</style>
+
+</head>
+<body class="bg-obsidian text-slate-200 font-sans antialiased selection:bg-gold-500 selection:text-obsidian overflow-x-hidden">
+
+  <!-- BARRA SUPERIOR DE STATUS & CONTATO RÁPIDO -->
+  <div class="bg-surface border-b border-slate-800/80 py-2 px-4 text-xs">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 text-slate-400">
+        <span class="relative flex h-2 w-2">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+        </span>
+        <span>Base em <strong class="text-slate-200">Guaiçara - SP</strong> • Atendimento & Envios Brasil</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="https://mapa.legiaotecnica.com.br" class="text-slate-300 hover:text-gold-400 transition-colors flex items-center gap-1.5">
+          <i class="fa-solid fa-sitemap text-gold-400"></i>
+          <span>Mapa do Site</span>
+        </a>
+        <span class="text-slate-700">|</span>
+        <button type="button" onclick="abrirSuporteRemoto()" class="text-cyan-300 hover:text-amber-400 font-bold transition inline-flex items-center gap-1.5 cursor-pointer">
+            <i class="fa-solid fa-headset"></i> Suporte Remoto
+          </button>
+          <span class="text-slate-700">|</span>
+          <a href="https://wa.me/5514996481365" target="_blank" class="text-emerald-400 hover:text-emerald-300 font-semibold flex items-center gap-1.5">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>(14) 99648-1365</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR PRINCIPAL -->
+  <header class="sticky top-0 z-40 bg-[#0B1D3A]/95 backdrop-blur-xl border-b border-blue-800/60 shadow-lg shadow-blue-950/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-2.5 group min-w-0">
+        <img src="img/nfc/ltg-icon.png" alt="Logo Legião Técnica Group" class="w-9 h-9 sm:w-11 sm:h-11 rounded-xl object-cover border border-amber-500/40 shadow-md shrink-0" />
+        <div>
+          <span class="text-lg sm:text-xl font-extrabold text-white tracking-tight block leading-none">
+            Legião Técnica <span class="text-gold-400">Group</span>
+          </span>
+          <span class="font-mono text-[10px] tracking-[0.18em] text-slate-400 uppercase mt-1 block">
+            SITES • GMN • CARTÕES NFC • CIBERSEGURANÇA
+          </span>
+        </div>
+      </a>
+
+      <!-- Navegação Desktop -->
+      <nav class="hidden xl:flex items-center gap-6 text-xs font-semibold text-slate-300">
+        <a href="https://seguranca.legiaotecnica.com.br" class="hover:text-rose-400 transition-colors flex items-center gap-1.5"><i class="fa-solid fa-shield-halved text-rose-400"></i> Cibersegurança</a>
+        <a href="https://sites.legiaotecnica.com.br" class="hover:text-emerald-400 transition-colors">Criação de Sites</a>
+        <a href="modelos-cartoes.html" class="hover:text-amber-400 transition-colors">Criação de Cartões</a>
+        <a href="servicos.html" class="hover:text-cyan-400 transition-colors flex items-center gap-1.5"><i class="fa-solid fa-screwdriver-wrench text-cyan-400"></i> Tabela TI & VoIP</a>
+        </nav>
+
+      <!-- Botões de Ação -->
+      <div class="flex items-center gap-2.5">
+        <div id="ltg-lang-switcher" class="notranslate inline-flex items-center gap-1 bg-slate-900/90 border border-slate-700/80 rounded-xl p-1 text-[11px] font-extrabold tracking-wider"><button type="button" onclick="ltgSetLang('pt')" id="ltg-lang-pt" class="px-2 py-1 rounded-lg bg-amber-400 text-slate-950 transition cursor-pointer">PT</button><button type="button" onclick="ltgSetLang('en')" id="ltg-lang-en" class="px-2 py-1 rounded-lg text-slate-300 hover:text-white transition cursor-pointer">EN</button><button type="button" onclick="ltgSetLang('es')" id="ltg-lang-es" class="px-2 py-1 rounded-lg text-slate-300 hover:text-white transition cursor-pointer">ES</button></div>
+        <a href="https://apps.legiaotecnica.com.br" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-card hover:bg-slate-800 text-slate-200 border border-slate-700/80 text-xs font-bold transition-all">
+          <i class="fa-solid fa-shapes text-gold-400"></i>
+          <span>Central de Apps</span>
+        </a>
+        <a href="#atendimento" class="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-obsidian text-xs sm:text-sm font-extrabold transition-all shadow-lg shadow-gold-500/20">
+          <span>Falar no WhatsApp</span>
+          <i class="fa-brands fa-whatsapp text-sm"></i>
+        </a>
+        <button id="btnMenuMobile" type="button" aria-label="Abrir Menu" class="xl:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl bg-blue-950/90 hover:bg-blue-900 border border-blue-700/70 text-white text-lg transition">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+    <!-- MENU MOBILE (SANDUÍCHE) -->
+    <div id="menuMobileDrawer" class="hidden xl:hidden bg-[#08152B] border-t border-blue-800/60 px-4 py-4 space-y-2 text-sm font-semibold text-slate-200">
+      <a href="https://seguranca.legiaotecnica.com.br" class="flex items-center gap-2.5 py-1 px-3 text-xs sm:text-sm rounded-lg hover:bg-blue-950/80 transition"><i class="fa-solid fa-shield-halved text-rose-400 w-4"></i> Cibersegurança</a>
+      <a href="https://sites.legiaotecnica.com.br" class="flex items-center gap-2.5 py-1 px-3 text-xs sm:text-sm rounded-lg hover:bg-blue-950/80 transition"><i class="fa-solid fa-globe text-emerald-400 w-4"></i> Criação de Sites</a>
+      <a href="modelos-cartoes.html" class="flex items-center gap-2.5 py-1 px-3 text-xs sm:text-sm rounded-lg hover:bg-blue-950/80 transition"><i class="fa-solid fa-id-card text-amber-400 w-4"></i> Criação de Cartões</a>
+      <a href="portfolio.html" class="flex items-center gap-2.5 py-1 px-3 text-xs sm:text-sm rounded-lg hover:bg-blue-950/80 transition"><i class="fa-solid fa-briefcase text-amber-400 w-4"></i> Portfólio &amp; Cases</a>
+      <a href="https://apps.legiaotecnica.com.br" class="flex items-center gap-2.5 py-1 px-3 text-xs sm:text-sm rounded-lg hover:bg-blue-950/80 transition"><i class="fa-solid fa-shapes text-gold-400 w-4"></i> Central de Mini Apps</a>
+      
+      </div>
+  </header>
+<div class="max-w-2xl mx-auto px-4 pt-6 relative z-30"><div class="relative"><i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-cyan-400 text-sm"></i><input id="campo-busca-ltg" type="search" placeholder="Busque por serviço: site profissional, Google Maps, cartão NFC, cibersegurança..." class="w-full pl-11 pr-4 py-3 rounded-2xl bg-slate-900/95 border border-cyan-500/40 text-xs sm:text-sm text-white placeholder-slate-400 focus:outline-none focus:border-cyan-400 shadow-lg"/></div><div id="resultados-busca-ltg" class="hidden mt-2 bg-[#0B1D3A] border border-cyan-500/40 rounded-2xl shadow-2xl overflow-hidden"></div></div>
+
+  <!-- HERO SECTION COM PARALLAX -->
+  <section class="relative hero-parallax pt-20 pb-24 lg:pt-28 lg:pb-32 border-b border-slate-800/80 overflow-hidden">
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[720px] h-[340px] bg-gold-500/10 blur-[120px] rounded-full pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="max-w-3xl mx-auto text-center">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-card/90 border border-gold-500/30 text-gold-400 font-mono text-xs font-semibold mb-7">
+          <i class="fa-solid fa-bolt"></i>
+          <span>BASE SP & BRASIL • SOLUÇÕES WEB & ECOSSISTEMA DIGITAL</span>
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.1] mb-6">
+          <span class="gradient-gold">Sites, Cartões NFC & Web</span> com Engenharia e Inovação Digital.
+        </h1>
+
+        <p class="text-slate-300 text-base sm:text-xl leading-relaxed mb-10 max-w-2xl mx-auto">
+          Desenvolvemos Sites de Alta Performance, posicionamento no Google Meu Negócio (GMN), Cartões Digitais com chip NFC, Blindagem Cibernética e Ferramentas Web sob medida.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+          
+          <a href="#atendimento" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-card/90 hover:bg-slate-800 text-white border border-slate-700 font-bold px-8 py-4 rounded-xl text-base transition-all">
+            <i class="fa-brands fa-whatsapp text-emerald-400 text-lg"></i>
+            <span>Solicitar Atendimento</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Barra de Métricas / Pilares -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mt-16 pt-12 border-t border-slate-800/80">
+        <div class="bg-card/75 backdrop-blur-sm p-5 rounded-2xl border border-slate-800/90 text-center">
+          <p class="font-mono text-2xl sm:text-3xl font-bold text-amber-400">Sites &amp; SEO</p>
+          <p class="text-xs sm:text-sm text-slate-400 mt-1">Páginas Rápidas, Responsivas & Otimizadas</p>
+        </div>
+        <div class="bg-card/75 backdrop-blur-sm p-5 rounded-2xl border border-slate-800/90 text-center">
+          <p class="font-mono text-2xl sm:text-3xl font-bold text-violet-400">Google Maps</p>
+          <p class="text-xs sm:text-sm text-slate-400 mt-1">Google Meu Negócio, Destaque & Buscas Locais</p>
+        </div>
+        <div class="bg-card/75 backdrop-blur-sm p-5 rounded-2xl border border-slate-800/90 text-center">
+          <p class="font-mono text-2xl sm:text-3xl font-bold text-cyan-400">Cartões NFC</p>
+          <p class="text-xs sm:text-sm text-slate-400 mt-1">Cartão Digital Interativo, QR Code & Aproximação</p>
+        </div>
+        <div class="bg-card/75 backdrop-blur-sm p-5 rounded-2xl border border-slate-800/90 text-center">
+          <p class="font-mono text-2xl sm:text-3xl font-bold text-emerald-400">Blindagem</p>
+          <p class="text-xs sm:text-sm text-slate-400 mt-1">Cibersegurança, Prevenção a Fraudes & Mini Apps</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 1: OS 3 PILARES DA ENGENHARIA & MANUTENÇÃO TÉCNICA -->
+
+  <!-- SEÇÃO 2: ECOSSISTEMA DIGITAL, SEGURANÇA, WEB & EDUCAÇÃO -->
+  <section id="ecossistema" class="py-24 bg-obsidian border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
+        <div>
+          <span class="font-mono text-gold-400 text-xs font-bold tracking-[0.2em] uppercase">Plataformas & Soluções Digitais</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Ecossistema Completo Legião Técnica</h2>
+          <p class="text-slate-400 text-sm sm:text-base mt-2 max-w-2xl">Navegue diretamente pelas nossas plataformas de prevenção a fraudes, criação de sites, cartões digitais NFC, ferramentas web e dicas úteis.</p>
+        </div>
+        <a href="https://mapa.legiaotecnica.com.br" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-card hover:bg-slate-800 text-gold-400 border border-gold-500/30 font-extrabold text-xs transition-all shrink-0">
+          <i class="fa-solid fa-sitemap"></i>
+          <span>Ver Árvore Completa no Mapa do Site</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- 4. Cibersegurança -->
+        <a href="https://seguranca.legiaotecnica.com.br" class="group bg-card p-6 rounded-2xl border border-slate-800 hover:border-rose-500/60 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-11 h-11 rounded-xl bg-rose-500/10 text-rose-400 flex items-center justify-center text-lg border border-rose-500/20 group-hover:scale-110 transition-transform">
+                <i class="fa-solid fa-shield-halved"></i>
+              </div>
+              <span class="font-mono text-[10px] text-rose-400 uppercase font-bold">PREVENÇÃO & ÁUDIO</span>
+            </div>
+            <h3 class="text-lg font-bold text-white group-hover:text-rose-400 transition-colors">Cibersegurança & Fraudes</h3>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed">Enciclopédia preventiva contra golpes digitais, phishing, fraudes bancárias/PIX e engenharia social com podcasts explicativos.</p>
+          </div>
+          <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-rose-400">
+            Acessar Enciclopédia <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </span>
+        </a>
+
+        <!-- 5. Criação de Sites -->
+        <a href="https://sites.legiaotecnica.com.br" class="group bg-card p-6 rounded-2xl border border-slate-800 hover:border-emerald-500/60 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-11 h-11 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-lg border border-emerald-500/20 group-hover:scale-110 transition-transform">
+                <i class="fa-solid fa-globe"></i>
+              </div>
+              <span class="font-mono text-[10px] text-emerald-400 uppercase font-bold">+42 MODELOS</span>
+            </div>
+            <h3 class="text-lg font-bold text-white group-hover:text-emerald-400 transition-colors">Criação de Sites & Google Maps</h3>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed">Páginas modernas de alto desempenho por segmento, otimização para buscas locais e cartões digitais interativos NFC.</p>
+          </div>
+          <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-emerald-400">
+            Explorar Catálogo de Sites <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </span>
+        </a>
+
+        <!-- 6. Central de Mini Apps -->
+        <a href="https://apps.legiaotecnica.com.br" class="group bg-card p-6 rounded-2xl border border-slate-800 hover:border-gold-500/60 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-11 h-11 rounded-xl bg-gold-500/10 text-gold-400 flex items-center justify-center text-lg border border-gold-500/20 group-hover:scale-110 transition-transform">
+                <i class="fa-solid fa-shapes"></i>
+              </div>
+              <span class="font-mono text-[10px] text-gold-400 uppercase font-bold">18 FERRAMENTAS</span>
+            </div>
+            <h3 class="text-lg font-bold text-white group-hover:text-gold-400 transition-colors">Central de Mini Aplicativos</h3>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed">Calculadoras Sites &amp; SEO, Lei de Ohm, IPv4, VoIP, Simulador de Locação, Estoque, Checklist de Pátio e Guia de Roçadeiras 2T.</p>
+          </div>
+          <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-gold-400">
+            Abrir Central de Apps <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </span>
+        </a>
+
+        <!-- 9. Cartões Digitais & NFC -->
+        <div class="bg-card p-6 rounded-2xl border border-slate-800 hover:border-amber-500/50 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-11 h-11 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-lg border border-amber-500/20">
+                <i class="fa-solid fa-id-card-clip"></i>
+              </div>
+              <span class="font-mono text-[10px] text-amber-400 uppercase font-bold">NETWORKING NFC</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Cartões Digitais & Chip NFC</h3>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed">Compartilhe todos os seus canais e contatos com um toque por aproximação ou QR Code permanente.</p>
+          </div>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <a href="cartao.html" target="_blank" class="flex-1 text-center py-2 px-2.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-[11px] font-bold text-slate-200 transition">
+              Sem Chip (QR)
+            </a>
+            <a href="https://airgo.bio/legiaotecnica" target="_blank" class="flex-1 text-center py-2 px-2.5 rounded-lg bg-amber-500/15 hover:bg-amber-500 hover:text-obsidian border border-amber-500/30 text-[11px] font-bold text-amber-300 transition">
+              Com Chip NFC
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAIXA VISUAL PARALLAX -->
+  <section class="relative py-24 mid-parallax border-b border-slate-800/80">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <span class="font-mono text-gold-400 text-xs font-bold tracking-[0.25em] uppercase">Padrão Técnico & Agilidade</span>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-3 leading-snug">
+        “Presença digital estratégica, velocidade em nuvem e identidade inteligente.”
+      </h2>
+      <p class="text-slate-300 text-sm sm:text-base mt-4 max-w-2xl mx-auto">
+        Base em Guaiçara - SP com atendimento técnico presencial na região e suporte remoto, desenvolvimento web e envios para todo o Brasil.
+      </p>
+    </div>
+  </section>
+
+  <!-- TRIAGEM INTELIGENTE DE ATENDIMENTO (CONVERSÃO WHATSAPP) -->
+  <section id="atendimento" class="py-24 bg-obsidian relative">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-card rounded-3xl border border-slate-800 p-6 sm:p-10 lg:p-12 glow-amber">
+        <div class="text-center max-w-xl mx-auto mb-10">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-500/10 text-emerald-400 font-mono text-xs font-bold">
+            <i class="fa-brands fa-whatsapp"></i> CANAL DIRETO • (14) 99648-1365
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-3">Como Podemos Ajudar Hoje?</h2>
+          <p class="text-slate-400 text-sm sm:text-base mt-2">Selecione o setor desejado abaixo para gerar sua solicitação estruturada diretamente no nosso WhatsApp.</p>
+        </div>
+
+        <form id="form-ltg" class="space-y-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+              <label class="block font-mono text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Seu Nome ou Empresa *</label>
+              <input type="text" id="ltg-nome" required placeholder="Ex: João Silva / Comercial Souza" class="w-full bg-obsidian border border-slate-700 focus:border-gold-500 rounded-xl px-4 py-3.5 text-white text-sm outline-none transition-colors" />
+            </div>
+
+            <div>
+              <label class="block font-mono text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Cidade / Estado *</label>
+              <input type="text" id="ltg-cidade" required placeholder="Ex: Guaiçara - SP" class="w-full bg-obsidian border border-slate-700 focus:border-gold-500 rounded-xl px-4 py-3.5 text-white text-sm outline-none transition-colors" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block font-mono text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Divisão / Setor de Atendimento *</label>
+            <select id="ltg-setor" class="w-full bg-obsidian border border-slate-700 focus:border-gold-500 rounded-xl px-4 py-3.5 text-white text-sm outline-none transition-colors">
+              <option value="Criação de Site Profissional / Google Meu Negócio">🌐 Criação de Site Profissional / Google Meu Negócio</option>
+              <option value="Cartão de Visita Digital / Cartão Físico NFC">💳 Cartão de Visita Digital / Cartão Físico NFC</option>
+              </select>
+          </div>
+
+          <div>
+            <label class="block font-mono text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Descreva Brevemente sua Necessidade</label>
+            <textarea id="ltg-detalhes" rows="3" placeholder="Ex: Preciso de um site profissional, cadastro no Google Maps ou cartão digital com chip NFC..." class="w-full bg-obsidian border border-slate-700 focus:border-gold-500 rounded-xl px-4 py-3 text-white text-sm outline-none transition-colors"></textarea>
+          </div>
+
+          <button type="submit" class="w-full bg-emerald-500 hover:bg-emerald-400 text-obsidian font-extrabold py-4 px-6 rounded-xl text-base flex items-center justify-center gap-3 transition-all shadow-lg shadow-emerald-500/20">
+            <i class="fa-brands fa-whatsapp text-xl"></i>
+            <span>Enviar Solicitação via WhatsApp</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ INSTITUCIONAL UNIFICADO (PADRÃO LTG) -->
+  <footer id="contato" class="border-t border-slate-800 bg-surface pt-14 pb-20 text-xs text-slate-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-10 mb-10">
+      
+      <!-- Sobre -->
+      <div>
+        <div class="flex items-center gap-2.5 mb-3">
+          <div class="w-8 h-8 rounded-lg bg-gold-500/10 text-slate-200 flex items-center justify-center border border-gold-500/20 text-sm">
+            <i class="fa-solid fa-cube"></i>
+          </div>
+          <span class="text-base font-extrabold text-white">Legião Técnica Group</span>
+        </div>
+        <p class="text-xs text-slate-400 leading-relaxed mb-4">
+          Especialistas em Presença e Proteção Digital: Criação de Sites Sob Medida, Google Meu Negócio (GMN), Cartões de Visitas com Chip NFC, Cibersegurança e Ferramentas Web.
+        </p>
+        <div class="flex items-center gap-2.5 text-slate-400">
+          
+          <a href=\"https://www.instagram.com/legiaotecnica.oficial/\" target=\"_blank\" rel=\"noopener\" aria-label="Instagram" class="w-8 h-8 rounded-lg bg-obsidian border border-slate-800 flex items-center justify-center hover:text-slate-200 transition"><i class="fa-brands fa-instagram"></i></a>
+          
+          
+        </div>
+      </div>
+
+      <!-- Canais de Contato -->
+      <div>
+        <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-3">Canais de Contato</h4>
+        <ul class="space-y-2.5 text-xs">
+          <li class="flex items-center gap-2">
+            <i class="fa-brands fa-whatsapp text-slate-200 text-sm"></i>
+            <a href="https://wa.me/5514996481365" target="_blank" class="hover:text-white transition">(14) 99648-1365 (WhatsApp Comercial)</a>
+          </li>
+          <li class="flex items-center gap-2">
+            <i class="fa-solid fa-envelope text-slate-200 text-xs"></i>
+            <a href="mailto:joaomarcos@legiaotecnica.com.br" class="hover:text-white transition">joaomarcos@legiaotecnica.com.br</a>
+          </li>
+          <li class="flex items-center gap-2">
+            <i class="fa-solid fa-location-dot text-rose-400 text-xs"></i>
+            <a href="https://www.google.com/maps/place/Guai%C3%A7ara,+SP,+16430-000" target="_blank" class="hover:text-white transition">
+              Base em Guaiçara - SP • Atendimento & Envios Brasil
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Cartões Digitais -->
+      <div>
+        <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-3">Cartão de Visitas & Acesso</h4>
+        <div class="space-y-2 text-xs">
+          <a href="cartao.html" target="_blank" class="block p-2.5 rounded-xl bg-obsidian border border-slate-800 hover:border-gold-500/40 text-slate-300 transition">
+            💳 Cartão de Visitas LTG - Digital (Sem Chip)
+          </a>
+          <a href="https://airgo.bio/legiaotecnica" target="_blank" class="block p-2.5 rounded-xl bg-obsidian border border-slate-800 hover:border-gold-500/40 text-slate-300 transition">
+            💳 Cartão de Visitas LTG - Com Chip (NFC)</a>
+          <a href="modelos-cartoes.html" class="block p-2.5 rounded-xl bg-obsidian border border-slate-800 hover:border-emerald-500/40 text-slate-200  transition">
+            🎨 Modelos de Cartões por Profissão (Sem Chip)
+          </a>
+          <a href="modelos-nfc.html" class="block p-2.5 rounded-xl bg-obsidian border border-slate-800 hover:border-gold-500/40 text-slate-200  transition">
+            🎨 Modelos de Cartões (NFC)
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Barra de Direitos e Governança Legal -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-slate-500">
+      <p>Legião Técnica Group © <span id="ano-ltg"></span> Direitos Reservados • Webmaster JM</p>
+      <div class="flex items-center gap-3 flex-wrap justify-center">
+        <a href="https://mapa.legiaotecnica.com.br" class="text-slate-200 hover:text-slate-200  transition">Mapa do Site</a>
+        <span>•</span>
+        <a href="https://termos.legiaotecnica.com.br/#lgpd" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 transition">LGPD</a>
+        <span>•</span>
+        <a href="https://termos.legiaotecnica.com.br/#termos" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 transition">Termos de Uso</a>
+        <span>•</span>
+        <a href="https://termos.legiaotecnica.com.br/#cookies" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 transition">Políticas de Cookies</a>
+        <span>•</span>
+        <a href="https://termos.legiaotecnica.com.br/#privacidade" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 transition">Política de Privacidade</a>
+          <span class="text-slate-700">•</span>
+          <a href="parceiros.html" class="hover:text-amber-400 transition inline-flex items-center gap-1"><i class="fa-solid fa-lock text-[10px]"></i> Área do Parceiro</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <a href="https://wa.me/5514996481365?text=Ol%C3%A1%20Legi%C3%A3o%20T%C3%A9cnica!%20Vim%20pelo%20site%20principal%20e%20gostaria%20de%20atendimento." target="_blank" aria-label="WhatsApp Legião Técnica" class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-400 text-obsidian flex items-center justify-center text-2xl shadow-2xl shadow-emerald-500/30 hover:scale-110 transition-transform">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- SCRIPTS (TRIAGEM WHATSAPP + CONTADOR DE VISITAS) -->
+  <script>
+    document.getElementById("ano-ltg").textContent = new Date().getFullYear();
+
+    document.getElementById("form-ltg").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const nome = document.getElementById("ltg-nome").value.trim();
+      const cidade = document.getElementById("ltg-cidade").value.trim();
+      const setor = document.getElementById("ltg-setor").value;
+      const detalhes = document.getElementById("ltg-detalhes").value.trim() || "Gostaria de mais informações.";
+
+      const mensagem = `Olá, *Legião Técnica Group*! Vim pelo portal oficial:\n\n` +
+                       `👤 *Nome/Empresa:* ${nome}\n` +
+                       `📍 *Cidade/UF:* ${cidade}\n` +
+                       `🎯 *Divisão:* ${setor}\n` +
+                       `📝 *Detalhes:* ${detalhes}`;
+
+      window.open(`https://wa.me/5514996481365?text=${encodeURIComponent(mensagem)}`, "_blank");
+    });
+  </script>
+  <script>
+    const btnMenuMobile = document.getElementById("btnMenuMobile");
+    const menuMobileDrawer = document.getElementById("menuMobileDrawer");
+    if (btnMenuMobile && menuMobileDrawer) {
+      btnMenuMobile.addEventListener("click", () => {
+        menuMobileDrawer.classList.toggle("hidden");
+      });
+    }
+  </script>
+
+  <!-- MODAL SUPORTE REMOTO LTG (ANYDESK OFICIAL - PADRÃO ÚNICO) -->
+  <div id="modal-suporte-remoto" class="hidden fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-[#0B1D3A] border border-cyan-500/40 rounded-3xl max-w-3xl w-full p-6 sm:p-8 shadow-2xl relative space-y-6 my-auto">
+      
+      <!-- Cabeçalho do Modal -->
+      <div class="flex items-start justify-between gap-4 border-b border-blue-800/60 pb-4">
+        <div class="flex items-center gap-3">
+          <div class="w-11 h-11 rounded-2xl bg-cyan-500/15 border border-cyan-500/40 text-cyan-400 flex items-center justify-center text-xl shrink-0">
+            <i class="fa-solid fa-desktop"></i>
+          </div>
+          <div>
+            <span class="text-[10px] font-mono uppercase tracking-widest text-cyan-400 block">Atendimento Online Rápido</span>
+            <h2 class="text-xl font-extrabold text-white">Central de Acesso Remoto LTG</h2>
+          </div>
+        </div>
+        <button type="button" onclick="fecharSuporteRemoto()" aria-label="Fechar" class="w-9 h-9 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-400 hover:text-white flex items-center justify-center cursor-pointer">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+        Utilizamos o <strong class="text-white">AnyDesk Oficial</strong> para diagnóstico e suporte técnico à distância. O programa é leve (~4 MB), roda sem precisar instalar no Windows e a conexão só acontece após a sua autorização na tela.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        
+        <!-- COLUNA 1: PASSO A PASSO ANYDESK -->
+        <div class="bg-slate-950/85 border border-rose-500/40 rounded-2xl p-5 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-0.5 rounded-full bg-rose-500/15 text-rose-300 text-[10px] font-bold uppercase">Passo a Passo • Windows / Mac / Linux</span>
+              <i class="fa-solid fa-laptop-medical text-xl text-rose-400"></i>
+            </div>
+            <h3 class="text-base font-extrabold text-white">Como iniciar o acesso remoto</h3>
+            
+            <ol class="text-xs text-slate-300 space-y-2.5 list-decimal list-inside leading-relaxed">
+              <li>Clique no botão vermelho abaixo para baixar o <strong>AnyDesk Oficial</strong>.</li>
+              <li>Abra o arquivo baixado (no Windows, roda direto <strong>sem precisar instalar</strong>).</li>
+              <li>Copie o código de <strong>9 ou 10 dígitos</strong> exibido em <em>"Este trabalho"</em>.</li>
+              <li>Envie esse código no nosso WhatsApp e clique em <strong>Aceitar</strong> quando solicitarmos o acesso.</li>
+            </ol>
+          </div>
+
+          <a href="https://anydesk.com/pt/downloads" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-extrabold text-xs text-center transition flex items-center justify-center gap-2">
+            <i class="fa-solid fa-download"></i> Baixar AnyDesk Oficial
+          </a>
+        </div>
+
+        <!-- COLUNA 2: SEGURANÇA E PRIVACIDADE -->
+        <div class="bg-slate-950/85 border border-cyan-500/40 rounded-2xl p-5 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-0.5 rounded-full bg-cyan-500/15 text-cyan-300 text-[10px] font-bold uppercase">Segurança & Controle Total</span>
+              <i class="fa-solid fa-shield-halved text-xl text-cyan-400"></i>
+            </div>
+            <h3 class="text-base font-extrabold text-white">Garantias do Atendimento LTG</h3>
+            
+            <ul class="text-xs text-slate-300 space-y-2.5 leading-relaxed">
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-check text-cyan-400 mt-0.5 shrink-0"></i>
+                <span><strong>Sem acesso oculto:</strong> você acompanha cada movimento do mouse na sua tela em tempo real.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-check text-cyan-400 mt-0.5 shrink-0"></i>
+                <span><strong>Encerramento imediato:</strong> basta fechar a janela do AnyDesk a qualquer momento para cortar a conexão.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-check text-cyan-400 mt-0.5 shrink-0"></i>
+                <span><strong>Zero rastros:</strong> como o arquivo é portátil no Windows, nada fica rodando em segundo plano após o suporte.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="py-2 px-3 rounded-xl bg-slate-900/90 border border-slate-800 text-[11px] text-slate-400 text-center">
+            Criptografia ponta a ponta TLS 1.2 / RSA 2048
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Rodapé do Modal: Botão Direto para WhatsApp -->
+      <div class="bg-emerald-950/40 border border-emerald-500/30 rounded-2xl p-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <div class="text-xs text-slate-300">
+          <strong class="text-emerald-300 block">Já está com o código na tela?</strong>
+          Envie os 9 ou 10 dígitos do AnyDesk diretamente para a bancada da Legião Técnica.
+        </div>
+        <a href="https://api.whatsapp.com/send?phone=5514996481365&text=Ol%C3%A1%20Legi%C3%A3o%20T%C3%A9cnica!%20Estou%20pronto%20para%20o%20suporte%20remoto.%20Meu%20c%C3%B3digo%20AnyDesk%20%C3%A9%3A%20" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs transition inline-flex items-center gap-2 shrink-0 whitespace-nowrap">
+          <i class="fa-brands fa-whatsapp text-sm"></i> Enviar Código AnyDesk
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function abrirSuporteRemoto() {
+      document.getElementById("modal-suporte-remoto").classList.remove("hidden");
+    }
+    function fecharSuporteRemoto() {
+      document.getElementById("modal-suporte-remoto").classList.add("hidden");
+    }
+    document.getElementById("modal-suporte-remoto")?.addEventListener("click", function(e) {
+      if (e.target === this) fecharSuporteRemoto();
+    });
+  </script>
+
+<script src="busca-ltg.js"></script>
+
+<div id="ltg-lgpd" class="hidden fixed bottom-4 left-4 right-4 md:left-auto md:right-6 md:max-w-md z-50 bg-slate-900/95 backdrop-blur-md border border-slate-700 border-l-4 border-l-emerald-500 text-slate-200 p-4 rounded-xl shadow-2xl">
+  <div class="flex items-start gap-3">
+    <i class="fa-solid fa-shield-halved text-emerald-400 text-lg mt-0.5"></i>
+    <div class="text-xs leading-relaxed">
+      <strong class="text-white block mb-1">Privacidade & Transparência (LGPD)</strong>
+      Utilizamos apenas recursos técnicos essenciais e métricas anônimas para segurança e desempenho da plataforma.
+      <div class="mt-3 flex justify-end">
+        <button onclick="localStorage.setItem('ltg_lgpd_ok','1');document.getElementById('ltg-lgpd').classList.add('hidden')" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-4 py-1.5 rounded-lg transition cursor-pointer">Entendi e concordo</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script>if(!localStorage.getItem('ltg_lgpd_ok')){document.getElementById('ltg-lgpd').classList.remove('hidden');}</script>
+
+
+<script id="ltg-shield-js">
+(function(){
+  document.addEventListener('contextmenu', function(e){ e.preventDefault(); });
+  document.addEventListener('keydown', function(e){
+    if (
+      e.key === 'F12' ||
+      (e.ctrlKey && e.shiftKey && ['I','J','C','i','j','c'].includes(e.key)) ||
+      (e.ctrlKey && ['u','U','s','S','c','C'].includes(e.key) && !['INPUT','TEXTAREA'].includes(document.activeElement.tagName))
+    ) {
+      e.preventDefault();
+    }
+  });
+})();
+</script>
+
+
+<div id="google_translate_element" style="position:fixed;left:-9999px;top:-9999px;"></div>
+<script>
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'pt',
+      includedLanguages: 'pt,en,es',
+      autoDisplay: false
+    }, 'google_translate_element');
+  }
+
+  function ltgGetRootDomain() {
+    var parts = location.hostname.split('.');
+    if (parts.length >= 3 && parts[parts.length - 1] === 'br') {
+      return '.' + parts.slice(-3).join('.');
+    }
+    if (parts.length >= 2) {
+      return '.' + parts.slice(-2).join('.');
+    }
+    return '';
+  }
+
+  function ltgUpdateLangButtons(lang) {
+    ['pt', 'en', 'es'].forEach(function(l) {
+      var btn = document.getElementById('ltg-lang-' + l);
+      if (!btn) return;
+      btn.className = (l === lang)
+        ? 'px-2 py-1 rounded-lg bg-amber-400 text-slate-950 transition cursor-pointer'
+        : 'px-2 py-1 rounded-lg text-slate-300 hover:text-white transition cursor-pointer';
+    });
+  }
+
+  function ltgSetLang(lang) {
+    localStorage.setItem('ltg_lang', lang);
+    ltgUpdateLangButtons(lang);
+    var rootDomain = ltgGetRootDomain();
+    if (lang === 'pt') {
+      document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+      if (rootDomain) document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; domain=' + rootDomain + '; path=/;';
+      var select = document.querySelector('.goog-te-combo');
+      if (select && select.value !== '') location.reload();
+      return;
+    }
+    var cookieVal = '/pt/' + lang;
+    document.cookie = 'googtrans=' + cookieVal + '; path=/;';
+    if (rootDomain) document.cookie = 'googtrans=' + cookieVal + '; domain=' + rootDomain + '; path=/;';
+    var select = document.querySelector('.goog-te-combo');
+    if (select) {
+      select.value = lang;
+      select.dispatchEvent(new Event('change'));
+    } else {
+      location.reload();
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', function() {
+    var saved = 'pt';
+    if (document.cookie.indexOf('googtrans=/pt/en') !== -1) saved = 'en';
+    if (document.cookie.indexOf('googtrans=/pt/es') !== -1) saved = 'es';
+    ltgUpdateLangButtons(saved);
+  });
+</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+</body>
+</html>
