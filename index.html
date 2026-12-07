@@ -151,6 +151,7 @@
 
       <!-- Botões de Ação -->
       <div class="flex items-center gap-2.5">
+        <div id="ltg-lang-switcher" class="notranslate inline-flex items-center gap-1 bg-slate-900/90 border border-slate-700/80 rounded-xl p-1 text-[11px] font-extrabold tracking-wider"><button type="button" onclick="ltgSetLang('pt')" id="ltg-lang-pt" class="px-2 py-1 rounded-lg bg-amber-400 text-slate-950 transition cursor-pointer">PT</button><button type="button" onclick="ltgSetLang('en')" id="ltg-lang-en" class="px-2 py-1 rounded-lg text-slate-300 hover:text-white transition cursor-pointer">EN</button><button type="button" onclick="ltgSetLang('es')" id="ltg-lang-es" class="px-2 py-1 rounded-lg text-slate-300 hover:text-white transition cursor-pointer">ES</button></div>
         <a href="https://apps.legiaotecnica.com.br" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-card hover:bg-slate-800 text-slate-200 border border-slate-700/80 text-xs font-bold transition-all">
           <i class="fa-solid fa-shapes text-gold-400"></i>
           <span>Central de Apps</span>
@@ -638,7 +639,7 @@
 </script>
 
 
-<div id="google_translate_element" class="hidden"></div>
+<div id="google_translate_element" style="position:fixed;left:-9999px;top:-9999px;"></div>
 <script>
   function googleTranslateElementInit() {
     new google.translate.TranslateElement({
