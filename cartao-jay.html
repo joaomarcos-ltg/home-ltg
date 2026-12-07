@@ -33,12 +33,7 @@
 </style>
 
 
-<style id="ltg-i18n-style">
-  .goog-te-banner-frame.skiptranslate, .goog-te-gadget-icon, #goog-gt-tt, .goog-te-balloon-frame { display: none !important; }
-  body { top: 0px !important; }
-  .skiptranslate { display: none !important; }
-  font { background-color: transparent !important; box-shadow: none !important; }
-</style>
+
 
 
 <style id="ltg-i18n-style">
@@ -47,7 +42,6 @@
   .skiptranslate { display: none !important; }
   font { background-color: transparent !important; box-shadow: none !important; }
 </style>
-
 </head>
 <body class="min-h-screen flex flex-col items-center justify-between py-6 px-4">
 
@@ -55,9 +49,7 @@
     <a href="modelos-cartoes.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700/80 text-xs text-slate-300 font-semibold transition">
       <i class="fa-solid fa-arrow-left text-orange-400"></i> Voltar aos Modelos
     </a>
-    <span class="px-2.5 py-1 rounded-full bg-orange-500/15 border border-orange-500/40 text-orange-300 text-[11px] font-bold uppercase tracking-wider">
-      Tech Edition &bull; LTG
-    </span>
+    <div id="ltg-lang-switcher" class="notranslate inline-flex items-center gap-1 bg-slate-900/90 border border-slate-700/80 rounded-xl p-1 text-[11px] font-extrabold tracking-wider shadow-sm"><button type="button" onclick="ltgSetLang('pt')" id="ltg-lang-pt" class="px-2 py-0.5 rounded-lg bg-orange-500 text-slate-950 transition cursor-pointer" title="Português">PT</button><button type="button" onclick="ltgSetLang('en')" id="ltg-lang-en" class="px-2 py-0.5 rounded-lg text-slate-300 hover:text-white transition cursor-pointer" title="English">EN</button><button type="button" onclick="ltgSetLang('es')" id="ltg-lang-es" class="px-2 py-0.5 rounded-lg text-slate-300 hover:text-white transition cursor-pointer" title="Español">ES</button></div>
   </div>
 
   <main class="w-full max-w-md rounded-3xl bg-slate-900/85 backdrop-blur-md border border-slate-700/80 shadow-[0_0_40px_rgba(249,115,22,0.12)] p-6 sm:p-8 text-center relative overflow-hidden">
@@ -149,60 +141,7 @@
 </script>
 
 
-<div id="google_translate_element" class="hidden"></div>
-<script>
-  function googleTranslateElementInit() {
-    new google.translate.TranslateElement({
-      pageLanguage: 'pt',
-      includedLanguages: 'pt,en,es',
-      autoDisplay: false
-    }, 'google_translate_element');
-  }
 
-  function ltgUpdateLangButtons(lang) {
-    ['pt', 'en', 'es'].forEach(function(l) {
-      var btn = document.getElementById('ltg-lang-' + l);
-      if (!btn) return;
-      if (l === lang) {
-        btn.className = 'px-2 py-1 rounded-lg bg-amber-400 text-slate-950 transition cursor-pointer';
-      } else {
-        btn.className = 'px-2 py-1 rounded-lg text-slate-300 hover:text-white transition cursor-pointer';
-      }
-    });
-  }
-
-  function ltgSetLang(lang) {
-    localStorage.setItem('ltg_lang', lang);
-    ltgUpdateLangButtons(lang);
-    if (lang === 'pt') {
-      document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
-      document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; domain=.' + location.hostname + '; path=/;';
-      var select = document.querySelector('.goog-te-combo');
-      if (select && select.value !== '') {
-        location.reload();
-      }
-      return;
-    }
-    var cookieVal = '/pt/' + lang;
-    document.cookie = 'googtrans=' + cookieVal + '; path=/;';
-    document.cookie = 'googtrans=' + cookieVal + '; domain=.' + location.hostname + '; path=/;';
-    var select = document.querySelector('.goog-te-combo');
-    if (select) {
-      select.value = lang;
-      select.dispatchEvent(new Event('change'));
-    } else {
-      location.reload();
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', function() {
-    var saved = localStorage.getItem('ltg_lang') || 'pt';
-    if (document.cookie.indexOf('googtrans=/pt/en') !== -1) saved = 'en';
-    if (document.cookie.indexOf('googtrans=/pt/es') !== -1) saved = 'es';
-    ltgUpdateLangButtons(saved);
-  });
-</script>
-<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
 
 <div id="google_translate_element" style="position:fixed;left:-9999px;top:-9999px;"></div>
@@ -214,17 +153,15 @@
       autoDisplay: false
     }, 'google_translate_element');
   }
-
   function ltgUpdateLangButtons(lang) {
     ['pt', 'en', 'es'].forEach(function(l) {
       var btn = document.getElementById('ltg-lang-' + l);
       if (!btn) return;
       btn.className = (l === lang)
-        ? 'px-2 py-1 rounded-lg bg-amber-400 text-slate-950 transition cursor-pointer'
-        : 'px-2 py-1 rounded-lg text-slate-300 hover:text-white transition cursor-pointer';
+        ? 'px-2 py-0.5 rounded-lg bg-orange-500 text-slate-950 transition cursor-pointer'
+        : 'px-2 py-0.5 rounded-lg text-slate-300 hover:text-white transition cursor-pointer';
     });
   }
-
   function ltgSetLang(lang) {
     localStorage.setItem('jay_lang', lang);
     ltgUpdateLangButtons(lang);
@@ -246,7 +183,6 @@
       location.reload();
     }
   }
-
   document.addEventListener('DOMContentLoaded', function() {
     var saved = 'pt';
     if (document.cookie.indexOf('googtrans=/pt/en') !== -1) saved = 'en';
@@ -255,6 +191,5 @@
   });
 </script>
 <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-
 </body>
 </html>
