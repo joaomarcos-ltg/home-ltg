@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (hdr) {
       const wrap = document.createElement("div");
       wrap.className = "max-w-2xl mx-auto px-4 pt-5 relative z-30";
-      wrap.innerHTML = '<div class="relative"><i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-cyan-400 text-sm"></i><input id="campo-busca-ltg" type="search" placeholder="Busque em todo o portal: PABX VoIP, Linux, Elétrica, Eletrônica, Sites, Cartões..." class="w-full pl-11 pr-4 py-3 rounded-2xl bg-slate-900/95 border border-cyan-500/40 text-xs sm:text-sm text-white placeholder-slate-400 focus:outline-none focus:border-cyan-400 shadow-lg"/></div><div id="resultados-busca-ltg" class="hidden mt-2 bg-[#0B1D3A] border border-cyan-500/40 rounded-2xl shadow-2xl overflow-hidden"></div>';
+      wrap.innerHTML = '<div class="relative"><i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-cyan-400 text-sm"></i><input id="campo-busca-ltg" type="search" placeholder="Busque em todo o portal: site profissional, Google Maps, cartão NFC, cibersegurança..." class="w-full pl-11 pr-4 py-3 rounded-2xl bg-slate-900/95 border border-cyan-500/40 text-xs sm:text-sm text-white placeholder-slate-400 focus:outline-none focus:border-cyan-400 shadow-lg"/></div><div id="resultados-busca-ltg" class="hidden mt-2 bg-[#0B1D3A] border border-cyan-500/40 rounded-2xl shadow-2xl overflow-hidden"></div>';
       hdr.insertAdjacentElement("afterend", wrap);
       input = document.getElementById("campo-busca-ltg");
       box = document.getElementById("resultados-busca-ltg");
