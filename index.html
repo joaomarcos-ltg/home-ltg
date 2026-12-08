@@ -128,52 +128,65 @@
 
   <!-- NAVBAR PRINCIPAL -->
   <header class="sticky top-0 z-40 bg-[#0B1D3A]/95 backdrop-blur-xl border-b border-blue-800/60 shadow-lg shadow-blue-950/40">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
-      <a href="index.html" class="flex items-center gap-2.5 group min-w-0">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 lg:py-0 lg:h-20 flex flex-wrap lg:flex-nowrap items-center justify-between gap-y-2.5 gap-x-3">
+      
+      <!-- LOGO & NOME DA MARCA -->
+      <a href="index.html" class="flex items-center gap-2.5 group min-w-0 flex-1 lg:flex-initial">
         <img src="img/nfc/ltg-icon.png" alt="Logo Legião Técnica Group" class="w-9 h-9 sm:w-11 sm:h-11 rounded-xl object-cover border border-amber-500/40 shadow-md shrink-0" />
-        <div>
-          <span class="text-lg sm:text-xl font-extrabold text-white tracking-tight block leading-none">
+        <div class="min-w-0">
+          <span class="text-base sm:text-xl font-extrabold text-white tracking-tight block leading-tight truncate">
             Legião Técnica <span class="text-gold-400">Group</span>
           </span>
-          <span class="font-mono text-[10px] tracking-[0.18em] text-slate-400 uppercase mt-1 block">
+          <span class="font-mono text-[9px] sm:text-[10px] tracking-[0.14em] sm:tracking-[0.18em] text-slate-400 uppercase mt-0.5 block truncate">
             SITES • GMN • CARTÕES NFC • CIBERSEGURANÇA
           </span>
         </div>
       </a>
 
-      <!-- Navegação Desktop -->
+      <!-- BOTÃO MENU MOBILE (Fica na 1ª linha ao lado da marca no celular) -->
+      <button id="btnMenuMobile" type="button" aria-label="Abrir Menu" class="xl:hidden order-2 lg:order-3 inline-flex items-center justify-center w-10 h-10 rounded-xl bg-blue-950/90 hover:bg-blue-900 border border-blue-700/70 text-white text-lg transition shrink-0">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <!-- NAVEGAÇÃO DESKTOP -->
       <nav class="hidden xl:flex items-center gap-6 text-xs font-semibold text-slate-300">
         <a href="https://seguranca.legiaotecnica.com.br" class="hover:text-rose-400 transition-colors flex items-center gap-1.5"><i class="fa-solid fa-shield-halved text-rose-400"></i> Cibersegurança</a>
         <a href="https://sites.legiaotecnica.com.br" class="hover:text-emerald-400 transition-colors">Criação de Sites</a>
         <a href="modelos-cartoes.html" class="hover:text-amber-400 transition-colors">Criação de Cartões</a>
         <a href="servicos.html" class="hover:text-cyan-400 transition-colors flex items-center gap-1.5"><i class="fa-solid fa-screwdriver-wrench text-cyan-400"></i> Tabela TI & VoIP</a>
-        </nav>
+      </nav>
 
-      <!-- Botões de Ação -->
-      <div class="flex items-center gap-2.5">
-        <div id="ltg-lang-switcher" class="notranslate inline-flex items-center gap-1 bg-slate-900/90 border border-slate-700/80 rounded-xl p-1 text-[11px] font-extrabold tracking-wider"><button type="button" onclick="ltgSetLang('pt')" id="ltg-lang-pt" class="px-2 py-1 rounded-lg bg-amber-400 text-slate-950 transition cursor-pointer">PT</button><button type="button" onclick="ltgSetLang('en')" id="ltg-lang-en" class="px-2 py-1 rounded-lg text-slate-300 hover:text-white transition cursor-pointer">EN</button><button type="button" onclick="ltgSetLang('es')" id="ltg-lang-es" class="px-2 py-1 rounded-lg text-slate-300 hover:text-white transition cursor-pointer">ES</button></div>
-        <a href="https://apps.legiaotecnica.com.br" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-card hover:bg-slate-800 text-slate-200 border border-slate-700/80 text-xs font-bold transition-all">
-          <i class="fa-solid fa-shapes text-gold-400"></i>
-          <span>Central de Apps</span>
-        </a>
-        <a href="#atendimento" class="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-obsidian text-xs sm:text-sm font-extrabold transition-all shadow-lg shadow-gold-500/20">
-          <span>Falar no WhatsApp</span>
-          <i class="fa-brands fa-whatsapp text-sm"></i>
-        </a>
-        <button id="btnMenuMobile" type="button" aria-label="Abrir Menu" class="xl:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl bg-blue-950/90 hover:bg-blue-900 border border-blue-700/70 text-white text-lg transition">
-          <i class="fa-solid fa-bars"></i>
-        </button>
+      <!-- BOTÕES DE AÇÃO (No mobile descem para a 2ª linha sem apertar a marca) -->
+      <div class="w-full lg:w-auto order-3 lg:order-2 flex items-center justify-between lg:justify-end gap-2 pt-2 lg:pt-0 border-t border-blue-800/40 lg:border-0">
+        <div id="ltg-lang-switcher" class="notranslate inline-flex items-center gap-1 bg-slate-900/90 border border-slate-700/80 rounded-xl p-1 text-[11px] font-extrabold tracking-wider shrink-0">
+          <button type="button" onclick="ltgSetLang('pt')" id="ltg-lang-pt" class="px-2 py-1 rounded-lg bg-amber-400 text-slate-950 transition cursor-pointer">PT</button>
+          <button type="button" onclick="ltgSetLang('en')" id="ltg-lang-en" class="px-2 py-1 rounded-lg text-slate-300 hover:text-white transition cursor-pointer">EN</button>
+          <button type="button" onclick="ltgSetLang('es')" id="ltg-lang-es" class="px-2 py-1 rounded-lg text-slate-300 hover:text-white transition cursor-pointer">ES</button>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <a href="https://apps.legiaotecnica.com.br" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-card hover:bg-slate-800 text-slate-200 border border-slate-700/80 text-xs font-bold transition-all">
+            <i class="fa-solid fa-shapes text-gold-400"></i>
+            <span>Central de Apps</span>
+          </a>
+          <a href="#atendimento" class="inline-flex items-center gap-1.5 px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-obsidian text-xs sm:text-sm font-extrabold transition-all shadow-lg shadow-gold-500/20 whitespace-nowrap">
+            <span>Falar no WhatsApp</span>
+            <i class="fa-brands fa-whatsapp text-sm"></i>
+          </a>
+        </div>
       </div>
+
     </div>
+
     <!-- MENU MOBILE (SANDUÍCHE) -->
     <div id="menuMobileDrawer" class="hidden xl:hidden bg-[#08152B] border-t border-blue-800/60 px-4 py-4 space-y-2 text-sm font-semibold text-slate-200">
-      <a href="https://seguranca.legiaotecnica.com.br" class="flex items-center gap-2.5 py-1 px-3 text-xs sm:text-sm rounded-lg hover:bg-blue-950/80 transition"><i class="fa-solid fa-shield-halved text-rose-400 w-4"></i> Cibersegurança</a>
-      <a href="https://sites.legiaotecnica.com.br" class="flex items-center gap-2.5 py-1 px-3 text-xs sm:text-sm rounded-lg hover:bg-blue-950/80 transition"><i class="fa-solid fa-globe text-emerald-400 w-4"></i> Criação de Sites</a>
-      <a href="modelos-cartoes.html" class="flex items-center gap-2.5 py-1 px-3 text-xs sm:text-sm rounded-lg hover:bg-blue-950/80 transition"><i class="fa-solid fa-id-card text-amber-400 w-4"></i> Criação de Cartões</a>
-      <a href="portfolio.html" class="flex items-center gap-2.5 py-1 px-3 text-xs sm:text-sm rounded-lg hover:bg-blue-950/80 transition"><i class="fa-solid fa-briefcase text-amber-400 w-4"></i> Portfólio &amp; Cases</a>
-      <a href="https://apps.legiaotecnica.com.br" class="flex items-center gap-2.5 py-1 px-3 text-xs sm:text-sm rounded-lg hover:bg-blue-950/80 transition"><i class="fa-solid fa-shapes text-gold-400 w-4"></i> Central de Mini Apps</a>
-      
-      </div>
+      <a href="https://seguranca.legiaotecnica.com.br" class="flex items-center gap-2.5 py-1.5 px-3 text-xs sm:text-sm rounded-lg hover:bg-blue-950/80 transition"><i class="fa-solid fa-shield-halved text-rose-400 w-4"></i> Cibersegurança</a>
+      <a href="https://sites.legiaotecnica.com.br" class="flex items-center gap-2.5 py-1.5 px-3 text-xs sm:text-sm rounded-lg hover:bg-blue-950/80 transition"><i class="fa-solid fa-globe text-emerald-400 w-4"></i> Criação de Sites</a>
+      <a href="modelos-cartoes.html" class="flex items-center gap-2.5 py-1.5 px-3 text-xs sm:text-sm rounded-lg hover:bg-blue-950/80 transition"><i class="fa-solid fa-id-card text-amber-400 w-4"></i> Criação de Cartões</a>
+      <a href="servicos.html" class="flex items-center gap-2.5 py-1.5 px-3 text-xs sm:text-sm rounded-lg hover:bg-blue-950/80 transition"><i class="fa-solid fa-screwdriver-wrench text-cyan-400 w-4"></i> Tabela TI &amp; VoIP</a>
+      <a href="portfolio.html" class="flex items-center gap-2.5 py-1.5 px-3 text-xs sm:text-sm rounded-lg hover:bg-blue-950/80 transition"><i class="fa-solid fa-briefcase text-amber-400 w-4"></i> Portfólio &amp; Cases</a>
+      <a href="https://apps.legiaotecnica.com.br" class="flex items-center gap-2.5 py-1.5 px-3 text-xs sm:text-sm rounded-lg hover:bg-blue-950/80 transition"><i class="fa-solid fa-shapes text-gold-400 w-4"></i> Central de Mini Apps</a>
+    </div>
   </header>
 <div class="max-w-2xl mx-auto px-4 pt-6 relative z-30"><div class="relative"><i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-cyan-400 text-sm"></i><input id="campo-busca-ltg" type="search" placeholder="Busque por serviço: site profissional, Google Maps, cartão NFC, cibersegurança..." class="w-full pl-11 pr-4 py-3 rounded-2xl bg-slate-900/95 border border-cyan-500/40 text-xs sm:text-sm text-white placeholder-slate-400 focus:outline-none focus:border-cyan-400 shadow-lg"/></div><div id="resultados-busca-ltg" class="hidden mt-2 bg-[#0B1D3A] border border-cyan-500/40 rounded-2xl shadow-2xl overflow-hidden"></div></div>
 
