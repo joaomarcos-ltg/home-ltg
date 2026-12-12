@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cartão Digital | Legião Técnica</title>
+  <title>Cartão Digital | Legião Técnica Group</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
   <style>
@@ -17,92 +17,299 @@
   <link rel="manifest" href="/manifest.json?v=3" />
   <meta name="theme-color" content="#09090b" />
 
-<style id="ltg-shield-css">
-  body { -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; }
-  input, textarea, select { -webkit-user-select: text; -moz-user-select: text; -ms-user-select: text; user-select: text; }
-  img { -webkit-user-drag: none; }
-</style>
+  <!-- Proteção Anti-cópia -->
+  <style id="ltg-shield-css">
+    * { -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; }
+    input, textarea, select { -webkit-user-select: text; -moz-user-select: text; -ms-user-select: text; user-select: text; }
+    img, video { -webkit-user-drag: none; pointer-events: none; }
+  </style>
 
-
-<style id="ltg-i18n-style">
-  .goog-te-banner-frame.skiptranslate, .goog-te-gadget-icon, #goog-gt-tt, .goog-te-balloon-frame { display: none !important; }
-  body { top: 0px !important; }
-  .skiptranslate { display: none !important; }
-  font { background-color: transparent !important; box-shadow: none !important; }
-</style>
-
+  <style id="ltg-i18n-style">
+    .goog-te-banner-frame.skiptranslate, .goog-te-gadget-icon, #goog-gt-tt, .goog-te-balloon-frame { display: none !important; }
+    body { top: 0px !important; }
+    .skiptranslate { display: none !important; }
+    font { background-color: transparent !important; box-shadow: none !important; }
+  </style>
 </head>
-<body class="min-h-screen text-zinc-100 flex items-center justify-center p-4">
+<body class="min-h-screen text-zinc-100 flex items-center justify-center p-4" oncontextmenu="return false;" ondragstart="return false;">
 
   <main class="w-full max-w-md bg-zinc-900/90 border border-zinc-800 rounded-3xl p-6 shadow-2xl backdrop-blur-md">
+    
+    <!-- Cabeçalho: Logo LTG + Foto JM + Título + Bio -->
     <div class="text-center border-b border-zinc-800 pb-6">
-      <div class="w-28 h-28 mx-auto rounded-full bg-gradient-to-br from-amber-400 via-amber-500 to-emerald-600 p-[2px] shadow-xl mb-3">
+      <div class="w-20 h-20 mx-auto rounded-full bg-gradient-to-br from-amber-400 via-amber-500 to-emerald-600 p-[2px] shadow-xl mb-3">
         <div class="w-full h-full bg-black rounded-full flex items-center justify-center overflow-hidden p-1.5">
           <img src="imagens/ltg-logo.png" alt="Logo Legião Técnica Group" class="w-full h-full object-contain" />
         </div>
       </div>
-      <h1 class="font-brand text-xl font-bold tracking-wide text-white">LEGIÃO TÉCNICA</h1>
-      <p id="subtituloCartao" class="text-xs uppercase tracking-widest text-amber-400 font-bold mt-1">João Marcos • Webmaster & Soluções Digitais</p>
-      <p class="text-xs text-zinc-400 mt-2">Sites • Google Maps • Cartões Digitais NFC • Otimização</p>
+
+      <div class="w-28 h-28 mx-auto rounded-full bg-gradient-to-br from-amber-400 to-sky-500 p-[2.5px] shadow-2xl mb-3">
+        <img src="img/joao-marcos.jpg" alt="João Marcos" class="w-full h-full object-cover rounded-full bg-zinc-950" />
+      </div>
+
+      <h1 class="font-brand text-xl font-bold tracking-wide text-white">
+        LEGIÃO TÉCNICA <span class="text-amber-400">GROUP</span>
+      </h1>
+      <p id="subtituloCartao" class="text-xs uppercase tracking-widest text-amber-400 font-bold mt-1">
+        João Marcos • Engenharia & Presença Digital
+      </p>
+
+      <p class="text-xs text-zinc-300 leading-relaxed mt-3 px-1">
+        Especialista em Infraestrutura de TI, Sites de Alta Conversão, Páginas de Vendas e Cartões Digitais NFC. Colocamos sua empresa no topo do Google e transformamos visitantes em clientes.
+      </p>
     </div>
 
+    <!-- Botões Principais -->
     <div class="mt-6 space-y-3">
-      <a href="https://wa.me/5514996481365?text=Ol%C3%A1%20Jo%C3%A3o!%20Vim%20pelo%20Cart%C3%A3o%20Digital%20da%20Legi%C3%A3o%20T%C3%A9cnica." target="_blank"
+      <!-- WhatsApp -->
+      <a href="https://wa.me/5514996481365?text=Ol%C3%A1%20Jo%C3%A3o!%20Vim%20pelo%20Cart%C3%A3o%20Digital%20da%20Legi%C3%A3o%20T%C3%A9cnica%20Group." target="_blank"
          class="flex items-center justify-center gap-3 w-full py-3.5 px-4 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold shadow-lg transition">
         <span>💬</span> Falar no WhatsApp
       </a>
 
+      <!-- Website -->
+      <a href="https://www.legiaotecnica.com.br" target="_blank"
+         class="flex items-center justify-center gap-3 w-full py-3.5 px-4 rounded-2xl bg-sky-600 hover:bg-sky-500 text-white font-bold shadow-lg transition">
+        <span>🌐</span> Website
+      </a>
+
+      <!-- Solicitar Orçamento Rápido -->
       <a href="https://www.legiaotecnica.com.br/#triagem"
          class="flex items-center justify-center gap-3 w-full py-3.5 px-4 rounded-2xl bg-amber-500 hover:bg-amber-400 text-zinc-950 font-extrabold shadow-lg transition">
         <span>⚡</span> Solicitar Orçamento Rápido
       </a>
 
+      <!-- Salvar na Agenda -->
       <button onclick="baixarVCard()"
-         class="flex items-center justify-center gap-3 w-full py-3.5 px-4 rounded-2xl bg-zinc-800 hover:bg-zinc-700 border border-zinc-700 text-white font-bold transition">
+         class="flex items-center justify-center gap-3 w-full py-3.5 px-4 rounded-2xl bg-zinc-800 hover:bg-zinc-700 border border-zinc-700 text-white font-bold transition cursor-pointer">
         <span>📇</span> Salvar na Agenda do Celular
       </button>
 
-      <div class="grid grid-cols-2 gap-3 pt-1">
+      <!-- 3 Botões Uniformes de Modelos -->
+      <div class="space-y-2.5 pt-1">
         <a href="https://sites.legiaotecnica.com.br" target="_blank"
-           class="flex items-center justify-center gap-2 py-3 px-3 rounded-2xl bg-zinc-950 hover:bg-zinc-800 border border-zinc-800 text-xs font-bold text-zinc-200 transition">
-          <span>🌐</span> Modelos de Sites
+           class="flex items-center justify-center gap-2.5 w-full py-3 px-4 rounded-2xl bg-zinc-950 hover:bg-zinc-800 border border-zinc-800 text-xs font-bold text-zinc-200 transition">
+          <span>💻</span> Modelos Websites
         </a>
-        <a href="modelos-cartoes.html"
-           class="flex items-center justify-center gap-2 py-3 px-3 rounded-2xl bg-zinc-950 hover:bg-zinc-800 border border-zinc-800 text-xs font-bold text-zinc-200 transition">
-          <span>💳</span> Modelos Cartões
+        <a href="https://www.legiaotecnica.com.br/modelos-cartoes.html" target="_blank"
+           class="flex items-center justify-center gap-2.5 w-full py-3 px-4 rounded-2xl bg-zinc-950 hover:bg-zinc-800 border border-zinc-800 text-xs font-bold text-zinc-200 transition">
+          <span>📱</span> Modelo de Cartões Sem Chip
+        </a>
+        <a href="https://www.legiaotecnica.com.br/modelos-nfc.html" target="_blank"
+           class="flex items-center justify-center gap-2.5 w-full py-3 px-4 rounded-2xl bg-zinc-950 hover:bg-zinc-800 border border-zinc-800 text-xs font-bold text-zinc-200 transition">
+          <span>💳</span> Modelo de Cartões NFC
         </a>
       </div>
 
-      <a href="https://www.legiaotecnica.com.br"
-         class="flex items-center justify-center gap-2 w-full py-3 px-4 rounded-2xl bg-zinc-950/70 hover:bg-zinc-800 border border-zinc-800/80 text-xs font-semibold text-zinc-300 transition">
-        <span>🏛️</span> Acessar Portal Principal Legião Técnica
-      </a>
+      <!-- E-mail e Localização -->
+      <div class="grid grid-cols-2 gap-3 pt-1">
+        <button onclick="copiarEAbrirEmail()"
+           class="flex items-center justify-center gap-2 py-3 px-3 rounded-2xl bg-zinc-950 hover:bg-zinc-800 border border-zinc-800 text-xs font-semibold text-zinc-200 transition cursor-pointer">
+          <span>✉️</span> E-mail
+        </button>
+        <a href="https://maps.google.com/?q=Guai%C3%A7ara+-+SP" target="_blank"
+           class="flex items-center justify-center gap-2 py-3 px-3 rounded-2xl bg-zinc-950 hover:bg-zinc-800 border border-zinc-800 text-xs font-semibold text-zinc-200 transition">
+          <span>📍</span> Localização
+        </a>
+      </div>
+
+      <!-- Botões Websites (Vídeo) e Cartão Digital (Vídeo) -->
+      <div class="grid grid-cols-2 gap-3 pt-1">
+        <button onclick="abrirVideo('img/sites1.mp4', 'Websites Profissionais — Demonstração')"
+           class="flex items-center justify-center gap-2 py-3 px-3 rounded-2xl bg-zinc-950 hover:bg-zinc-800 border border-amber-500/40 text-xs font-bold text-amber-400 transition cursor-pointer">
+          <span>🎬</span> Websites (Vídeo)
+        </button>
+        <button onclick="abrirVideo('img/nfc1.mp4', 'Cartão Digital NFC — Demonstração')"
+           class="flex items-center justify-center gap-2 py-3 px-3 rounded-2xl bg-zinc-950 hover:bg-zinc-800 border border-amber-500/40 text-xs font-bold text-amber-400 transition cursor-pointer">
+          <span>🎬</span> Cartão Digital (Vídeo)
+        </button>
+      </div>
     </div>
 
+    <!-- Galeria 1: Cartão NFC & Página de Vendas -->
+    <section class="mt-6 bg-zinc-950/90 border border-zinc-800 rounded-2xl overflow-hidden">
+      <div class="p-4">
+        <div class="flex items-center justify-between gap-2 mb-1.5">
+          <h2 class="text-sm font-extrabold text-amber-400">Cartão NFC & Página de Vendas</h2>
+          <a href="https://www.legiaotecnica.com.br/modelos-nfc.html" target="_blank" class="text-[11px] font-bold bg-amber-500 hover:bg-amber-400 text-zinc-950 px-2.5 py-1 rounded-full transition shrink-0">
+            Ver Modelos
+          </a>
+        </div>
+        <p class="text-xs text-zinc-400 leading-relaxed">
+          Cartão físico com chip NFC de aproximação + página digital completa: encoste no celular do cliente e compartilhe contatos, PIX, catálogo e WhatsApp em 1 segundo.
+        </p>
+      </div>
+
+      <div class="relative w-full aspect-video bg-black overflow-hidden" id="galeria-nfc">
+        <img src="img/nfc1.png" alt="Cartão Digital NFC TIC" class="slide-nfc w-full h-full object-cover" />
+        <img src="img/nfc2.jpeg" alt="Crie seu Catálogo Completo" class="slide-nfc hidden w-full h-full object-cover" />
+        <img src="img/nfc3.jpeg" alt="Cadastre Qualquer Link" class="slide-nfc hidden w-full h-full object-cover" />
+        <img src="img/nfc4.jpeg" alt="Cobre com PIX via NFC" class="slide-nfc hidden w-full h-full object-cover" />
+        <img src="img/nfc5.jpeg" alt="Personalize seu Perfil" class="slide-nfc hidden w-full h-full object-cover" />
+
+        <button onclick="mudarSlide('nfc', -1)" aria-label="Anterior"
+           class="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/70 hover:bg-black text-white border border-zinc-700 flex items-center justify-center text-xs cursor-pointer">
+          ◀
+        </button>
+        <button onclick="mudarSlide('nfc', 1)" aria-label="Próximo"
+           class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/70 hover:bg-black text-white border border-zinc-700 flex items-center justify-center text-xs cursor-pointer">
+          ▶
+        </button>
+        <div id="contador-nfc" class="absolute bottom-2 right-2 bg-black/75 text-zinc-200 text-[10px] font-bold px-2 py-0.5 rounded-full border border-zinc-700">
+          1 / 5
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria 2: Cartão Sem Chip & Página de Vendas (salve suas artes como img/semchip1.jpg e img/semchip2.jpg) -->
+    <section class="mt-4 bg-zinc-950/90 border border-zinc-800 rounded-2xl overflow-hidden">
+      <div class="p-4">
+        <div class="flex items-center justify-between gap-2 mb-1.5">
+          <h2 class="text-sm font-extrabold text-amber-400">Cartão Sem Chip & Página de Vendas</h2>
+          <a href="https://www.legiaotecnica.com.br/modelos-cartoes.html" target="_blank" class="text-[11px] font-bold bg-amber-500 hover:bg-amber-400 text-zinc-950 px-2.5 py-1 rounded-full transition shrink-0">
+            Ver Modelos
+          </a>
+        </div>
+        <p class="text-xs text-zinc-400 leading-relaxed">
+          Cartão digital interativo 100% online sem mensalidade: compartilhe por link direto no WhatsApp, bio do Instagram ou QR Code personalizado com abertura instantânea.
+        </p>
+      </div>
+
+      <div class="relative w-full aspect-video bg-black overflow-hidden" id="galeria-semchip">
+        <img src="img/semchip1.jpg" alt="Modelo Cartão Sem Chip 1" class="slide-semchip w-full h-full object-cover" />
+        <img src="img/semchip2.jpg" alt="Modelo Cartão Sem Chip 2" class="slide-semchip hidden w-full h-full object-cover" />
+
+        <button onclick="mudarSlide('semchip', -1)" aria-label="Anterior"
+           class="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/70 hover:bg-black text-white border border-zinc-700 flex items-center justify-center text-xs cursor-pointer">
+          ◀
+        </button>
+        <button onclick="mudarSlide('semchip', 1)" aria-label="Próximo"
+           class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/70 hover:bg-black text-white border border-zinc-700 flex items-center justify-center text-xs cursor-pointer">
+          ▶
+        </button>
+        <div id="contador-semchip" class="absolute bottom-2 right-2 bg-black/75 text-zinc-200 text-[10px] font-bold px-2 py-0.5 rounded-full border border-zinc-700">
+          1 / 2
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria 3: Websites Profissionais -->
+    <section class="mt-4 bg-zinc-950/90 border border-zinc-800 rounded-2xl overflow-hidden">
+      <div class="p-4">
+        <div class="flex items-center justify-between gap-2 mb-1.5">
+          <h2 class="text-sm font-extrabold text-amber-400">Websites Profissionais</h2>
+          <a href="https://sites.legiaotecnica.com.br" target="_blank" class="text-[11px] font-bold bg-amber-500 hover:bg-amber-400 text-zinc-950 px-2.5 py-1 rounded-full transition shrink-0">
+            Ver Modelos
+          </a>
+        </div>
+        <p class="text-xs text-zinc-400 leading-relaxed">
+          Coloque a sua empresa no topo das pesquisas locais do Google com páginas modernas, adaptadas para celulares e preparadas para converter visitantes em clientes no WhatsApp.
+        </p>
+      </div>
+
+      <div class="relative w-full aspect-[4/5] bg-black overflow-hidden" id="galeria-sites">
+        <img src="img/site1.png" alt="Portal Legião Técnica Group" class="slide-sites w-full h-full object-cover object-top" />
+        <img src="img/site2.png" alt="Modelo Jay Munhoz" class="slide-sites hidden w-full h-full object-cover object-top" />
+        <img src="img/site3.png" alt="Modelo Marmoraria B&M" class="slide-sites hidden w-full h-full object-cover object-top" />
+        <img src="img/site4.png" alt="Modelo Rio Pardo Veículos" class="slide-sites hidden w-full h-full object-cover object-top" />
+        <img src="img/site5.png" alt="Modelo Dra. Nádia Echeto" class="slide-sites hidden w-full h-full object-cover object-top" />
+
+        <button onclick="mudarSlide('sites', -1)" aria-label="Anterior"
+           class="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/70 hover:bg-black text-white border border-zinc-700 flex items-center justify-center text-xs cursor-pointer">
+          ◀
+        </button>
+        <button onclick="mudarSlide('sites', 1)" aria-label="Próximo"
+           class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/70 hover:bg-black text-white border border-zinc-700 flex items-center justify-center text-xs cursor-pointer">
+          ▶
+        </button>
+        <div id="contador-sites" class="absolute bottom-2 right-2 bg-black/75 text-zinc-200 text-[10px] font-bold px-2 py-0.5 rounded-full border border-zinc-700">
+          1 / 5
+        </div>
+      </div>
+    </section>
+
+    <!-- QR Code de Compartilhamento -->
     <div class="mt-6 pt-5 border-t border-zinc-800 text-center">
       <p class="text-[11px] text-zinc-400 uppercase tracking-wider font-semibold mb-3">Aponte a câmera para compartilhar</p>
       <div class="bg-white p-2.5 rounded-2xl inline-block shadow-md">
-        <img id="qrImg" src="" alt="QR Code Legião Técnica" class="w-32 h-32" />
+        <img id="qrImg" src="" alt="QR Code Legião Técnica Group" class="w-32 h-32" />
       </div>
       <p class="text-[11px] text-zinc-500 mt-3">(14) 99648-1365 • joaomarcos@legiaotecnica.com.br</p>
     </div>
   </main>
 
+  <!-- Toast de Aviso (E-mail copiado) -->
+  <div id="toastAviso" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-amber-500 text-zinc-950 text-xs font-extrabold px-4 py-2.5 rounded-full shadow-2xl">
+    ✉️ E-mail copiado: joaomarcos@legiaotecnica.com.br
+  </div>
+
+  <!-- Modal Player de Vídeo -->
+  <div id="videoModal" onclick="fecharVideo()" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-sm flex items-center justify-center p-4">
+    <div onclick="event.stopPropagation()" class="w-full max-w-sm bg-zinc-900 border border-amber-500/50 rounded-2xl p-3 shadow-2xl relative">
+      <div class="flex items-center justify-between mb-2 px-1">
+        <span id="videoModalTitulo" class="text-xs font-bold text-amber-400">Demonstração</span>
+        <button onclick="fecharVideo()" class="w-7 h-7 rounded-full bg-zinc-800 hover:bg-amber-500 hover:text-zinc-950 text-white text-xs font-bold cursor-pointer">✕</button>
+      </div>
+      <video id="videoModalPlayer" controls playsinline controlsList="nodownload" class="w-full rounded-xl bg-black"></video>
+    </div>
+  </div>
+
   <script>
     const params = new URLSearchParams(window.location.search);
     if ((params.get("modo") || "").toLowerCase() === "nfc") {
-      document.getElementById("subtituloCartao").textContent = "Acesso NFC • João Marcos • Legião Técnica";
+      document.getElementById("subtituloCartao").textContent = "Acesso NFC • João Marcos • Legião Técnica Group";
     }
 
     document.getElementById("qrImg").src = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(window.location.href)}`;
 
+    // Controle das 3 Galerias de Fotos
+    const estadoGaleria = { nfc: 0, semchip: 0, sites: 0 };
+    function mudarSlide(tipo, direcao) {
+      const slides = document.querySelectorAll(`.slide-${tipo}`);
+      slides[estadoGaleria[tipo]].classList.add("hidden");
+      estadoGaleria[tipo] = (estadoGaleria[tipo] + direcao + slides.length) % slides.length;
+      slides[estadoGaleria[tipo]].classList.remove("hidden");
+      document.getElementById(`contador-${tipo}`).textContent = `${estadoGaleria[tipo] + 1} / ${slides.length}`;
+    }
+
+    // Copiar E-mail + Tentar abrir cliente padrão
+    function copiarEAbrirEmail() {
+      const email = "joaomarcos@legiaotecnica.com.br";
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(email);
+      }
+      const toast = document.getElementById("toastAviso");
+      toast.classList.remove("hidden");
+      setTimeout(() => toast.classList.add("hidden"), 3500);
+      window.location.href = `mailto:${email}`;
+    }
+
+    // Controle do Modal de Vídeo
+    function abrirVideo(caminho, titulo) {
+      const modal = document.getElementById("videoModal");
+      const player = document.getElementById("videoModalPlayer");
+      document.getElementById("videoModalTitulo").textContent = titulo;
+      player.src = caminho;
+      modal.classList.remove("hidden");
+      player.play();
+    }
+
+    function fecharVideo() {
+      const modal = document.getElementById("videoModal");
+      const player = document.getElementById("videoModalPlayer");
+      player.pause();
+      player.removeAttribute("src");
+      modal.classList.add("hidden");
+    }
+
+    // Salvar vCard na Agenda
     function baixarVCard() {
       const vcard = [
         "BEGIN:VCARD",
         "VERSION:3.0",
-        "FN:João Marcos - Legião Técnica",
+        "FN:João Marcos - Legião Técnica Group",
         "ORG:Legião Técnica Group",
-        "TITLE:Webmaster & Soluções Digitais",
+        "TITLE:Engenharia & Presença Digital",
         "TEL;TYPE=CELL,VOICE:+5514996481365",
         "EMAIL:joaomarcos@legiaotecnica.com.br",
         "URL:https://www.legiaotecnica.com.br",
@@ -113,82 +320,89 @@
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = "contato-legiao-tecnica.vcf";
+      a.download = "contato-legiao-tecnica-group.vcf";
       a.click();
       URL.revokeObjectURL(url);
     }
   </script>
 
-<script id="ltg-shield-js">
-(function(){
-  document.addEventListener('contextmenu', function(e){ e.preventDefault(); });
-  document.addEventListener('keydown', function(e){
-    if (
-      e.key === 'F12' ||
-      (e.ctrlKey && e.shiftKey && ['I','J','C','i','j','c'].includes(e.key)) ||
-      (e.ctrlKey && ['u','U','s','S','c','C'].includes(e.key) && !['INPUT','TEXTAREA'].includes(document.activeElement.tagName))
-    ) {
-      e.preventDefault();
-    }
-  });
-})();
-</script>
-
-
-<div id="google_translate_element" class="hidden"></div>
-<script>
-  function googleTranslateElementInit() {
-    new google.translate.TranslateElement({
-      pageLanguage: 'pt',
-      includedLanguages: 'pt,en,es',
-      autoDisplay: false
-    }, 'google_translate_element');
-  }
-
-  function ltgUpdateLangButtons(lang) {
-    ['pt', 'en', 'es'].forEach(function(l) {
-      var btn = document.getElementById('ltg-lang-' + l);
-      if (!btn) return;
-      if (l === lang) {
-        btn.className = 'px-2 py-1 rounded-lg bg-amber-400 text-slate-950 transition cursor-pointer';
-      } else {
-        btn.className = 'px-2 py-1 rounded-lg text-slate-300 hover:text-white transition cursor-pointer';
+  <!-- Proteção Anti-cópia -->
+  <script id="ltg-shield-js">
+  (function(){
+    document.addEventListener('contextmenu', function(e){ e.preventDefault(); });
+    document.addEventListener('dragstart', function(e){ e.preventDefault(); });
+    document.addEventListener('selectstart', function(e){
+      if (!['INPUT','TEXTAREA'].includes(e.target.tagName)) e.preventDefault();
+    });
+    document.addEventListener('copy', function(e){
+      if (!['INPUT','TEXTAREA'].includes(document.activeElement.tagName)) e.preventDefault();
+    });
+    document.addEventListener('keydown', function(e){
+      if (
+        e.key === 'F12' ||
+        (e.ctrlKey && e.shiftKey && ['I','J','C','K','i','j','c','k'].includes(e.key)) ||
+        (e.ctrlKey && ['u','U','s','S','c','C','a','A','p','P'].includes(e.key) && !['INPUT','TEXTAREA'].includes(document.activeElement.tagName))
+      ) {
+        e.preventDefault();
       }
     });
-  }
+  })();
+  </script>
 
-  function ltgSetLang(lang) {
-    localStorage.setItem('ltg_lang', lang);
-    ltgUpdateLangButtons(lang);
-    if (lang === 'pt') {
-      document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
-      document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; domain=.' + location.hostname + '; path=/;';
+  <div id="google_translate_element" class="hidden"></div>
+  <script>
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'pt',
+        includedLanguages: 'pt,en,es',
+        autoDisplay: false
+      }, 'google_translate_element');
+    }
+
+    function ltgUpdateLangButtons(lang) {
+      ['pt', 'en', 'es'].forEach(function(l) {
+        var btn = document.getElementById('ltg-lang-' + l);
+        if (!btn) return;
+        if (l === lang) {
+          btn.className = 'px-2 py-1 rounded-lg bg-amber-400 text-slate-950 transition cursor-pointer';
+        } else {
+          btn.className = 'px-2 py-1 rounded-lg text-slate-300 hover:text-white transition cursor-pointer';
+        }
+      });
+    }
+
+    function ltgSetLang(lang) {
+      localStorage.setItem('ltg_lang', lang);
+      ltgUpdateLangButtons(lang);
+      if (lang === 'pt') {
+        document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+        document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; domain=.' + location.hostname + '; path=/;';
+        var select = document.querySelector('.goog-te-combo');
+        if (select && select.value !== '') {
+          location.reload();
+        }
+        return;
+      }
+      var cookieVal = '/pt/' + lang;
+      document.cookie = 'googtrans=' + cookieVal + '; path=/;';
+      document.cookie = 'googtrans=' + cookieVal + '; domain=.' + location.hostname + '; path=/;';
       var select = document.querySelector('.goog-te-combo');
-      if (select && select.value !== '') {
+      if (select) {
+        select.value = lang;
+        select.dispatchEvent(new Event('change'));
+      } else {
         location.reload();
       }
-      return;
     }
-    var cookieVal = '/pt/' + lang;
-    document.cookie = 'googtrans=' + cookieVal + '; path=/;';
-    document.cookie = 'googtrans=' + cookieVal + '; domain=.' + location.hostname + '; path=/;';
-    var select = document.querySelector('.goog-te-combo');
-    if (select) {
-      select.value = lang;
-      select.dispatchEvent(new Event('change'));
-    } else {
-      location.reload();
-    }
-  }
 
-  document.addEventListener('DOMContentLoaded', function() {
-    var saved = localStorage.getItem('ltg_lang') || 'pt';
-    if (document.cookie.indexOf('googtrans=/pt/en') !== -1) saved = 'en';
-    if (document.cookie.indexOf('googtrans=/pt/es') !== -1) saved = 'es';
-    ltgUpdateLangButtons(saved);
-  });
-</script>
-<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    document.addEventListener('DOMContentLoaded', function() {
+      var saved = localStorage.getItem('ltg_lang') || 'pt';
+      if (document.cookie.indexOf('googtrans=/pt/en') !== -1) saved = 'en';
+      if (document.cookie.indexOf('googtrans=/pt/es') !== -1) saved = 'es';
+      ltgUpdateLangButtons(saved);
+    });
+  </script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
 </body>
 </html>
