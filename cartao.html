@@ -126,21 +126,21 @@
       </div>
     </div>
 
-    <!-- Galeria 1: Cartão NFC & Página de Vendas -->
-    <section class="mt-6 bg-zinc-950/90 border border-zinc-800 rounded-2xl overflow-hidden">
+    <!-- Galeria 1: Cartão NFC & Página de Vendas (Fundo Claro para Contraste) -->
+    <section class="mt-6 bg-zinc-100 border border-zinc-300 rounded-2xl overflow-hidden shadow-xl">
       <div class="p-4">
         <div class="flex items-center justify-between gap-2 mb-1.5">
-          <h2 class="text-sm font-extrabold text-amber-400">Cartão NFC & Página de Vendas</h2>
-          <a href="https://www.legiaotecnica.com.br/modelos-nfc.html" target="_blank" class="text-[11px] font-bold bg-amber-500 hover:bg-amber-400 text-zinc-950 px-2.5 py-1 rounded-full transition shrink-0">
+          <h2 class="text-sm font-extrabold text-zinc-900">Cartão NFC & Página de Vendas</h2>
+          <a href="https://www.legiaotecnica.com.br/modelos-nfc.html" target="_blank" class="text-[11px] font-bold bg-amber-500 hover:bg-amber-400 text-zinc-950 px-2.5 py-1 rounded-full shadow-sm transition shrink-0">
             Ver Modelos
           </a>
         </div>
-        <p class="text-xs text-zinc-400 leading-relaxed">
+        <p class="text-xs text-zinc-600 leading-relaxed">
           Cartão físico com chip NFC de aproximação + página digital completa: encoste no celular do cliente e compartilhe contatos, PIX, catálogo e WhatsApp em 1 segundo.
         </p>
       </div>
 
-      <div class="relative w-full aspect-video bg-black overflow-hidden" id="galeria-nfc">
+      <div class="relative w-full aspect-video bg-zinc-200 overflow-hidden border-t border-zinc-300" id="galeria-nfc">
         <img src="img/nfc1.png" alt="Cartão Digital NFC TIC" class="slide-nfc w-full h-full object-cover" />
         <img src="img/nfc2.jpeg" alt="Crie seu Catálogo Completo" class="slide-nfc hidden w-full h-full object-cover" />
         <img src="img/nfc3.jpeg" alt="Cadastre Qualquer Link" class="slide-nfc hidden w-full h-full object-cover" />
@@ -148,49 +148,84 @@
         <img src="img/nfc5.jpeg" alt="Personalize seu Perfil" class="slide-nfc hidden w-full h-full object-cover" />
 
         <button onclick="mudarSlide('nfc', -1)" aria-label="Anterior"
-           class="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/70 hover:bg-black text-white border border-zinc-700 flex items-center justify-center text-xs cursor-pointer">
+           class="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-zinc-900/80 hover:bg-zinc-900 text-white shadow-md flex items-center justify-center text-xs cursor-pointer">
           ◀
         </button>
         <button onclick="mudarSlide('nfc', 1)" aria-label="Próximo"
-           class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/70 hover:bg-black text-white border border-zinc-700 flex items-center justify-center text-xs cursor-pointer">
+           class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-zinc-900/80 hover:bg-zinc-900 text-white shadow-md flex items-center justify-center text-xs cursor-pointer">
           ▶
         </button>
-        <div id="contador-nfc" class="absolute bottom-2 right-2 bg-black/75 text-zinc-200 text-[10px] font-bold px-2 py-0.5 rounded-full border border-zinc-700">
+        <div id="contador-nfc" class="absolute bottom-2 right-2 bg-zinc-900/85 text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow">
           1 / 5
         </div>
       </div>
     </section>
 
-    <!-- Galeria 2: Cartão Sem Chip & Página de Vendas (salve suas artes como img/semchip1.jpg e img/semchip2.jpg) -->
-    <section class="mt-4 bg-zinc-950/90 border border-zinc-800 rounded-2xl overflow-hidden">
+    <!-- Galeria 2: Cartão Sem Chip & Página de Vendas (Fundo Claro para Contraste) -->
+    <section class="mt-4 bg-zinc-100 border border-zinc-300 rounded-2xl overflow-hidden shadow-xl">
       <div class="p-4">
         <div class="flex items-center justify-between gap-2 mb-1.5">
-          <h2 class="text-sm font-extrabold text-amber-400">Cartão Sem Chip & Página de Vendas</h2>
-          <a href="https://www.legiaotecnica.com.br/modelos-cartoes.html" target="_blank" class="text-[11px] font-bold bg-amber-500 hover:bg-amber-400 text-zinc-950 px-2.5 py-1 rounded-full transition shrink-0">
+          <h2 class="text-sm font-extrabold text-zinc-900">Cartão Sem Chip & Página de Vendas</h2>
+          <a href="https://www.legiaotecnica.com.br/modelos-cartoes.html" target="_blank" class="text-[11px] font-bold bg-amber-500 hover:bg-amber-400 text-zinc-950 px-2.5 py-1 rounded-full shadow-sm transition shrink-0">
             Ver Modelos
           </a>
         </div>
-        <p class="text-xs text-zinc-400 leading-relaxed">
+        <p class="text-xs text-zinc-600 leading-relaxed">
           Cartão digital interativo 100% online sem mensalidade: compartilhe por link direto no WhatsApp, bio do Instagram ou QR Code personalizado com abertura instantânea.
         </p>
       </div>
 
-      <div class="relative w-full aspect-[4/5] bg-black overflow-hidden" id="galeria-semchip">
-        <img src="img/semchip1.png" alt="Modelo Cartão Sem Chip 1" class="slide-semchip w-full h-full object-cover object-top" />
-        <img src="img/semship2.png" alt="Modelo Cartão Sem Chip 2" class="slide-semchip hidden w-full h-full object-cover object-top" />
-        <img src="img/semship3.png" alt="Modelo Cartão Sem Chip 3" class="slide-semchip hidden w-full h-full object-cover object-top" />
-        <img src="img/semship4.png" alt="Modelo Cartão Sem Chip 4" class="slide-semchip hidden w-full h-full object-cover object-top" />
-        <img src="img/semship5.png" alt="Modelo Cartão Sem Chip 5" class="slide-semchip hidden w-full h-full object-cover object-top" />
+      <div class="relative w-full aspect-[4/5] bg-zinc-200 overflow-hidden border-t border-zinc-300 p-2" id="galeria-semchip">
+        <img src="img/semchip1.png" alt="Modelo Cartão Sem Chip 1" class="slide-semchip w-full h-full object-cover object-top rounded-xl shadow-md" />
+        <img src="img/semship2.png" alt="Modelo Cartão Sem Chip 2" class="slide-semchip hidden w-full h-full object-cover object-top rounded-xl shadow-md" />
+        <img src="img/semship3.png" alt="Modelo Cartão Sem Chip 3" class="slide-semchip hidden w-full h-full object-cover object-top rounded-xl shadow-md" />
+        <img src="img/semship4.png" alt="Modelo Cartão Sem Chip 4" class="slide-semchip hidden w-full h-full object-cover object-top rounded-xl shadow-md" />
+        <img src="img/semship5.png" alt="Modelo Cartão Sem Chip 5" class="slide-semchip hidden w-full h-full object-cover object-top rounded-xl shadow-md" />
 
         <button onclick="mudarSlide('semchip', -1)" aria-label="Anterior"
-           class="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/70 hover:bg-black text-white border border-zinc-700 flex items-center justify-center text-xs cursor-pointer">
+           class="absolute left-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-zinc-900/80 hover:bg-zinc-900 text-white shadow-md flex items-center justify-center text-xs cursor-pointer">
           ◀
         </button>
         <button onclick="mudarSlide('semchip', 1)" aria-label="Próximo"
-           class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/70 hover:bg-black text-white border border-zinc-700 flex items-center justify-center text-xs cursor-pointer">
+           class="absolute right-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-zinc-900/80 hover:bg-zinc-900 text-white shadow-md flex items-center justify-center text-xs cursor-pointer">
           ▶
         </button>
-        <div id="contador-semchip" class="absolute bottom-2 right-2 bg-black/75 text-zinc-200 text-[10px] font-bold px-2 py-0.5 rounded-full border border-zinc-700">
+        <div id="contador-semchip" class="absolute bottom-3 right-3 bg-zinc-900/85 text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow">
+          1 / 5
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria 3: Websites Profissionais (Fundo Claro para Contraste) -->
+    <section class="mt-4 bg-zinc-100 border border-zinc-300 rounded-2xl overflow-hidden shadow-xl">
+      <div class="p-4">
+        <div class="flex items-center justify-between gap-2 mb-1.5">
+          <h2 class="text-sm font-extrabold text-zinc-900">Websites Profissionais</h2>
+          <a href="https://sites.legiaotecnica.com.br" target="_blank" class="text-[11px] font-bold bg-amber-500 hover:bg-amber-400 text-zinc-950 px-2.5 py-1 rounded-full shadow-sm transition shrink-0">
+            Ver Modelos
+          </a>
+        </div>
+        <p class="text-xs text-zinc-600 leading-relaxed">
+          Coloque a sua empresa no topo das pesquisas locais do Google com páginas modernas, adaptadas para celulares e preparadas para converter visitantes em clientes no WhatsApp.
+        </p>
+      </div>
+
+      <div class="relative w-full aspect-[4/5] bg-zinc-200 overflow-hidden border-t border-zinc-300 p-2" id="galeria-sites">
+        <img src="img/site1.png" alt="Portal Legião Técnica Group" class="slide-sites w-full h-full object-cover object-top rounded-xl shadow-md" />
+        <img src="img/site2.png" alt="Modelo Jay Munhoz" class="slide-sites hidden w-full h-full object-cover object-top rounded-xl shadow-md" />
+        <img src="img/site3.png" alt="Modelo Marmoraria B&M" class="slide-sites hidden w-full h-full object-cover object-top rounded-xl shadow-md" />
+        <img src="img/site4.png" alt="Modelo Rio Pardo Veículos" class="slide-sites hidden w-full h-full object-cover object-top rounded-xl shadow-md" />
+        <img src="img/site5.png" alt="Modelo Dra. Nádia Echeto" class="slide-sites hidden w-full h-full object-cover object-top rounded-xl shadow-md" />
+
+        <button onclick="mudarSlide('sites', -1)" aria-label="Anterior"
+           class="absolute left-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-zinc-900/80 hover:bg-zinc-900 text-white shadow-md flex items-center justify-center text-xs cursor-pointer">
+          ◀
+        </button>
+        <button onclick="mudarSlide('sites', 1)" aria-label="Próximo"
+           class="absolute right-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-zinc-900/80 hover:bg-zinc-900 text-white shadow-md flex items-center justify-center text-xs cursor-pointer">
+          ▶
+        </button>
+        <div id="contador-sites" class="absolute bottom-3 right-3 bg-zinc-900/85 text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow">
           1 / 5
         </div>
       </div>
