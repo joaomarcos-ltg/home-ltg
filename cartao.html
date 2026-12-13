@@ -231,6 +231,38 @@
       </div>
     </section>
 
+    <!-- Bloco Compacto: Vídeos em Ação (Prova ao vivo que o Cartão Sem Chip roda vídeo nativo) -->
+    <section class="mt-4 bg-zinc-100 border border-zinc-300 rounded-2xl overflow-hidden shadow-xl">
+      <div class="p-4">
+        <div class="flex items-center justify-between gap-2 mb-2">
+          <h2 class="text-sm font-extrabold text-zinc-900">Apresentação em Vídeo</h2>
+          <span class="text-[10px] font-extrabold uppercase tracking-wider bg-emerald-600 text-white px-2.5 py-0.5 rounded-full">
+            Play Direto
+          </span>
+        </div>
+        <p class="text-xs text-zinc-600 leading-relaxed mb-3">
+          Veja na prática como nossas soluções funcionam — vídeos integrados direto no cartão sem precisar sair da página.
+        </p>
+
+        <!-- Seletor de Vídeo (Abas) -->
+        <div class="grid grid-cols-2 gap-2">
+          <button id="tab-video-nfc" onclick="trocarVideoInline('nfc')"
+             class="py-2 px-2.5 rounded-xl bg-zinc-900 text-amber-400 text-[11px] font-bold shadow-sm transition cursor-pointer">
+            💳 Cartão Digital
+          </button>
+          <button id="tab-video-sites" onclick="trocarVideoInline('sites')"
+             class="py-2 px-2.5 rounded-xl bg-zinc-200 hover:bg-zinc-300 text-zinc-700 text-[11px] font-bold transition cursor-pointer">
+            💻 Websites
+          </button>
+        </div>
+      </div>
+
+      <div class="bg-zinc-200 border-t border-zinc-300 p-2">
+        <video id="playerInline" src="img/nfc1.mp4" controls playsinline preload="metadata" controlsList="nodownload"
+               class="w-full rounded-xl bg-black shadow-md aspect-video object-contain">
+        </video>
+      </div>
+    </section>
 
     <!-- QR Code de Compartilhamento -->
     <div class="mt-6 pt-5 border-t border-zinc-800 text-center">
@@ -304,6 +336,24 @@
       player.pause();
       player.removeAttribute("src");
       modal.classList.add("hidden");
+    }
+
+// Alternar vídeo no player embutido da página
+    function trocarVideoInline(tipo) {
+      const player = document.getElementById("playerInline");
+      const tabNfc = document.getElementById("tab-video-nfc");
+      const tabSites = document.getElementById("tab-video-sites");
+
+      if (tipo === "nfc") {
+        player.src = "img/nfc1.mp4";
+        tabNfc.className = "py-2 px-2.5 rounded-xl bg-zinc-900 text-amber-400 text-[11px] font-bold shadow-sm transition cursor-pointer";
+        tabSites.className = "py-2 px-2.5 rounded-xl bg-zinc-200 hover:bg-zinc-300 text-zinc-700 text-[11px] font-bold transition cursor-pointer";
+      } else {
+        player.src = "img/sites1.mp4";
+        tabSites.className = "py-2 px-2.5 rounded-xl bg-zinc-900 text-amber-400 text-[11px] font-bold shadow-sm transition cursor-pointer";
+        tabNfc.className = "py-2 px-2.5 rounded-xl bg-zinc-200 hover:bg-zinc-300 text-zinc-700 text-[11px] font-bold transition cursor-pointer";
+      }
+      player.play();
     }
 
     // Salvar vCard na Agenda
