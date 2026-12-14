@@ -40,7 +40,6 @@ document.addEventListener("DOMContentLoaded", () => {
     box.innerHTML = achados.length ? achados.map(i => `<a href="${i.url}" class="flex items-center justify-between gap-3 p-3.5 hover:bg-slate-800/90 border-b border-slate-800 last:border-0 transition"><div><span class="text-[10px] font-bold uppercase text-cyan-400 block">${i.cat}</span><strong class="text-xs sm:text-sm text-white">${i.titulo}</strong></div><span class="text-xs font-extrabold text-emerald-400 shrink-0">${i.preco} →</span></a>`).join("") : `<div class="p-4 text-xs text-slate-400">Nenhum item encontrado para "<strong class="text-white">${input.value}</strong>". <a href="https://api.whatsapp.com/send?phone=5514996481365" target="_blank" class="text-emerald-400 underline ml-1">Consultar no WhatsApp</a></div>`;
   });
 });
-INDICE_LTG.push({ titulo: "Cursos EAD Profissionalizantes (22 Cursos em 8 Categorias)", cat: "Educação • Certificado Nacional", preco: "A partir de R$ 29,90", url: BASE_LTG + "cursos.html", tags: "curso ead certificado excel word autocad photoshop admin contabilidade rh farmacia vendas" });
 document.addEventListener("DOMContentLoaded", () => {
   const ft = document.querySelector("footer");
   if (ft && !document.getElementById("selo-mp-ltg")) {
