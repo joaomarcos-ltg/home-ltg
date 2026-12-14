@@ -12,34 +12,20 @@
   <link rel="apple-touch-icon" href="/favicon.png?v=3" />
   <meta name="theme-color" content="#0B1D3A" />
 
-<style id="ltg-shield-css">
-  body { -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; }
-  input, textarea, select { -webkit-user-select: text; -moz-user-select: text; -ms-user-select: text; user-select: text; }
-  img { -webkit-user-drag: none; }
-</style>
+  <style id="ltg-shield-css">
+    body { -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; }
+    input, textarea, select { -webkit-user-select: text; -moz-user-select: text; -ms-user-select: text; user-select: text; }
+    img { -webkit-user-drag: none; }
+  </style>
 
-
-<style id="ltg-i18n-style">
-  .goog-te-banner-frame.skiptranslate, .goog-te-gadget-icon, #goog-gt-tt, .goog-te-balloon-frame { display: none !important; }
-  body { top: 0px !important; }
-  .skiptranslate { display: none !important; }
-  font { background-color: transparent !important; box-shadow: none !important; }
-</style>
-
-
-<style id="ltg-i18n-style">
-  .goog-te-banner-frame.skiptranslate, .goog-te-gadget-icon, #goog-gt-tt, .goog-te-balloon-frame { display: none !important; }
-  body { top: 0px !important; }
-  .skiptranslate { display: none !important; }
-  font { background-color: transparent !important; box-shadow: none !important; }
-</style>
-
-<style id="ltg-anticopia">
-  body { -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; }
-  input, select, textarea { -webkit-user-select: text; -moz-user-select: text; -ms-user-select: text; user-select: text; }
-</style>
+  <style id="ltg-i18n-style">
+    .goog-te-banner-frame.skiptranslate, .goog-te-gadget-icon, #goog-gt-tt, .goog-te-balloon-frame { display: none !important; }
+    body { top: 0px !important; }
+    .skiptranslate { display: none !important; }
+    font { background-color: transparent !important; box-shadow: none !important; }
+  </style>
 </head>
-<body class="bg-[#060F1E] text-slate-200 antialiased min-h-screen flex flex-col justify-between selection:bg-amber-500 selection:text-slate-950 overflow-x-hidden" oncontextmenu=\"return false;\" ondragstart=\"return false;\">
+<body class="bg-[#060F1E] text-slate-200 antialiased min-h-screen flex flex-col justify-between selection:bg-amber-500 selection:text-slate-950 overflow-x-hidden" oncontextmenu="return false;" ondragstart="return false;">
 
   <!-- Cabeçalho -->
   <header class="sticky top-0 z-40 bg-[#0B1D3A]/95 backdrop-blur-xl border-b border-blue-800/60 shadow-lg shadow-blue-950/40">
@@ -51,7 +37,7 @@
             Legião Técnica <span class="text-amber-400">Group</span>
           </span>
           <span class="font-mono text-[9px] sm:text-[10px] tracking-[0.14em] text-amber-300/90 uppercase mt-1 block truncate">
-            ÁREA RESTRITA • PARCEIROS
+            ÁREA RESTRITA • PARCEIROS &amp; REVENDEDORES
           </span>
         </div>
       </a>
@@ -60,7 +46,11 @@
         <button id="btn-sair" onclick="bloquearPainel()" class="hidden px-3 py-2 rounded-xl bg-rose-500/15 hover:bg-rose-500/25 border border-rose-500/30 text-xs font-semibold text-rose-300 transition items-center gap-1.5 cursor-pointer">
           <i class="fa-solid fa-lock"></i> <span class="hidden sm:inline">Bloquear</span>
         </button>
-        <div id="ltg-lang-switcher" class="notranslate inline-flex items-center gap-1 bg-slate-900/90 border border-slate-700/80 rounded-xl p-1 text-[11px] font-extrabold tracking-wider"><button type="button" onclick="ltgSetLang('pt')" id="ltg-lang-pt" class="px-2 py-1 rounded-lg bg-amber-400 text-slate-950 transition cursor-pointer">PT</button><button type="button" onclick="ltgSetLang('en')" id="ltg-lang-en" class="px-2 py-1 rounded-lg text-slate-300 hover:text-white transition cursor-pointer">EN</button><button type="button" onclick="ltgSetLang('es')" id="ltg-lang-es" class="px-2 py-1 rounded-lg text-slate-300 hover:text-white transition cursor-pointer">ES</button></div>
+        <div id="ltg-lang-switcher" class="notranslate inline-flex items-center gap-1 bg-slate-900/90 border border-slate-700/80 rounded-xl p-1 text-[11px] font-extrabold tracking-wider">
+          <button type="button" onclick="ltgSetLang('pt')" id="ltg-lang-pt" class="px-2 py-1 rounded-lg bg-amber-400 text-slate-950 transition cursor-pointer">PT</button>
+          <button type="button" onclick="ltgSetLang('en')" id="ltg-lang-en" class="px-2 py-1 rounded-lg text-slate-300 hover:text-white transition cursor-pointer">EN</button>
+          <button type="button" onclick="ltgSetLang('es')" id="ltg-lang-es" class="px-2 py-1 rounded-lg text-slate-300 hover:text-white transition cursor-pointer">ES</button>
+        </div>
         <a href="index.html" class="px-3 py-2 sm:px-4 rounded-xl bg-slate-900/80 hover:bg-slate-800 border border-slate-700/80 text-xs font-semibold text-slate-200 transition inline-flex items-center gap-1.5 whitespace-nowrap">
           <i class="fa-solid fa-arrow-left text-amber-400"></i> <span class="sm:hidden">Home</span><span class="hidden sm:inline">Voltar à Home</span>
         </a>
@@ -77,7 +67,7 @@
       <span class="text-[11px] font-mono uppercase tracking-widest text-amber-400">Acesso Exclusivo</span>
       <h1 class="text-2xl font-extrabold text-white mt-1">Portal do Parceiro</h1>
       <p class="text-sm text-slate-300 mt-2">
-        Insira a senha de acesso fornecida pela Legião Técnica para visualizar a tabela comercial de sites e calcular comissões.
+        Insira a senha de acesso fornecida pela Legião Técnica para visualizar a tabela comercial unificada (25% Indicação / 35% Revenda) e simular comissões.
       </p>
 
       <form id="form-login" class="mt-6 space-y-4 text-left">
@@ -101,8 +91,8 @@
       </form>
 
       <div class="mt-6 pt-5 border-t border-slate-800/80 text-xs text-slate-400">
-        Ainda não é parceiro indicador?
-        <a href="https://api.whatsapp.com/send?phone=5514996481365&text=Ol%C3%A1!%20Tenho%20interesse%20em%20ser%20parceiro%20indicador%20aut%C3%B4nomo%20da%20Legi%C3%A3o%20T%C3%A9cnica." target="_blank" class="text-amber-400 hover:underline font-semibold ml-1">
+        Ainda não é parceiro?
+        <a href="https://api.whatsapp.com/send?phone=5514996481365&text=Ol%C3%A1!%20Tenho%20interesse%20em%20ser%20parceiro%20da%20Legi%C3%A3o%20T%C3%A9cnica%20Group." target="_blank" class="text-amber-400 hover:underline font-semibold ml-1">
           Solicitar credenciamento
         </a>
       </div>
@@ -116,11 +106,11 @@
     <div class="rounded-3xl bg-gradient-to-r from-[#0B1D3A] via-blue-950 to-[#0B1D3A] border border-blue-800/60 p-6 sm:p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-xl">
       <div>
         <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-mono uppercase mb-3">
-          <i class="fa-solid fa-circle-check"></i> Tabela Vigente • Sites &amp; Cartões Digitais
+          <i class="fa-solid fa-circle-check"></i> Tabela Unificada Vigente • 25% Indicação / 35% Revenda
         </span>
-        <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Tabela Comercial &amp; Comissões (20%)</h1>
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Tabela Comercial &amp; Comissões</h1>
         <p class="text-sm text-slate-300 mt-2 max-w-2xl">
-          Comissão de <strong class="text-amber-400">20% calculada sobre o valor líquido fechado com o cliente</strong>. Caso seja concedido desconto ao comprador durante a negociação, sua comissão acompanha proporcionalmente o valor final aprovado.
+          Escolha abaixo sua modalidade de atuação: <strong class="text-amber-400">25% na Indicação Simples</strong> (você apresenta o contato e a LTG fecha) ou <strong class="text-emerald-400">35% na Revenda Ativa</strong> (você conduz o fechamento e coleta o briefing).
         </p>
       </div>
       <div class="flex flex-wrap gap-3 shrink-0">
@@ -139,44 +129,66 @@
       </div>
     </div>
 
-    <!-- Diferenciais -->
-    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-      <div class="bg-[#0B1D3A]/60 border border-blue-800/40 rounded-2xl p-5">
-        <div class="text-amber-400 text-lg mb-2"><i class="fa-solid fa-ban"></i></div>
-        <h3 class="font-bold text-white text-sm">Zero Mensalidade de Hospedagem</h3>
-        <p class="text-xs text-slate-300 mt-1">O cliente paga apenas o desenvolvimento único e o registro anual do domínio .com.br (R$ 40/ano direto no Registro.br).</p>
+    <!-- Modalidades & Regras -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="bg-[#0B1D3A]/60 border border-amber-500/30 rounded-2xl p-5">
+        <div class="flex items-center justify-between mb-2">
+          <span class="text-amber-400 text-lg"><i class="fa-solid fa-user-plus"></i></span>
+          <span class="px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300 text-[11px] font-extrabold">25% COMISSÃO</span>
+        </div>
+        <h3 class="font-bold text-white text-sm">Modalidade 1: Indicação Simples</h3>
+        <p class="text-xs text-slate-300 mt-1">Você envia o contato interessado pelo WhatsApp. A equipe LTG faz a apresentação, negocia e fecha o contrato.</p>
+      </div>
+      <div class="bg-[#0B1D3A]/60 border border-emerald-500/30 rounded-2xl p-5">
+        <div class="flex items-center justify-between mb-2">
+          <span class="text-emerald-400 text-lg"><i class="fa-solid fa-handshake"></i></span>
+          <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 text-[11px] font-extrabold">35% COMISSÃO</span>
+        </div>
+        <h3 class="font-bold text-white text-sm">Modalidade 2: Revenda Ativa</h3>
+        <p class="text-xs text-slate-300 mt-1">Você apresenta os modelos, fecha a venda com o cliente e envia o briefing preenchido para a produção da LTG.</p>
       </div>
       <div class="bg-[#0B1D3A]/60 border border-blue-800/40 rounded-2xl p-5">
-        <div class="text-emerald-400 text-lg mb-2"><i class="fa-solid fa-percent"></i></div>
-        <h3 class="font-bold text-white text-sm">Margem Flexível de Negociação</h3>
-        <p class="text-xs text-slate-300 mt-1">Use o seletor de desconto abaixo para simular condições especiais para o cliente e ver na hora o valor líquido da sua comissão.</p>
-      </div>
-      <div class="bg-[#0B1D3A]/60 border border-blue-800/40 rounded-2xl p-5">
-        <div class="text-cyan-400 text-lg mb-2"><i class="fa-solid fa-hand-holding-dollar"></i></div>
-        <h3 class="font-bold text-white text-sm">Repasse Rápido via PIX</h3>
-        <p class="text-xs text-slate-300 mt-1">Seus 20% são pagos proporcionalmente na entrada do projeto (50%) e na entrega final aprovada pelo cliente (50%).</p>
+        <div class="flex items-center justify-between mb-2">
+          <span class="text-cyan-400 text-lg"><i class="fa-solid fa-hand-holding-dollar"></i></span>
+          <span class="px-2.5 py-0.5 rounded-full bg-cyan-500/15 text-cyan-300 text-[11px] font-extrabold">PIX 50% + 50%</span>
+        </div>
+        <h3 class="font-bold text-white text-sm">Repasse Proporcional &amp; Zero Mensalidade</h3>
+        <p class="text-xs text-slate-300 mt-1">Comissão paga via PIX na entrada (50%) e entrega (50%). Cliente sem mensalidade de hospedagem (apenas domínio R$ 40/ano).</p>
       </div>
     </div>
 
-    <!-- Tabela de Preços e Comissões com Coluna de Desconto -->
+    <!-- Tabela de Preços e Comissões -->
     <div class="bg-[#0B1D3A]/70 border border-blue-800/50 rounded-3xl overflow-hidden shadow-2xl">
-      <div class="p-6 border-b border-blue-800/50 flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div class="p-6 border-b border-blue-800/50 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         <div>
-          <h2 class="text-lg font-extrabold text-white">Soluções Web &amp; Cartões Inteligentes</h2>
-          <p class="text-xs text-slate-400">Simule um desconto ao cliente para visualizar o valor final e sua comissão de 20%</p>
+          <h2 class="text-lg font-extrabold text-white">Soluções Web, Cartões Inteligentes &amp; Combos</h2>
+          <p class="text-xs text-slate-400">Alterne sua modalidade (25% ou 35%) e simule eventuais descontos comerciais</p>
         </div>
 
-        <!-- Controle de Desconto Global da Tabela -->
-        <div class="flex items-center gap-3 bg-slate-950/80 border border-amber-500/40 rounded-2xl px-4 py-2.5 self-start md:self-auto">
-          <label for="desconto-tabela" class="text-xs font-bold text-amber-300 whitespace-nowrap">
-            <i class="fa-solid fa-tag mr-1"></i> Desconto ao Cliente:
-          </label>
-          <select id="desconto-tabela" class="bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1 text-xs font-extrabold text-white focus:outline-none focus:border-amber-500 cursor-pointer">
-            <option value="0" selected>0% (Tabela Cheia)</option>
-            <option value="5">5% de desconto</option>
-            <option value="10">10% de desconto</option>
-            <option value="15">15% de desconto</option>
-          </select>
+        <div class="flex flex-wrap items-center gap-3">
+          <!-- Seletor de Modalidade -->
+          <div class="flex items-center gap-2 bg-slate-950/80 border border-emerald-500/40 rounded-2xl px-3.5 py-2">
+            <label for="modalidade-parceiro" class="text-xs font-bold text-emerald-300 whitespace-nowrap">
+              <i class="fa-solid fa-award mr-1"></i> Modalidade:
+            </label>
+            <select id="modalidade-parceiro" class="bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1 text-xs font-extrabold text-white focus:outline-none focus:border-emerald-500 cursor-pointer">
+              <option value="0.25" selected>Indicação Simples (25%)</option>
+              <option value="0.35">Revenda Ativa (35%)</option>
+            </select>
+          </div>
+
+          <!-- Controle de Desconto -->
+          <div class="flex items-center gap-2 bg-slate-950/80 border border-amber-500/40 rounded-2xl px-3.5 py-2">
+            <label for="desconto-tabela" class="text-xs font-bold text-amber-300 whitespace-nowrap">
+              <i class="fa-solid fa-tag mr-1"></i> Desconto:
+            </label>
+            <select id="desconto-tabela" class="bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1 text-xs font-extrabold text-white focus:outline-none focus:border-amber-500 cursor-pointer">
+              <option value="0" selected>0% (Cheia)</option>
+              <option value="5">5% desc.</option>
+              <option value="10">10% desc.</option>
+              <option value="15">15% desc.</option>
+            </select>
+          </div>
         </div>
       </div>
 
@@ -184,18 +196,18 @@
         <table class="w-full text-left border-collapse">
           <thead>
             <tr class="bg-slate-950/60 border-b border-blue-800/50 text-[11px] font-mono uppercase text-slate-400">
-              <th class="py-4 px-5">Pacote / Modalidade</th>
+              <th class="py-4 px-5">Pacote / Solução</th>
               <th class="py-4 px-5">O que está incluso &amp; Exemplo</th>
               <th class="py-4 px-5">Tabela</th>
               <th class="py-4 px-5 text-amber-300">Desconto</th>
               <th class="py-4 px-5 text-white">Valor Fechado</th>
-              <th class="py-4 px-5 text-emerald-400">Sua Comissão (20%)</th>
+              <th class="py-4 px-5 text-emerald-400" id="th-comissao">Sua Comissão (25%)</th>
               <th class="py-4 px-5 text-right">Ação</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-blue-900/40 text-sm" id="corpo-tabela-pacotes">
 
-            <tr class="hover:bg-blue-950/40 transition" data-preco="290" data-nome="Landing Page">
+            <tr class="hover:bg-blue-950/40 transition" data-preco="290" data-nome="Landing Page / Bio Web">
               <td class="py-4 px-5">
                 <span class="font-bold text-white block">1. Landing Page / Bio Web</span>
                 <span class="text-xs text-slate-400">Página única de alta conversão</span>
@@ -209,7 +221,7 @@
               <td class="py-4 px-5 text-slate-400 whitespace-nowrap">R$ 290,00</td>
               <td class="py-4 px-5 text-amber-300 font-semibold whitespace-nowrap col-desconto">- R$ 0,00</td>
               <td class="py-4 px-5 font-extrabold text-white whitespace-nowrap col-final">R$ 290,00</td>
-              <td class="py-4 px-5 font-extrabold text-emerald-400 whitespace-nowrap col-comissao">R$ 58,00</td>
+              <td class="py-4 px-5 font-extrabold text-emerald-400 whitespace-nowrap col-comissao">R$ 72,50</td>
               <td class="py-4 px-5 text-right whitespace-nowrap">
                 <button type="button" onclick="indicarPacote(this)" class="px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs transition inline-flex items-center gap-1 cursor-pointer">
                   <i class="fa-brands fa-whatsapp"></i> Indicar
@@ -234,7 +246,7 @@
               <td class="py-4 px-5 text-slate-400 whitespace-nowrap">R$ 450,00</td>
               <td class="py-4 px-5 text-amber-300 font-semibold whitespace-nowrap col-desconto">- R$ 0,00</td>
               <td class="py-4 px-5 font-extrabold text-white whitespace-nowrap col-final">R$ 450,00</td>
-              <td class="py-4 px-5 font-extrabold text-emerald-400 whitespace-nowrap col-comissao">R$ 90,00</td>
+              <td class="py-4 px-5 font-extrabold text-emerald-400 whitespace-nowrap col-comissao">R$ 112,50</td>
               <td class="py-4 px-5 text-right whitespace-nowrap">
                 <button type="button" onclick="indicarPacote(this)" class="px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs transition inline-flex items-center gap-1 cursor-pointer">
                   <i class="fa-brands fa-whatsapp"></i> Indicar
@@ -242,7 +254,7 @@
               </td>
             </tr>
 
-            <tr class="hover:bg-blue-950/40 transition" data-preco="690" data-nome="Site Profissional">
+            <tr class="hover:bg-blue-950/40 transition" data-preco="690" data-nome="Site Profissional Sob Medida">
               <td class="py-4 px-5">
                 <span class="font-bold text-white block">3. Site Profissional Sob Medida</span>
                 <span class="text-xs text-slate-400">Estrutura corporativa multi-seções</span>
@@ -256,7 +268,7 @@
               <td class="py-4 px-5 text-slate-400 whitespace-nowrap">R$ 690,00</td>
               <td class="py-4 px-5 text-amber-300 font-semibold whitespace-nowrap col-desconto">- R$ 0,00</td>
               <td class="py-4 px-5 font-extrabold text-white whitespace-nowrap col-final">R$ 690,00</td>
-              <td class="py-4 px-5 font-extrabold text-emerald-400 whitespace-nowrap col-comissao">R$ 138,00</td>
+              <td class="py-4 px-5 font-extrabold text-emerald-400 whitespace-nowrap col-comissao">R$ 172,50</td>
               <td class="py-4 px-5 text-right whitespace-nowrap">
                 <button type="button" onclick="indicarPacote(this)" class="px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs transition inline-flex items-center gap-1 cursor-pointer">
                   <i class="fa-brands fa-whatsapp"></i> Indicar
@@ -264,7 +276,7 @@
               </td>
             </tr>
 
-            <tr class="hover:bg-blue-950/40 transition" data-preco="990" data-nome="Site + Simulador">
+            <tr class="hover:bg-blue-950/40 transition" data-preco="990" data-nome="Site + Ferramenta / Simulador">
               <td class="py-4 px-5">
                 <span class="font-bold text-white block">4. Site + Ferramenta / Simulador</span>
                 <span class="text-xs text-slate-400">Ex.: Marmoraria B&amp;M / Clínicas</span>
@@ -278,14 +290,13 @@
               <td class="py-4 px-5 text-slate-400 whitespace-nowrap">R$ 990,00</td>
               <td class="py-4 px-5 text-amber-300 font-semibold whitespace-nowrap col-desconto">- R$ 0,00</td>
               <td class="py-4 px-5 font-extrabold text-white whitespace-nowrap col-final">R$ 990,00</td>
-              <td class="py-4 px-5 font-extrabold text-emerald-400 whitespace-nowrap col-comissao">R$ 198,00</td>
+              <td class="py-4 px-5 font-extrabold text-emerald-400 whitespace-nowrap col-comissao">R$ 247,50</td>
               <td class="py-4 px-5 text-right whitespace-nowrap">
                 <button type="button" onclick="indicarPacote(this)" class="px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs transition inline-flex items-center gap-1 cursor-pointer">
                   <i class="fa-brands fa-whatsapp"></i> Indicar
                 </button>
               </td>
             </tr>
-
 
             <tr class="hover:bg-blue-950/40 transition border-t-2 border-blue-800/60" data-preco="69" data-nome="Cartão Digital Interativo (QR Code)">
               <td class="py-4 px-5">
@@ -301,7 +312,7 @@
               <td class="py-4 px-5 text-slate-400 whitespace-nowrap">R$ 69,00</td>
               <td class="py-4 px-5 text-amber-300 font-semibold whitespace-nowrap col-desconto">- R$ 0,00</td>
               <td class="py-4 px-5 font-extrabold text-white whitespace-nowrap col-final">R$ 69,00</td>
-              <td class="py-4 px-5 font-extrabold text-emerald-400 whitespace-nowrap col-comissao">R$ 13,80</td>
+              <td class="py-4 px-5 font-extrabold text-emerald-400 whitespace-nowrap col-comissao">R$ 17,25</td>
               <td class="py-4 px-5 text-right whitespace-nowrap">
                 <button type="button" onclick="indicarPacote(this)" class="px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs transition inline-flex items-center gap-1 cursor-pointer">
                   <i class="fa-brands fa-whatsapp"></i> Indicar
@@ -326,57 +337,111 @@
               <td class="py-4 px-5 text-slate-400 whitespace-nowrap">R$ 189,00</td>
               <td class="py-4 px-5 text-amber-300 font-semibold whitespace-nowrap col-desconto">- R$ 0,00</td>
               <td class="py-4 px-5 font-extrabold text-white whitespace-nowrap col-final">R$ 189,00</td>
-              <td class="py-4 px-5 font-extrabold text-emerald-400 whitespace-nowrap col-comissao">R$ 37,80</td>
+              <td class="py-4 px-5 font-extrabold text-emerald-400 whitespace-nowrap col-comissao">R$ 47,25</td>
               <td class="py-4 px-5 text-right whitespace-nowrap">
                 <button type="button" onclick="indicarPacote(this)" class="px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs transition inline-flex items-center gap-1 cursor-pointer">
                   <i class="fa-brands fa-whatsapp"></i> Indicar
                 </button>
               </td>
             </tr>
+
+            <!-- Combos Estratégicos -->
+            <tr class="hover:bg-blue-950/40 transition border-t-2 border-emerald-700/50 bg-emerald-500/[0.03]" data-preco="329" data-nome="Combo Presença Digital (Landing + Cartão QR)">
+              <td class="py-4 px-5">
+                <div class="flex items-center gap-2 flex-wrap">
+                  <span class="font-bold text-white">7. Combo Presença Digital</span>
+                  <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 text-[10px] font-bold uppercase">Combo</span>
+                </div>
+                <span class="text-xs text-slate-400">Landing Page + Cartão Digital QR Code</span>
+              </td>
+              <td class="py-4 px-5 text-xs text-slate-300">
+                Pacote de entrada ideal para autônomos e prestadores de serviço começarem com site + cartão digital.
+              </td>
+              <td class="py-4 px-5 text-slate-400 whitespace-nowrap">R$ 329,00</td>
+              <td class="py-4 px-5 text-amber-300 font-semibold whitespace-nowrap col-desconto">- R$ 0,00</td>
+              <td class="py-4 px-5 font-extrabold text-white whitespace-nowrap col-final">R$ 329,00</td>
+              <td class="py-4 px-5 font-extrabold text-emerald-400 whitespace-nowrap col-comissao">R$ 82,25</td>
+              <td class="py-4 px-5 text-right whitespace-nowrap">
+                <button type="button" onclick="indicarPacote(this)" class="px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs transition inline-flex items-center gap-1 cursor-pointer">
+                  <i class="fa-brands fa-whatsapp"></i> Indicar
+                </button>
+              </td>
+            </tr>
+
+            <tr class="hover:bg-blue-950/40 transition bg-emerald-500/[0.03]" data-preco="590" data-nome="Combo Negócio Local Pro (Site Express + NFC)">
+              <td class="py-4 px-5">
+                <div class="flex items-center gap-2 flex-wrap">
+                  <span class="font-bold text-white">8. Combo Negócio Local Pro</span>
+                  <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 text-[10px] font-bold uppercase">Combo Top</span>
+                </div>
+                <span class="text-xs text-slate-400">Site Express + Cartão Físico NFC</span>
+              </td>
+              <td class="py-4 px-5 text-xs text-slate-300">
+                Site completo por segmento + cartão físico com chip NFC gravado e perfil online integrado.
+              </td>
+              <td class="py-4 px-5 text-slate-400 whitespace-nowrap">R$ 590,00</td>
+              <td class="py-4 px-5 text-amber-300 font-semibold whitespace-nowrap col-desconto">- R$ 0,00</td>
+              <td class="py-4 px-5 font-extrabold text-white whitespace-nowrap col-final">R$ 590,00</td>
+              <td class="py-4 px-5 font-extrabold text-emerald-400 whitespace-nowrap col-comissao">R$ 147,50</td>
+              <td class="py-4 px-5 text-right whitespace-nowrap">
+                <button type="button" onclick="indicarPacote(this)" class="px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs transition inline-flex items-center gap-1 cursor-pointer">
+                  <i class="fa-brands fa-whatsapp"></i> Indicar
+                </button>
+              </td>
+            </tr>
+
           </tbody>
         </table>
       </div>
     </div>
 
-    <!-- Simulador Rápido de Ganhos do Parceiro (Considerando o Desconto Selecionado) -->
+    <!-- Simulador Rápido de Ganhos do Parceiro -->
     <div class="bg-[#0B1D3A]/80 border border-amber-500/30 rounded-3xl p-6 sm:p-8 shadow-xl">
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
         <div>
           <h2 class="text-lg font-extrabold text-white flex items-center gap-2">
-            <i class="fa-solid fa-calculator text-amber-400"></i> Simulador de Ganhos do Parceiro (20%)
+            <i class="fa-solid fa-calculator text-amber-400"></i> Simulador de Ganhos (<span id="lbl-pct-sim">25%</span>)
           </h2>
-          <p class="text-xs text-slate-300 mt-1">O cálculo abaixo já considera o percentual de desconto selecionado na tabela acima:</p>
+          <p class="text-xs text-slate-300 mt-1">O cálculo abaixo considera automaticamente a modalidade (25% ou 35%) e o desconto selecionados acima:</p>
         </div>
         <div class="bg-slate-950/90 border border-emerald-500/40 rounded-2xl px-5 py-3 text-right">
           <span class="text-[11px] font-mono uppercase text-slate-400 block">Sua Comissão Líquida Estimada</span>
-          <span id="total-comissao" class="text-2xl sm:text-3xl font-extrabold text-emerald-400">R$ 354,00</span>
+          <span id="total-comissao" class="text-2xl sm:text-3xl font-extrabold text-emerald-400">R$ 466,50</span>
         </div>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-4">
-          <label class="text-xs font-bold text-white block">Landing Pages (<span id="lbl-com-290">R$ 58,00</span>/un)</label>
+          <label class="text-xs font-bold text-white block">Landing Pages (<span id="lbl-com-290">R$ 72,50</span>/un)</label>
           <input type="number" min="0" max="50" value="0" data-preco="290" id="sim-290" class="sim-input mt-2 w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white font-bold text-sm" />
         </div>
         <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-4">
-          <label class="text-xs font-bold text-white block">Sites Express (<span id="lbl-com-450">R$ 90,00</span>/un)</label>
-          <input type="number" min="0" max="50" value="3" data-preco="450" id="sim-450" class="sim-input mt-2 w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white font-bold text-sm" />
+          <label class="text-xs font-bold text-white block">Sites Express (<span id="lbl-com-450">R$ 112,50</span>/un)</label>
+          <input type="number" min="0" max="50" value="2" data-preco="450" id="sim-450" class="sim-input mt-2 w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white font-bold text-sm" />
         </div>
         <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-4">
-          <label class="text-xs font-bold text-white block">Sites Profissionais (<span id="lbl-com-690">R$ 138,00</span>/un)</label>
+          <label class="text-xs font-bold text-white block">Sites Profissionais (<span id="lbl-com-690">R$ 172,50</span>/un)</label>
           <input type="number" min="0" max="50" value="0" data-preco="690" id="sim-690" class="sim-input mt-2 w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white font-bold text-sm" />
         </div>
         <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-4">
-          <label class="text-xs font-bold text-white block">Site + Simulador (<span id="lbl-com-990">R$ 198,00</span>/un)</label>
+          <label class="text-xs font-bold text-white block">Site + Simulador (<span id="lbl-com-990">R$ 247,50</span>/un)</label>
           <input type="number" min="0" max="50" value="0" data-preco="990" id="sim-990" class="sim-input mt-2 w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white font-bold text-sm" />
         </div>
         <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-4">
-          <label class="text-xs font-bold text-white block">Cartão Digital QR (<span id="lbl-com-69">R$ 13,80</span>/un)</label>
+          <label class="text-xs font-bold text-white block">Cartão Digital QR (<span id="lbl-com-69">R$ 17,25</span>/un)</label>
           <input type="number" min="0" max="100" value="2" data-preco="69" id="sim-69" class="sim-input mt-2 w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white font-bold text-sm" />
         </div>
         <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-4">
-          <label class="text-xs font-bold text-white block">Cartão Físico NFC (<span id="lbl-com-189">R$ 37,80</span>/un)</label>
-          <input type="number" min="0" max="100" value="2" data-preco="189" id="sim-189" class="sim-input mt-2 w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white font-bold text-sm" />
+          <label class="text-xs font-bold text-white block">Cartão Físico NFC (<span id="lbl-com-189">R$ 47,25</span>/un)</label>
+          <input type="number" min="0" max="100" value="1" data-preco="189" id="sim-189" class="sim-input mt-2 w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white font-bold text-sm" />
+        </div>
+        <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-4">
+          <label class="text-xs font-bold text-white block">Combo Presença (<span id="lbl-com-329">R$ 82,25</span>/un)</label>
+          <input type="number" min="0" max="50" value="0" data-preco="329" id="sim-329" class="sim-input mt-2 w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white font-bold text-sm" />
+        </div>
+        <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-4">
+          <label class="text-xs font-bold text-white block">Combo Local Pro (<span id="lbl-com-590">R$ 147,50</span>/un)</label>
+          <input type="number" min="0" max="50" value="1" data-preco="590" id="sim-590" class="sim-input mt-2 w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white font-bold text-sm" />
         </div>
       </div>
     </div>
@@ -384,19 +449,18 @@
     <!-- Termos de Parceria Autônoma (Blindagem Jurídica) -->
     <div class="bg-slate-950/80 border border-slate-800 rounded-2xl p-5 text-xs text-slate-400 leading-relaxed">
       <strong class="text-slate-200 block mb-1"><i class="fa-solid fa-scale-balanced text-amber-400 mr-1.5"></i> Diretrizes da Parceria Comercial Autônoma:</strong>
-      A atuação como Parceiro Indicador ocorre em caráter estritamente autônomo e eventual, sem exclusividade, sem subordinação hierárquica, sem cumprimento de horário ou meta mínima obrigatória, não configurando vínculo empregatício de qualquer natureza. A comissão de 20% incide exclusivamente sobre o valor líquido efetivamente contratado e quitado pelo cliente indicado.
+      A atuação como Parceiro Indicador (25%) ou Revendedor (35%) ocorre em caráter estritamente autônomo e eventual, sem exclusividade, sem subordinação hierárquica, sem cumprimento de horário ou meta mínima obrigatória, não configurando vínculo empregatício de qualquer natureza. A comissão incide exclusivamente sobre o valor líquido efetivamente contratado e quitado pelo cliente indicado.
     </div>
 
   </main>
 
   <footer class="border-t border-slate-800/80 py-8 text-center text-xs text-slate-500">
-    © 2026 Legião Técnica Group • Área Restrita a Parceiros Indicadores Autônomos. <span class="mx-2 text-slate-700">|</span> <a href="admin.html" class="text-slate-600 hover:text-amber-400 transition inline-flex items-center gap-1"><i class="fa-solid fa-shield-halved text-[10px]"></i> Gestão LTG</a>
+    © 2026 Legião Técnica Group • Área Restrita a Parceiros Autônomos. <span class="mx-2 text-slate-700">|</span> <a href="admin.html" class="text-slate-600 hover:text-amber-400 transition inline-flex items-center gap-1"><i class="fa-solid fa-shield-halved text-[10px]"></i> Gestão LTG</a>
   </footer>
 
   <script>
     const HASH_ESPERADO = "8968e77952ff9c021ff1d35c3108f216ac1297ff3df460e632c73d964e92d178";
     const CHAVE_SESSAO = "ltg_parceiro_autenticado_v1";
-    const PERCENTUAL_COMISSAO = 0.20;
 
     async function sha256(texto) {
       const encoder = new TextEncoder();
@@ -455,32 +519,36 @@
       return valor.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
     }
 
+    const selectModalidade = document.getElementById("modalidade-parceiro");
     const selectDesconto = document.getElementById("desconto-tabela");
     const linhasTabela = document.querySelectorAll("#corpo-tabela-pacotes tr");
     const inputsSim = document.querySelectorAll(".sim-input");
     const totalEl = document.getElementById("total-comissao");
 
     function atualizarValores() {
+      const comPct = parseFloat(selectModalidade.value || "0.25");
+      const comInt = Math.round(comPct * 100);
       const descPct = parseFloat(selectDesconto.value || "0") / 100;
 
-      // Atualiza linhas da tabela
+      document.getElementById("th-comissao").textContent = `Sua Comissão (${comInt}%)`;
+      document.getElementById("lbl-pct-sim").textContent = `${comInt}%`;
+
       linhasTabela.forEach(tr => {
         const precoBase = parseFloat(tr.dataset.preco);
         const valorDesc = precoBase * descPct;
         const valorFinal = precoBase - valorDesc;
-        const comissao = valorFinal * PERCENTUAL_COMISSAO;
+        const comissao = valorFinal * comPct;
 
         tr.querySelector(".col-desconto").textContent = "- " + formatarBRL(valorDesc);
         tr.querySelector(".col-final").textContent = formatarBRL(valorFinal);
         tr.querySelector(".col-comissao").textContent = formatarBRL(comissao);
       });
 
-      // Atualiza rótulos e soma do simulador
       let somaTotal = 0;
       inputsSim.forEach(inp => {
         const precoBase = parseFloat(inp.dataset.preco);
         const valorFinal = precoBase * (1 - descPct);
-        const comissaoUnit = valorFinal * PERCENTUAL_COMISSAO;
+        const comissaoUnit = valorFinal * comPct;
         const lbl = document.getElementById("lbl-com-" + inp.dataset.preco);
         if (lbl) lbl.textContent = formatarBRL(comissaoUnit);
 
@@ -491,186 +559,112 @@
       totalEl.textContent = formatarBRL(somaTotal);
     }
 
+    selectModalidade.addEventListener("change", atualizarValores);
     selectDesconto.addEventListener("change", atualizarValores);
     inputsSim.forEach(inp => inp.addEventListener("input", atualizarValores));
     atualizarValores();
 
-    // Abre WhatsApp com a ficha preenchida já informando o valor/desconto simulado
     function indicarPacote(btn) {
       const tr = btn.closest("tr");
       const nomePacote = tr.dataset.nome;
       const precoBase = parseFloat(tr.dataset.preco);
+      const comPct = parseFloat(selectModalidade.value || "0.25");
+      const comInt = Math.round(comPct * 100);
+      const nomeMod = comInt === 35 ? "Revenda Ativa (35%)" : "Indicação Simples (25%)";
       const descPct = parseFloat(selectDesconto.value || "0");
       const valorFinal = precoBase * (1 - descPct / 100);
       const valorFmt = formatarBRL(valorFinal);
       const infoDesc = descPct > 0 ? ` (com ${descPct}% desc. → ${valorFmt})` : ` (${valorFmt})`;
 
       const mensagem =
-        `Olá! Sou parceiro LTG e quero registrar uma indicação de venda: ${nomePacote}${infoDesc} para:
-
-` +
-        `🏢 Cliente (Nome da Empresa): 
-` +
-        `💼 Ramo de atividade: 
-` +
-        `👤 Nome do contato (resumido): 
-` +
-        `📱 Whatsapp (com DDD): 
-` +
-        `📍 Endereço: 
-` +
-        `🏘️ Bairro: 
-` +
-        `🌆 Cidade: 
-` +
-        `🗺️ Estado: `;
+        `Olá João Marcos! Sou parceiro LTG na modalidade *${nomeMod}* e quero registrar um cliente para: *${nomePacote}*${infoDesc}\n\n` +
+        `🏢 Cliente (Nome da Empresa): \n` +
+        `💼 Ramo de atividade: \n` +
+        `👤 Nome do contato: \n` +
+        `📱 WhatsApp (com DDD): \n` +
+        `📍 Cidade / Estado: `;
 
       const url = "https://api.whatsapp.com/send?phone=5514996481365&text=" + encodeURIComponent(mensagem);
       window.open(url, "_blank");
     }
   </script>
 
-<script id="ltg-shield-js">
-(function(){
-  document.addEventListener('contextmenu', function(e){ e.preventDefault(); });
-  document.addEventListener('keydown', function(e){
-    if (
-      e.key === 'F12' ||
-      (e.ctrlKey && e.shiftKey && ['I','J','C','i','j','c'].includes(e.key)) ||
-      (e.ctrlKey && ['u','U','s','S','c','C'].includes(e.key) && !['INPUT','TEXTAREA'].includes(document.activeElement.tagName))
-    ) {
-      e.preventDefault();
-    }
-  });
-})();
-</script>
-
-
-<div id="google_translate_element" style="position:fixed;left:-9999px;top:-9999px;"></div>
-<script>
-  function googleTranslateElementInit() {
-    new google.translate.TranslateElement({
-      pageLanguage: 'pt',
-      includedLanguages: 'pt,en,es',
-      autoDisplay: false
-    }, 'google_translate_element');
-  }
-
-  function ltgUpdateLangButtons(lang) {
-    ['pt', 'en', 'es'].forEach(function(l) {
-      var btn = document.getElementById('ltg-lang-' + l);
-      if (!btn) return;
-      if (l === lang) {
-        btn.className = 'px-2 py-1 rounded-lg bg-amber-400 text-slate-950 transition cursor-pointer';
-      } else {
-        btn.className = 'px-2 py-1 rounded-lg text-slate-300 hover:text-white transition cursor-pointer';
+  <script id="ltg-shield-js">
+  (function(){
+    document.addEventListener('contextmenu', function(e){ e.preventDefault(); });
+    document.addEventListener('keydown', function(e){
+      if (
+        e.key === 'F12' ||
+        (e.ctrlKey && e.shiftKey && ['I','J','C','i','j','c'].includes(e.key)) ||
+        (e.ctrlKey && ['u','U','s','S','c','C','p','P'].includes(e.key) && !['INPUT','TEXTAREA'].includes(document.activeElement.tagName))
+      ) {
+        e.preventDefault();
       }
     });
-  }
+  })();
+  </script>
 
-  function ltgSetLang(lang) {
-    localStorage.setItem('ltg_lang', lang);
-    ltgUpdateLangButtons(lang);
-    if (lang === 'pt') {
-      document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
-      document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; domain=.' + location.hostname + '; path=/;';
+  <div id="google_translate_element" style="position:fixed;left:-9999px;top:-9999px;"></div>
+  <script>
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'pt',
+        includedLanguages: 'pt,en,es',
+        autoDisplay: false
+      }, 'google_translate_element');
+    }
+
+    function ltgGetRootDomain() {
+      var parts = location.hostname.split('.');
+      if (parts.length >= 3 && parts[parts.length - 1] === 'br') {
+        return '.' + parts.slice(-3).join('.');
+      }
+      if (parts.length >= 2) {
+        return '.' + parts.slice(-2).join('.');
+      }
+      return '';
+    }
+
+    function ltgUpdateLangButtons(lang) {
+      ['pt', 'en', 'es'].forEach(function(l) {
+        var btn = document.getElementById('ltg-lang-' + l);
+        if (!btn) return;
+        btn.className = (l === lang)
+          ? 'px-2 py-1 rounded-lg bg-amber-400 text-slate-950 transition cursor-pointer'
+          : 'px-2 py-1 rounded-lg text-slate-300 hover:text-white transition cursor-pointer';
+      });
+    }
+
+    function ltgSetLang(lang) {
+      localStorage.setItem('ltg_lang', lang);
+      ltgUpdateLangButtons(lang);
+      var rootDomain = ltgGetRootDomain();
+      if (lang === 'pt') {
+        document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+        if (rootDomain) document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; domain=' + rootDomain + '; path=/;';
+        var select = document.querySelector('.goog-te-combo');
+        if (select && select.value !== '') location.reload();
+        return;
+      }
+      var cookieVal = '/pt/' + lang;
+      document.cookie = 'googtrans=' + cookieVal + '; path=/;';
+      if (rootDomain) document.cookie = 'googtrans=' + cookieVal + '; domain=' + rootDomain + '; path=/;';
       var select = document.querySelector('.goog-te-combo');
-      if (select && select.value !== '') {
+      if (select) {
+        select.value = lang;
+        select.dispatchEvent(new Event('change'));
+      } else {
         location.reload();
       }
-      return;
     }
-    var cookieVal = '/pt/' + lang;
-    document.cookie = 'googtrans=' + cookieVal + '; path=/;';
-    document.cookie = 'googtrans=' + cookieVal + '; domain=.' + location.hostname + '; path=/;';
-    var select = document.querySelector('.goog-te-combo');
-    if (select) {
-      select.value = lang;
-      select.dispatchEvent(new Event('change'));
-    } else {
-      location.reload();
-    }
-  }
 
-  document.addEventListener('DOMContentLoaded', function() {
-    var saved = localStorage.getItem('ltg_lang') || 'pt';
-    if (document.cookie.indexOf('googtrans=/pt/en') !== -1) saved = 'en';
-    if (document.cookie.indexOf('googtrans=/pt/es') !== -1) saved = 'es';
-    ltgUpdateLangButtons(saved);
-  });
-</script>
-<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-
-
-<div id="google_translate_element" style="position:fixed;left:-9999px;top:-9999px;"></div>
-<script>
-  function googleTranslateElementInit() {
-    new google.translate.TranslateElement({
-      pageLanguage: 'pt',
-      includedLanguages: 'pt,en,es',
-      autoDisplay: false
-    }, 'google_translate_element');
-  }
-
-  function ltgGetRootDomain() {
-    var parts = location.hostname.split('.');
-    if (parts.length >= 3 && parts[parts.length - 1] === 'br') {
-      return '.' + parts.slice(-3).join('.');
-    }
-    if (parts.length >= 2) {
-      return '.' + parts.slice(-2).join('.');
-    }
-    return '';
-  }
-
-  function ltgUpdateLangButtons(lang) {
-    ['pt', 'en', 'es'].forEach(function(l) {
-      var btn = document.getElementById('ltg-lang-' + l);
-      if (!btn) return;
-      btn.className = (l === lang)
-        ? 'px-2 py-1 rounded-lg bg-amber-400 text-slate-950 transition cursor-pointer'
-        : 'px-2 py-1 rounded-lg text-slate-300 hover:text-white transition cursor-pointer';
+    document.addEventListener('DOMContentLoaded', function() {
+      var saved = 'pt';
+      if (document.cookie.indexOf('googtrans=/pt/en') !== -1) saved = 'en';
+      if (document.cookie.indexOf('googtrans=/pt/es') !== -1) saved = 'es';
+      ltgUpdateLangButtons(saved);
     });
-  }
-
-  function ltgSetLang(lang) {
-    localStorage.setItem('ltg_lang', lang);
-    ltgUpdateLangButtons(lang);
-    var rootDomain = ltgGetRootDomain();
-    if (lang === 'pt') {
-      document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
-      if (rootDomain) document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; domain=' + rootDomain + '; path=/;';
-      var select = document.querySelector('.goog-te-combo');
-      if (select && select.value !== '') location.reload();
-      return;
-    }
-    var cookieVal = '/pt/' + lang;
-    document.cookie = 'googtrans=' + cookieVal + '; path=/;';
-    if (rootDomain) document.cookie = 'googtrans=' + cookieVal + '; domain=' + rootDomain + '; path=/;';
-    var select = document.querySelector('.goog-te-combo');
-    if (select) {
-      select.value = lang;
-      select.dispatchEvent(new Event('change'));
-    } else {
-      location.reload();
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', function() {
-    var saved = 'pt';
-    if (document.cookie.indexOf('googtrans=/pt/en') !== -1) saved = 'en';
-    if (document.cookie.indexOf('googtrans=/pt/es') !== -1) saved = 'es';
-    ltgUpdateLangButtons(saved);
-  });
-</script>
-<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-
-<script>
-  document.addEventListener("keydown", function(e) {
-    if ((e.ctrlKey && ["c", "u", "s", "p"].includes(e.key.toLowerCase())) || e.key === "F12") {
-      e.preventDefault();
-    }
-  });
-</script>
+  </script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>
