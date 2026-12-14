@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cartão Digital | Comercial Dois Irmãos — Guaiçara - SP</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background: radial-gradient(circle at top, #1e293b 0%, #090d16 100%); }
+  </style>
+</head>
+<body class="min-h-screen text-slate-100 flex flex-col items-center justify-center p-4">
+
+  <div class="w-full max-w-md mb-3 flex items-center justify-between">
+    <a href="modelos-cartoes.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700/80 text-xs text-slate-300 font-semibold transition">
+      <i class="fa-solid fa-arrow-left text-amber-400"></i> Voltar aos Modelos
+    </a>
+    <span class="text-[11px] font-mono text-amber-400">Cartão Digital Oficial</span>
+  </div>
+
+  <main class="w-full max-w-md rounded-3xl bg-slate-900/90 backdrop-blur-md border border-amber-500/30 shadow-2xl p-6 sm:p-8 text-center space-y-6">
+
+    <!-- Logo Vetorial -->
+    <div class="flex flex-col items-center">
+      <svg viewBox="0 0 120 120" class="w-24 h-24 rounded-2xl shadow-lg border-2 border-amber-400/50 mb-3">
+        <rect width="120" height="120" rx="20" fill="#F59E0B" />
+        <circle cx="60" cy="60" r="52" fill="none" stroke="#FFFFFF" stroke-width="2.5" />
+        <path d="M60 22 L86 64 L34 64 Z" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" />
+        <text x="60" y="58" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-weight="900" font-size="18">2I</text>
+        <text x="60" y="78" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-weight="800" font-size="9.5">COMERCIAL</text>
+        <text x="60" y="89" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-weight="900" font-size="10.5">DOIS IRMÃOS</text>
+        <text x="60" y="99" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-weight="700" font-size="6.2">TEM QUASE TUDO</text>
+      </svg>
+      <h1 class="text-2xl font-extrabold text-white">Comercial Dois Irmãos</h1>
+      <p class="text-xs font-bold uppercase tracking-widest text-amber-400 mt-1">Tem Quase Tudo • Guaiçara - SP</p>
+      <p class="text-xs text-slate-400 mt-2">Construção • Elétrica • Hidráulica • Tintas • Pesca</p>
+    </div>
+
+    <!-- Ações Principais -->
+    <div class="space-y-3 text-left">
+      <a href="https://wa.me/551435471667?text=Ol%C3%A1%20Comercial%20Dois%20Irm%C3%A3os!%20Vim%20pelo%20Cart%C3%A3o%20Digital." target="_blank" class="flex items-center justify-between w-full px-4 py-3.5 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-sm transition shadow-md">
+        <span class="flex items-center gap-3"><i class="fa-brands fa-whatsapp text-xl"></i> Pedir Orçamento no WhatsApp</span>
+        <i class="fa-solid fa-chevron-right text-xs"></i>
+      </a>
+
+      <button onclick="baixarVCard2I()" class="flex items-center justify-between w-full px-4 py-3.5 rounded-2xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm transition shadow-md cursor-pointer">
+        <span class="flex items-center gap-3"><i class="fa-solid fa-address-book text-lg"></i> Salvar Contato na Agenda</span>
+        <i class="fa-solid fa-download text-xs"></i>
+      </button>
+
+      <a href="https://sites.legiaotecnica.com.br/modelos/comercial-dois-irmaos.html" target="_blank" class="flex items-center justify-between w-full px-4 py-3.5 rounded-2xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-bold text-sm transition">
+        <span class="flex items-center gap-3"><i class="fa-solid fa-globe text-amber-400 text-lg"></i> Acessar Site &amp; Departamentos</span>
+        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400"></i>
+      </a>
+
+      <a href="https://www.google.com/maps/search/?api=1&query=Comercial+Dois+Irmaos+Av+Nove+de+Julho+173+Guaicara+SP" target="_blank" class="flex items-center justify-between w-full px-4 py-3.5 rounded-2xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-bold text-sm transition">
+        <span class="flex items-center gap-3"><i class="fa-solid fa-location-dot text-rose-400 text-lg"></i> Como Chegar (Av. Nove de Julho, 173)</span>
+        <i class="fa-solid fa-diamond-turn-right text-xs text-slate-400"></i>
+      </a>
+
+      <a href="https://www.instagram.com/cialdoisirmaos/" target="_blank" class="flex items-center justify-between w-full px-4 py-3.5 rounded-2xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-bold text-sm transition">
+        <span class="flex items-center gap-3"><i class="fa-brands fa-instagram text-pink-400 text-lg"></i> Seguir @cialdoisirmaos</span>
+        <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
+      </a>
+    </div>
+
+    <!-- QR Code de Compartilhamento -->
+    <div class="pt-2 flex flex-col items-center">
+      <div class="p-3 bg-white rounded-2xl shadow-md">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=140x140&data=https://www.legiaotecnica.com.br/cartao-dois-irmaos.html" alt="QR Code Comercial Dois Irmãos" class="w-28 h-28" />
+      </div>
+      <span class="text-[11px] text-slate-400 mt-2">Aponte a câmera para compartilhar este cartão</span>
+    </div>
+
+    <div class="pt-2 border-t border-slate-800 text-[11px] text-slate-500">
+      Tecnologia por <a href="https://www.legiaotecnica.com.br" target="_blank" class="text-amber-400 hover:underline font-semibold">Legião Técnica Group</a>
+    </div>
+  </main>
+
+  <script>
+    function baixarVCard2I() {
+      const vcard = [
+        "BEGIN:VCARD",
+        "VERSION:3.0",
+        "N:Dois Irmãos;Comercial;;;",
+        "FN:Comercial Dois Irmãos - Guaiçara",
+        "ORG:Comercial Dois Irmãos",
+        "TEL;TYPE=WORK,VOICE:+551435471667",
+        "EMAIL:cialdoisirmaos@hotmail.com",
+        "ADR;TYPE=WORK:;;Av. Nove de Julho, 173;Guaiçara;SP;16430-037;Brasil",
+        "URL:https://sites.legiaotecnica.com.br/modelos/comercial-dois-irmaos.html",
+        "END:VCARD"
+      ].join("\n");
+      const blob = new Blob([vcard], { type: "text/vcard" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "Comercial-Dois-Irmaos-Guaicara.vcf";
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+  </script>
+</body>
+</html>
