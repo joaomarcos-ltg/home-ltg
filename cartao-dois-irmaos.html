@@ -11,7 +11,7 @@
     body { font-family: 'Plus Jakarta Sans', sans-serif; background: radial-gradient(circle at top, #1e293b 0%, #090d16 100%); }
   </style>
 </head>
-<body class="min-h-screen text-slate-100 flex flex-col items-center justify-center p-4">
+<body oncontextmenu="return false;" style="user-select:none;-webkit-user-select:none;" class="min-h-screen text-slate-100 flex flex-col items-center justify-center p-4">
 
   <div class="w-full max-w-md mb-3 flex items-center justify-between">
     <a href="modelos-cartoes.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700/80 text-xs text-slate-300 font-semibold transition">
@@ -98,6 +98,11 @@
       a.click();
       URL.revokeObjectURL(url);
     }
+  </script>
+  <script>
+    document.addEventListener("keydown", e => {
+      if (e.key === "F12" || (e.ctrlKey && e.shiftKey && ["I","J","C"].includes(e.key.toUpperCase())) || (e.ctrlKey && ["U","S"].includes(e.key.toUpperCase()))) e.preventDefault();
+    });
   </script>
 </body>
 </html>
