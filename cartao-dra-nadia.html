@@ -30,8 +30,12 @@
   font { background-color: transparent !important; box-shadow: none !important; }
 </style>
 
+<style id="ltg-anticopia">
+  body { -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; }
+  input, select, textarea { -webkit-user-select: text; -moz-user-select: text; -ms-user-select: text; user-select: text; }
+</style>
 </head>
-<body class="min-h-screen bg-zinc-950 text-zinc-100 flex flex-col items-center justify-between py-6 px-4">
+<body class="min-h-screen bg-zinc-950 text-zinc-100 flex flex-col items-center justify-between py-6 px-4" oncontextmenu=\"return false;\" ondragstart=\"return false;\">
 
   <div class="w-full max-w-md flex items-center justify-between mb-4">
     <a href="modelos-cartoes.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 text-xs text-zinc-300 font-semibold transition">
@@ -180,5 +184,12 @@
 </script>
 <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
+<script>
+  document.addEventListener("keydown", function(e) {
+    if ((e.ctrlKey && ["c", "u", "s", "p"].includes(e.key.toLowerCase())) || e.key === "F12") {
+      e.preventDefault();
+    }
+  });
+</script>
 </body>
 </html>

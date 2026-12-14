@@ -31,8 +31,12 @@
   font { background-color: transparent !important; box-shadow: none !important; }
 </style>
 
+<style id="ltg-anticopia">
+  body { -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; }
+  input, select, textarea { -webkit-user-select: text; -moz-user-select: text; -ms-user-select: text; user-select: text; }
+</style>
 </head>
-<body class="min-h-screen text-zinc-100 flex items-center justify-center p-4">
+<body class="min-h-screen text-zinc-100 flex items-center justify-center p-4" oncontextmenu=\"return false;\" ondragstart=\"return false;\">
 
   <main class="w-full max-w-md bg-zinc-900/90 border border-zinc-800 rounded-3xl p-6 shadow-2xl backdrop-blur-md">
     <div class="text-center border-b border-zinc-800 pb-6">
@@ -190,5 +194,12 @@
 </script>
 <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
+<script>
+  document.addEventListener("keydown", function(e) {
+    if ((e.ctrlKey && ["c", "u", "s", "p"].includes(e.key.toLowerCase())) || e.key === "F12") {
+      e.preventDefault();
+    }
+  });
+</script>
 </body>
 </html>
