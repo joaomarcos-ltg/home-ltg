@@ -129,10 +129,122 @@
           <i class="fa-solid fa-tags text-xl text-amber-400 mb-1.5 block"></i>
           <span class="text-xs font-bold text-slate-200">Tabela Clientes</span>
         </a>
-        <a href="parceiros-tabela.html" target="_blank" class="bg-[#0B1D3A]/80 hover:bg-blue-950 border border-emerald-500/40 rounded-2xl p-4 text-center transition">
+        <a href="parceiros.html" target="_blank" class="bg-[#0B1D3A]/80 hover:bg-blue-950 border border-emerald-500/40 rounded-2xl p-4 text-center transition">
           <i class="fa-solid fa-percent text-xl text-emerald-400 mb-1.5 block"></i>
           <span class="text-xs font-bold text-slate-200">Tabela Parceiros</span>
         </a>
+        <button type="button" onclick="abrirManual('tabela')" class="bg-[#0B1D3A]/80 hover:bg-blue-950 border border-cyan-500/40 rounded-2xl p-4 text-center transition cursor-pointer">
+          <i class="fa-solid fa-book-open text-xl text-cyan-400 mb-1.5 block"></i>
+          <span class="text-xs font-bold text-slate-200">Manual Tabela Preços</span>
+        </button>
+        <button type="button" onclick="abrirManual('parceiros')" class="bg-[#0B1D3A]/80 hover:bg-blue-950 border border-purple-500/40 rounded-2xl p-4 text-center transition cursor-pointer">
+          <i class="fa-solid fa-chalkboard-user text-xl text-purple-400 mb-1.5 block"></i>
+          <span class="text-xs font-bold text-slate-200">Manual Parceiros</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Painel Interativo: Manual da Tabela de Preços -->
+    <div id="painel-manual-tabela" class="hidden bg-[#0B1D3A]/95 border-2 border-cyan-500/50 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6 no-print">
+      <div class="flex items-start justify-between gap-4 border-b border-blue-800/60 pb-4">
+        <div>
+          <span class="text-[11px] font-mono uppercase tracking-wider text-cyan-400">Guia Operacional • Diretoria</span>
+          <h2 class="text-xl font-extrabold text-white mt-0.5"><i class="fa-solid fa-book-open text-cyan-400 mr-2"></i>Manual da Tabela de Preços (tabela.html)</h2>
+        </div>
+        <button type="button" onclick="fecharManuais()" class="px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-rose-500/20 border border-slate-700 hover:border-rose-500/40 text-xs font-bold text-slate-300 hover:text-rose-300 transition cursor-pointer">
+          <i class="fa-solid fa-xmark mr-1"></i> Fechar
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs text-slate-300">
+        <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-4 space-y-1.5">
+          <strong class="text-cyan-300 block text-sm">1. Como Funciona a Triagem</strong>
+          <p>A <code>tabela.html</code> fica oculta do menu público. Quando o cliente acessa o link, preenche Nome, WhatsApp, Empresa/Ramo, Porte e o Captcha para desbloquear os valores.</p>
+        </div>
+        <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-4 space-y-1.5">
+          <strong class="text-amber-300 block text-sm">2. Captura de Lead no Gmail</strong>
+          <p>Ao liberar a tabela, o FormSubmit dispara automaticamente um e-mail para <code>joaomarcos@legiaotecnica.com.br</code> com assunto <strong>"Novo Lead Tabela LTG"</strong>.</p>
+        </div>
+        <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-4 space-y-1.5">
+          <strong class="text-emerald-300 block text-sm">3. Conversão no WhatsApp</strong>
+          <p>Os botões verdes da tabela já abrem o WhatsApp <code>(14) 99648-1365</code> com a ficha preenchida. Após fechar, emita o PDF no Gerador de Contratos logo abaixo.</p>
+        </div>
+      </div>
+
+      <div class="space-y-3">
+        <h3 class="text-sm font-bold text-white"><i class="fa-brands fa-whatsapp text-emerald-400 mr-1.5"></i> Scripts Prontos (Clique para Copiar)</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 flex flex-col justify-between gap-3">
+            <div>
+              <span class="text-[11px] font-bold uppercase text-cyan-400">Script 1 • Enviar Link da Tabela</span>
+              <p id="script-tab-1" class="text-xs text-slate-300 mt-1.5 leading-relaxed">Olá! Para você conhecer nossas soluções web, cartões digitais NFC e combos com investimento detalhado, acesse nossa tabela interativa oficial: https://www.legiaotecnica.com.br/tabela.html — Basta preencher seus dados rápidos na tela para liberar os valores!</p>
+            </div>
+            <button type="button" onclick="copiarTexto('script-tab-1', this)" class="self-start px-3.5 py-2 rounded-xl bg-cyan-500/20 hover:bg-cyan-500/30 border border-cyan-500/40 text-xs font-bold text-cyan-200 transition cursor-pointer">
+              <i class="fa-regular fa-copy mr-1"></i> Copiar Script 1
+            </button>
+          </div>
+          <div class="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 flex flex-col justify-between gap-3">
+            <div>
+              <span class="text-[11px] font-bold uppercase text-emerald-400">Script 2 • Abordar Lead que Chegou no Gmail</span>
+              <p id="script-tab-2" class="text-xs text-slate-300 mt-1.5 leading-relaxed">Olá! Aqui é o Eng. João Marcos da Legião Técnica Group. Vi que você acabou de acessar nossa Tabela de Soluções. Qual pacote ou combo chamou mais atenção para o seu negócio? Posso te mostrar exemplos reais do seu segmento!</p>
+            </div>
+            <button type="button" onclick="copiarTexto('script-tab-2', this)" class="self-start px-3.5 py-2 rounded-xl bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-500/40 text-xs font-bold text-emerald-200 transition cursor-pointer">
+              <i class="fa-regular fa-copy mr-1"></i> Copiar Script 2
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Painel Interativo: Manual do Portal do Parceiro -->
+    <div id="painel-manual-parceiros" class="hidden bg-[#0B1D3A]/95 border-2 border-purple-500/50 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6 no-print">
+      <div class="flex items-start justify-between gap-4 border-b border-blue-800/60 pb-4">
+        <div>
+          <span class="text-[11px] font-mono uppercase tracking-wider text-purple-400">Guia Operacional • Canal de Parcerias</span>
+          <h2 class="text-xl font-extrabold text-white mt-0.5"><i class="fa-solid fa-chalkboard-user text-purple-400 mr-2"></i>Manual do Portal do Parceiro (parceiros.html)</h2>
+        </div>
+        <button type="button" onclick="fecharManuais()" class="px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-rose-500/20 border border-slate-700 hover:border-rose-500/40 text-xs font-bold text-slate-300 hover:text-rose-300 transition cursor-pointer">
+          <i class="fa-solid fa-xmark mr-1"></i> Fechar
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs text-slate-300">
+        <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-4 space-y-1.5">
+          <strong class="text-amber-300 block text-sm">1. Indicação Simples (25%)</strong>
+          <p>O parceiro apenas indica o contato qualificado pelo botão WhatsApp da tabela. A equipe LTG apresenta, negocia e fecha. Comissão de <strong>25%</strong> sobre o valor líquido.</p>
+        </div>
+        <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-4 space-y-1.5">
+          <strong class="text-emerald-300 block text-sm">2. Revenda Ativa (35%)</strong>
+          <p>O parceiro apresenta os modelos, negocia (com margem de 0% a 15% de desconto no seletor) e envia o briefing fechado. Comissão de <strong>35%</strong> sobre o valor líquido.</p>
+        </div>
+        <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-4 space-y-1.5">
+          <strong class="text-purple-300 block text-sm">3. Repasse PIX &amp; Autonomia</strong>
+          <p>Pagamento via PIX em 2 etapas: <strong>50%</strong> na confirmação do sinal do cliente e <strong>50%</strong> na entrega aprovada. Atuação autônoma sem vínculo empregatício.</p>
+        </div>
+      </div>
+
+      <div class="space-y-3">
+        <h3 class="text-sm font-bold text-white"><i class="fa-brands fa-whatsapp text-emerald-400 mr-1.5"></i> Scripts de Parceiros (Clique para Copiar)</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 flex flex-col justify-between gap-3">
+            <div>
+              <span class="text-[11px] font-bold uppercase text-purple-400">Script 1 • Credenciar Novo Parceiro</span>
+              <p id="script-parc-1" class="text-xs text-slate-300 mt-1.5 leading-relaxed">Seja bem-vindo(a) como Parceiro Comercial da Legião Técnica Group! Acesse nosso Portal Restrito em https://www.legiaotecnica.com.br/parceiros.html — Lá você pode alternar entre 25% (Indicação Simples) e 35% (Revenda Ativa), simular seus ganhos e registrar clientes direto no meu WhatsApp!</p>
+            </div>
+            <button type="button" onclick="copiarTexto('script-parc-1', this)" class="self-start px-3.5 py-2 rounded-xl bg-purple-500/20 hover:bg-purple-500/30 border border-purple-500/40 text-xs font-bold text-purple-200 transition cursor-pointer">
+              <i class="fa-regular fa-copy mr-1"></i> Copiar Script 1
+            </button>
+          </div>
+          <div class="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 flex flex-col justify-between gap-3">
+            <div>
+              <span class="text-[11px] font-bold uppercase text-amber-400">Script 2 • Confirmar Indicação Recebida</span>
+              <p id="script-parc-2" class="text-xs text-slate-300 mt-1.5 leading-relaxed">Indicação registrada com sucesso na base da LTG! Já vou iniciar o atendimento com o cliente e te mantenho atualizado(a) sobre o fechamento e a liberação da sua comissão via PIX (50% na entrada + 50% na entrega).</p>
+            </div>
+            <button type="button" onclick="copiarTexto('script-parc-2', this)" class="self-start px-3.5 py-2 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/40 text-xs font-bold text-amber-200 transition cursor-pointer">
+              <i class="fa-regular fa-copy mr-1"></i> Copiar Script 2
+            </button>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -365,6 +477,28 @@
       e.preventDefault();
     }
   });
+</script>
+<script>
+  function abrirManual(tipo) {
+    fecharManuais();
+    const el = document.getElementById("painel-manual-" + tipo);
+    if (el) {
+      el.classList.remove("hidden");
+      el.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+  }
+  function fecharManuais() {
+    document.getElementById("painel-manual-tabela").classList.add("hidden");
+    document.getElementById("painel-manual-parceiros").classList.add("hidden");
+  }
+  function copiarTexto(idEl, btn) {
+    const texto = document.getElementById(idEl).textContent.trim();
+    navigator.clipboard.writeText(texto).then(() => {
+      const original = btn.innerHTML;
+      btn.innerHTML = "<i class='fa-solid fa-check mr-1'></i> Copiado!";
+      setTimeout(() => { btn.innerHTML = original; }, 2000);
+    });
+  }
 </script>
 </body>
 </html>
