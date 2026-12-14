@@ -356,61 +356,236 @@
 
   <!-- SEÇÃO 2: PROVA SOCIAL, CASES REAIS & LIDERANÇA TÉCNICA -->
   <section id="cases" class="py-24 bg-[#071224] border-b border-slate-800/80">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
         <div>
           <span class="font-mono text-emerald-400 text-xs font-bold tracking-[0.2em] uppercase">Confiança Demonstrada na Prática</span>
           <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Projetos Reais &amp; Liderança Técnica</h2>
           <p class="text-slate-400 text-sm sm:text-base mt-2 max-w-2xl">
-            Conheça soluções já publicadas para empresas e profissionais liberais que transformaram seu atendimento digital com a LTG.
+            Conheça sites comerciais, catálogos interativos e cartões digitais NFC já publicados e em operação para empresas e profissionais liberais.
           </p>
         </div>
-        <a href="portfolio.html" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-emerald-500/15 hover:bg-emerald-500 hover:text-slate-950 border border-emerald-500/40 text-emerald-300 font-extrabold text-xs transition-all shrink-0">
-          <i class="fa-solid fa-briefcase"></i>
-          <span>Ver Portfólio Completo</span>
-        </a>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" onclick="filtrarCases('todos', this)" class="btn-filtro-case px-4 py-2.5 rounded-xl bg-amber-500 text-slate-950 font-extrabold text-xs transition cursor-pointer">
+            Todos (12)
+          </button>
+          <button type="button" onclick="filtrarCases('site', this)" class="btn-filtro-case px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-bold text-xs transition cursor-pointer">
+            Sites Profissionais (6)
+          </button>
+          <button type="button" onclick="filtrarCases('cartao', this)" class="btn-filtro-case px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-bold text-xs transition cursor-pointer">
+            Cartões Digitais &amp; NFC (6)
+          </button>
+        </div>
       </div>
 
-      <!-- Grid de Cases Reais -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <a href="https://marmoraria-bm.legiaotecnica.com.br/" target="_blank" class="group bg-card p-6 rounded-2xl border border-slate-800 hover:border-amber-500/50 transition-all flex flex-col justify-between">
+      <!-- Grid de 12 Cases Reais -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="grid-cases-reais">
+
+        <!-- SITE 1: Marmoraria B&M -->
+        <a href="https://www.bmmarmoraria.com.br/" target="_blank" data-cat="site" class="case-card group bg-card p-6 rounded-2xl border border-slate-800 hover:border-amber-500/50 transition-all flex flex-col justify-between">
           <div>
-            <span class="text-[10px] font-mono uppercase font-bold text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-full">Indústria &amp; Comércio</span>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[10px] font-mono uppercase font-bold text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-full">Site • Indústria &amp; Comércio</span>
+              <span class="text-[10px] font-mono text-slate-500">bmmarmoraria.com.br</span>
+            </div>
             <h3 class="text-lg font-bold text-white mt-3 group-hover:text-amber-400 transition">Marmoraria B&amp;M</h3>
             <p class="text-xs text-slate-400 mt-2 leading-relaxed">
-              Site corporativo completo integrado com calculadora inteligente de orçamentos por m² e integração direta para fechamento no WhatsApp.
+              Site corporativo completo integrado com catálogo de pedras, calculadora de orçamentos por m² e fechamento rápido no WhatsApp.
             </p>
           </div>
           <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-amber-400">
-            Visitar Projeto Publicado <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            Visitar Site Oficial <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
           </span>
         </a>
 
-        <a href="cartao-dra-nadia.html" target="_blank" class="group bg-card p-6 rounded-2xl border border-slate-800 hover:border-cyan-500/50 transition-all flex flex-col justify-between">
+        <!-- SITE 2: Rio Pardo Veículos -->
+        <a href="https://rio-pardo-veiculos.vercel.app/" target="_blank" data-cat="site" class="case-card group bg-card p-6 rounded-2xl border border-slate-800 hover:border-rose-500/50 transition-all flex flex-col justify-between">
           <div>
-            <span class="text-[10px] font-mono uppercase font-bold text-cyan-400 bg-cyan-500/10 px-2.5 py-1 rounded-full">Saúde &amp; Clínicas</span>
-            <h3 class="text-lg font-bold text-white mt-3 group-hover:text-cyan-400 transition">Clínica Dra. Nádia</h3>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[10px] font-mono uppercase font-bold text-rose-400 bg-rose-500/10 px-2.5 py-1 rounded-full">Site • Concessionária &amp; Autos</span>
+              <span class="text-[10px] font-mono text-slate-500">Estoque + Simulador</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mt-3 group-hover:text-rose-400 transition">Rio Pardo Veículos (Alemão)</h3>
             <p class="text-xs text-slate-400 mt-2 leading-relaxed">
-              Identidade digital interativa e solução clínica sem papel com anamnese eletrônica, adequação à LGPD e cartão NFC para pacientes.
+              Vitrine digital de seminovos com estoque atualizado, simulador de financiamento, avaliação de troca e contato direto.
+            </p>
+          </div>
+          <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-rose-400">
+            Visitar Site Publicado <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+          </span>
+        </a>
+
+        <!-- SITE 3: Clínica Dra. Nádia -->
+        <a href="https://nadiaechetoodontologia.com.br/" target="_blank" data-cat="site" class="case-card group bg-card p-6 rounded-2xl border border-slate-800 hover:border-cyan-500/50 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[10px] font-mono uppercase font-bold text-cyan-400 bg-cyan-500/10 px-2.5 py-1 rounded-full">Site • Saúde &amp; Odontologia</span>
+              <span class="text-[10px] font-mono text-slate-500">Clínica &amp; LGPD</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mt-3 group-hover:text-cyan-400 transition">Dra. Nádia Echeto Odontologia</h3>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+              Portal odontológico institucional com tratamentos, localização no Google Maps, agendamento direto e conformidade LGPD.
             </p>
           </div>
           <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-cyan-400">
-            Ver Cartão Digital <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            Visitar Site Oficial <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
           </span>
         </a>
 
-        <a href="https://sites.legiaotecnica.com.br/modelos/brecho-da-mari.html" target="_blank" class="group bg-card p-6 rounded-2xl border border-slate-800 hover:border-emerald-500/50 transition-all flex flex-col justify-between">
+        <!-- SITE 4: Aline Presentes -->
+        <a href="https://aline-presentes.vercel.app/" target="_blank" data-cat="site" class="case-card group bg-card p-6 rounded-2xl border border-slate-800 hover:border-purple-500/50 transition-all flex flex-col justify-between">
           <div>
-            <span class="text-[10px] font-mono uppercase font-bold text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-full">Varejo &amp; Moda Local</span>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[10px] font-mono uppercase font-bold text-purple-400 bg-purple-500/10 px-2.5 py-1 rounded-full">Site • Catálogo &amp; Presentes</span>
+              <span class="text-[10px] font-mono text-slate-500">Pedidos Online</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mt-3 group-hover:text-purple-400 transition">Aline Presentes</h3>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+              Catálogo vitrine para cestas e kits personalizados com montagem de pedido sob medida e envio imediato para o WhatsApp.
+            </p>
+          </div>
+          <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-purple-400">
+            Visitar Catálogo Online <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+          </span>
+        </a>
+
+        <!-- SITE 5: Jay Munhoz -->
+        <a href="https://sites.legiaotecnica.com.br/modelos/jay-munhoz-ingles.html" target="_blank" data-cat="site" class="case-card group bg-card p-6 rounded-2xl border border-slate-800 hover:border-blue-500/50 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[10px] font-mono uppercase font-bold text-blue-400 bg-blue-500/10 px-2.5 py-1 rounded-full">Site • Educação &amp; Idiomas</span>
+              <span class="text-[10px] font-mono text-slate-500">Landing Page</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mt-3 group-hover:text-blue-400 transition">Jay Munhoz • Professor de Inglês</h3>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+              Landing page de alta conversão para aulas particulares e corporativas, com apresentação da metodologia e agendamento rápido.
+            </p>
+          </div>
+          <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-blue-400">
+            Visitar Página Publicada <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+          </span>
+        </a>
+
+        <!-- SITE 6: Brechó da Mari -->
+        <a href="https://sites.legiaotecnica.com.br/modelos/brecho-da-mari.html" target="_blank" data-cat="site" class="case-card group bg-card p-6 rounded-2xl border border-slate-800 hover:border-emerald-500/50 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[10px] font-mono uppercase font-bold text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-full">Site • Microempreendedor</span>
+              <span class="text-[10px] font-mono text-slate-500">Varejo Local</span>
+            </div>
             <h3 class="text-lg font-bold text-white mt-3 group-hover:text-emerald-400 transition">Brechó da Mari</h3>
             <p class="text-xs text-slate-400 mt-2 leading-relaxed">
-              Vitrine online responsiva com catálogo visual otimizado para celular, localização no Google Maps e conversão rápida via WhatsApp.
+              Vitrine online ágil para negócios locais e microempreendedores, com destaque no Google Maps e atendimento direto no celular.
             </p>
           </div>
           <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-emerald-400">
             Ver Vitrine Online <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
           </span>
         </a>
+
+        <!-- CARTÃO 1: Cartão Digital LTG (Sem Chip) -->
+        <a href="cartao.html" target="_blank" data-cat="cartao" class="case-card group bg-card p-6 rounded-2xl border border-slate-800 hover:border-amber-500/50 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[10px] font-mono uppercase font-bold text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-full">Cartão Digital • QR Code</span>
+              <span class="text-[10px] font-mono text-slate-500">Sem Chip</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mt-3 group-hover:text-amber-400 transition">Cartão Digital LTG (Eng. João Marcos)</h3>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+              Cartão oficial da diretoria LTG com botões diretos para WhatsApp, portfólio, PIX, redes sociais e salvar contato na agenda.
+            </p>
+          </div>
+          <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-amber-400">
+            Abrir Cartão Digital <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+          </span>
+        </a>
+
+        <!-- CARTÃO 2: Cartão NFC LTG -->
+        <a href="https://airgo.bio/legiaotecnica" target="_blank" data-cat="cartao" class="case-card group bg-card p-6 rounded-2xl border border-slate-800 hover:border-cyan-500/50 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[10px] font-mono uppercase font-bold text-cyan-400 bg-cyan-500/10 px-2.5 py-1 rounded-full">Cartão Físico • Chip NFC</span>
+              <span class="text-[10px] font-mono text-slate-500">Aproximação</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mt-3 group-hover:text-cyan-400 transition">Cartão NFC LTG (Eng. João Marcos)</h3>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+              Cartão físico gravado com tecnologia por aproximação NFC + perfil online vitalício para networking profissional em 1 toque.
+            </p>
+          </div>
+          <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-cyan-400">
+            Ver Perfil NFC Ativo <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+          </span>
+        </a>
+
+        <!-- CARTÃO 3: Cartão Alemão (Rio Pardo Veículos) -->
+        <a href="https://rio-pardo-veiculos.vercel.app/alemao.html" target="_blank" data-cat="cartao" class="case-card group bg-card p-6 rounded-2xl border border-slate-800 hover:border-rose-500/50 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[10px] font-mono uppercase font-bold text-rose-400 bg-rose-500/10 px-2.5 py-1 rounded-full">Cartão Digital • Consultor</span>
+              <span class="text-[10px] font-mono text-slate-500">Sem Chip</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mt-3 group-hover:text-rose-400 transition">Cartão Alemão • Rio Pardo Veículos</h3>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+              Cartão digital comercial integrado ao estoque da loja, simulador de financiamento, rota GPS e contato direto.
+            </p>
+          </div>
+          <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-rose-400">
+            Abrir Cartão Digital <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+          </span>
+        </a>
+
+        <!-- CARTÃO 4: Cartão Aline Presentes -->
+        <a href="https://aline-presentes.vercel.app/cartao.html" target="_blank" data-cat="cartao" class="case-card group bg-card p-6 rounded-2xl border border-slate-800 hover:border-purple-500/50 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[10px] font-mono uppercase font-bold text-purple-400 bg-purple-500/10 px-2.5 py-1 rounded-full">Cartão Digital • Loja</span>
+              <span class="text-[10px] font-mono text-slate-500">Sem Chip</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mt-3 group-hover:text-purple-400 transition">Cartão Digital • Aline Presentes</h3>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+              Cartão interativo com atalho para catálogo de cestas, montagem personalizada, Instagram e QR Code compartilhável.
+            </p>
+          </div>
+          <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-purple-400">
+            Abrir Cartão Digital <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+          </span>
+        </a>
+
+        <!-- CARTÃO 5: Cartão Marmoraria B&M -->
+        <a href="https://www.bmmarmoraria.com.br/cartao.html" target="_blank" data-cat="cartao" class="case-card group bg-card p-6 rounded-2xl border border-slate-800 hover:border-amber-500/50 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[10px] font-mono uppercase font-bold text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-full">Cartão Digital • Empresa</span>
+              <span class="text-[10px] font-mono text-slate-500">Sem Chip</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mt-3 group-hover:text-amber-400 transition">Cartão Digital • Marmoraria B&amp;M</h3>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+              Cartão corporativo com botão de orçamento online, localização no mapa, catálogo de materiais e vCard na agenda.
+            </p>
+          </div>
+          <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-amber-400">
+            Abrir Cartão Digital <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+          </span>
+        </a>
+
+        <!-- CARTÃO 6: Cartão Dra. Nádia -->
+        <a href="cartao-dra-nadia.html" target="_blank" data-cat="cartao" class="case-card group bg-card p-6 rounded-2xl border border-slate-800 hover:border-emerald-500/50 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[10px] font-mono uppercase font-bold text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-full">Cartão Digital • Saúde</span>
+              <span class="text-[10px] font-mono text-slate-500">Sem Chip</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mt-3 group-hover:text-emerald-400 transition">Cartão Digital • Dra. Nádia Echeto</h3>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+              Cartão digital odontológico com agendamento direto, rota para o consultório e integração com a identidade visual da clínica.
+            </p>
+          </div>
+          <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-emerald-400">
+            Abrir Cartão Digital <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+          </span>
+        </a>
+
       </div>
 
       <!-- Bloco Humanizado: Quem Está por Trás da LTG -->
@@ -427,12 +602,34 @@
             </p>
           </div>
         </div>
-        <a href="https://wa.me/5514996481365?text=Ol%C3%A1%20Jo%C3%A3o%20Marcos!%20Visitei%20o%20site%20da%20Legi%C3%A3o%20T%C3%A9cnica%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" class="px-6 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs transition inline-flex items-center gap-2 shrink-0 shadow-lg">
-          <i class="fa-brands fa-whatsapp text-base"></i> Falar com o Especialista
-        </a>
+        <div class="flex flex-wrap gap-3 shrink-0">
+          <a href="portfolio.html" class="px-5 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-extrabold text-xs transition inline-flex items-center gap-2">
+            <i class="fa-solid fa-briefcase text-amber-400"></i> Ver Portfólio Completo
+          </a>
+          <a href="https://wa.me/5514996481365?text=Ol%C3%A1%20Jo%C3%A3o%20Marcos!%20Vi%20os%20projetos%20reais%20no%20site%20da%20Legi%C3%A3o%20T%C3%A9cnica%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" class="px-6 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs transition inline-flex items-center gap-2 shadow-lg">
+            <i class="fa-brands fa-whatsapp text-base"></i> Falar com o Especialista
+          </a>
+        </div>
       </div>
     </div>
   </section>
+
+  <script>
+    function filtrarCases(categoria, btnAtivo) {
+      document.querySelectorAll(".btn-filtro-case").forEach(btn => {
+        btn.className = "btn-filtro-case px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-bold text-xs transition cursor-pointer";
+      });
+      btnAtivo.className = "btn-filtro-case px-4 py-2.5 rounded-xl bg-amber-500 text-slate-950 font-extrabold text-xs transition cursor-pointer";
+
+      document.querySelectorAll("#grid-cases-reais .case-card").forEach(card => {
+        if (categoria === "todos" || card.dataset.cat === categoria) {
+          card.classList.remove("hidden");
+        } else {
+          card.classList.add("hidden");
+        }
+      });
+    }
+  </script>
 
   <!-- SEÇÃO 3: LABORATÓRIO DIGITAL & CENTRAL DE TECNOLOGIA -->
   <section id="ecossistema" class="py-20 bg-obsidian border-b border-slate-800/80">
